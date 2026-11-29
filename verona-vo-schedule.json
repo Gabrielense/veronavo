@@ -1,7 +1,7 @@
 {
- "built_at": "2026-11-28T14:14:48",
+ "built_at": "2026-11-29T14:16:35",
  "timezone": "Europe/Rome",
- "content_hash": "c23781b971bb2e8c",
+ "content_hash": "6fa3fa3f95987d57",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,58 +50,41 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-11-28..2027-01-18",
+   "dates_covered": "2026-11-29..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-11-28..2027-01-28",
+   "dates_covered": "2026-11-29..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-11-28..2027-01-21",
+   "dates_covered": "2026-11-29..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-11-28..2026-12-18",
+   "dates_covered": "2026-11-29..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-11-28..2026-12-30",
+   "dates_covered": "2026-11-29..2026-12-30",
    "missing_dates": [],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-16"
+   "probed_through": "2027-04-17"
   }
  },
  "films": {
-  "le-nuove-disavventure-di-cliff-booth": {
-   "film_it": "Le nuove disavventure di Cliff Booth",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/pn7Z8tjtNYwVmNvCPJUDZ22wdncdtho49RgEqm6x_resized_at_20261126112954.jpg",
-   "genres": [
-    "Dramma",
-    "Commedia",
-    "Thriller"
-   ],
-   "director": "",
-   "production": "",
-   "rating": "14+",
-   "original_guess": "the further mis adv of cliff",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=Le+nuove+disavventure+di+Cliff+Booth+trailer+2026",
-   "poster": "posters/le-nuove-disavventure-di-cliff-booth.jpg"
-  },
   "hexe-il-regno-delle-streghe": {
    "film_it": "Hexe - Il regno delle streghe",
    "film_original": "",
@@ -211,28 +194,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-11-29",
-   "time": "10:50",
-   "film_key": "le-nuove-disavventure-di-cliff-booth",
-   "film_it": "Le nuove disavventure di Cliff Booth",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "IMAX",
-   "room": "SALA 1 IMAX",
-   "price_from": "10.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "13:10",
-   "runtime_min": 140,
-   "ticket_url": "https://www.ucicinemas.it/movies/le-nuove-disavventure-di-cliff-booth/acquista/5116/10051/578430",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Le+nuove+disavventure+di+Cliff+Booth+%E2%80%94+UCI+Cinemas+Verona&dates=20261129T105000%2F20261129T131000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+IMAX%2C+SALA+1+IMAX.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-11-29",
    "time": "20:30",
@@ -962,11 +923,11 @@
  ],
  "removed_since_last_run": [
   {
-   "film": "Hexe - Il regno delle streghe",
+   "film": "Le nuove disavventure di Cliff Booth",
    "cinema": "UCI Cinemas Verona",
    "date": "2026-11-29",
-   "time": "10:30"
+   "time": "10:50"
   }
  ],
- "previous_run": "2026-11-28T00:07:28"
+ "previous_run": "2026-11-28T14:14:48"
 }
