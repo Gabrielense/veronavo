@@ -1,13 +1,11 @@
-# Verona original-language screenings — updated 2026-11-29 14:16 (Europe/Rome)
+# Verona original-language screenings — updated 2026-11-30 16:57 (Europe/Rome)
 
-33 qualifying showtimes across 4 of the 5 cinemas tracked.
+32 qualifying showtimes across 3 of the 5 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sun 29 Nov | 20:30 | Wild Horse Nine | Cinema Pindemonte | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wild+Horse+Nine+%E2%80%94+Cinema+Pindemonte&dates=20261129T203000%2F20261129T222600&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA%2FG.B.+2026%2C+director+Martin+McDonagh%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
-| Sun 29 Nov | 21:00 | STORIE PARALLELE (Parallel tales) | Cinema Diamante | FR audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=STORIE+PARALLELE+%E2%80%94+Cinema+Diamante&dates=20261129T210000%2F20261129T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+FR+%28inferred%3A+production+Francia%2C+Italia%2C+Belgio%2C+2026%2C+director+Asghar+Farhadi%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Tue 1 Dec | 20:30 | FJORD | Cinema Kappadue | ? audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Kappadue&dates=20261201T203000%2F20261201T225500&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Wed 2 Dec | 19:40 | Hexe - Il regno delle streghe | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5116/10063/579103) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Hexe+-+Il+regno+delle+streghe+%E2%80%94+UCI+Cinemas+Verona&dates=20261202T194000%2F20261202T212900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+19%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 
@@ -18,7 +16,6 @@
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sun 29 Nov | 20:30 | Wild Horse Nine | Cinema Pindemonte | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wild+Horse+Nine+%E2%80%94+Cinema+Pindemonte&dates=20261129T203000%2F20261129T222600&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA%2FG.B.+2026%2C+director+Martin+McDonagh%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Wed 2 Dec | 19:40 | Hexe - Il regno delle streghe | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5116/10063/579103) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Hexe+-+Il+regno+delle+streghe+%E2%80%94+UCI+Cinemas+Verona&dates=20261202T194000%2F20261202T212900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+19%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Tue 15 Dec | 00:05 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576745) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261215T000500%2F20261216T025500&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+00%3A05%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Tue 15 Dec | 20:30 | DUNE - Parte tre | Cinema Kappadue | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Kappadue&dates=20261215T203000%2F20261215T225000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
@@ -40,6 +37,7 @@
 | Mon 21 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577658) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261221T112000%2F20261221T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Mon 21 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576883) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261221T114000%2F20261221T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Mon 21 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576894) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261221T204000%2F20261221T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
+| Mon 21 Dec | 21:30 | Wild Horse Nine | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wild+Horse+Nine+%E2%80%94+Cinema+Diamante&dates=20261221T213000%2F20261221T232600&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA%2FG.B.+2026%2C+director+Martin+McDonagh%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) | NEW |
 | Tue 22 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577662) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261222T112000%2F20261222T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Tue 22 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576887) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261222T114000%2F20261222T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Tue 22 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576895) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261222T204000%2F20261222T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -63,13 +61,13 @@
 
 ## Other original-version
 
-- Sun 29 Nov 21:00 — STORIE PARALLELE (Parallel tales), Cinema Diamante (FR audio / IT subs) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=STORIE+PARALLELE+%E2%80%94+Cinema+Diamante&dates=20261129T210000%2F20261129T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+FR+%28inferred%3A+production+Francia%2C+Italia%2C+Belgio%2C+2026%2C+director+Asghar+Farhadi%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome)
 - Tue 1 Dec 20:30 — FJORD, Cinema Kappadue (? audio / IT subs) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Kappadue&dates=20261201T203000%2F20261201T225500&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome)
 
 
 ## Removed since last run
 
-- {'film': 'Le nuove disavventure di Cliff Booth', 'cinema': 'UCI Cinemas Verona', 'date': '2026-11-29', 'time': '10:50'}
+_none_
+
 
 ## Cinemas
 
@@ -81,15 +79,15 @@
 
 ## Sources & coverage
 
-- Cinema Kappadue — ok, covered 2026-11-29..2027-01-18  
+- Cinema Kappadue — ok, covered 2026-11-30..2027-01-18  
   <https://cinemafiume.it/cinema/cinema-kappadue/>
-- Cinema Diamante — ok, covered 2026-11-29..2027-01-28  
+- Cinema Diamante — ok, covered 2026-12-01..2027-01-28  
   <https://cinemafiume.it/cinema/cinema-diamante/>
-- Cinema Fiume — ok, covered 2026-11-29..2027-01-21  
+- Cinema Fiume — ok, covered 2026-11-30..2027-01-21  
   <https://cinemafiume.it/cinema/cinema-fiume/>
-- Cinema Pindemonte — ok, covered 2026-11-29..2026-12-18  
+- Cinema Pindemonte — ok, covered 2026-12-01..2026-12-18  
   <https://cinemafiume.it/cinema/cinema-pindemonte/>
-- UCI Cinemas Verona — ok, covered 2026-11-29..2026-12-30  
+- UCI Cinemas Verona — ok, covered 2026-11-30..2026-12-31  
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>
 
 UCI: films start about 25 minutes after the printed time (about 15 for alternative-content events).

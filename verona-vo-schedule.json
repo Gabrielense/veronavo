@@ -1,7 +1,7 @@
 {
- "built_at": "2026-11-29T14:16:35",
+ "built_at": "2026-11-30T16:57:01",
  "timezone": "Europe/Rome",
- "content_hash": "6fa3fa3f95987d57",
+ "content_hash": "bf5505a35b82275b",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,38 +50,38 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-11-29..2027-01-18",
+   "dates_covered": "2026-11-30..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-11-29..2027-01-28",
+   "dates_covered": "2026-12-01..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-11-29..2027-01-21",
+   "dates_covered": "2026-11-30..2027-01-21",
    "missing_dates": [],
-   "vo_footnote_present": false
+   "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-11-29..2026-12-18",
+   "dates_covered": "2026-12-01..2026-12-18",
    "missing_dates": [],
-   "vo_footnote_present": true
+   "vo_footnote_present": false
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-11-29..2026-12-30",
+   "dates_covered": "2026-11-30..2026-12-31",
    "missing_dates": [],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-17"
+   "probed_through": "2027-04-18"
   }
  },
  "films": {
@@ -159,16 +159,16 @@
    "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
    "poster": "posters/fjord.jpg"
   },
-  "storie-parallele": {
-   "film_it": "STORIE PARALLELE",
-   "film_original": "Parallel tales",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandina-4.jpg",
+  "wild-horse-nine": {
+   "film_it": "Wild Horse Nine",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandinapg1-4.jpg",
    "genres": [],
-   "director": "Asghar Farhadi",
-   "production": "Francia, Italia, Belgio, 2026",
+   "director": "Martin McDonagh",
+   "production": "USA/G.B. 2026",
    "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=Parallel+tales+trailer+2026",
-   "poster": "posters/storie-parallele.jpg"
+   "trailer_url": "https://www.youtube.com/results?search_query=Wild+Horse+Nine+trailer+2026",
+   "poster": "posters/wild-horse-nine.jpg"
   },
   "l-essere-amato": {
    "film_it": "L'essere amato",
@@ -180,64 +180,9 @@
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=El+Ser+Querido+trailer+2026",
    "poster": "posters/l-essere-amato.jpg"
-  },
-  "wild-horse-nine": {
-   "film_it": "Wild Horse Nine",
-   "film_original": "",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandinapg1-4.jpg",
-   "genres": [],
-   "director": "Martin McDonagh",
-   "production": "USA/G.B. 2026",
-   "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=Wild+Horse+Nine+trailer+2026",
-   "poster": "posters/wild-horse-nine.jpg"
   }
  },
  "screenings": [
-  {
-   "date": "2026-11-29",
-   "time": "20:30",
-   "film_key": "wild-horse-nine",
-   "film_it": "Wild Horse Nine",
-   "film_original": "",
-   "cinema": "Cinema Pindemonte",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "20:30*",
-   "lang_source": "inferred: production USA/G.B. 2026, director Martin McDonagh",
-   "end_time": "22:26",
-   "runtime_min": 116,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wild+Horse+Nine+%E2%80%94+Cinema+Pindemonte&dates=20261129T203000%2F20261129T222600&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA%2FG.B.+2026%2C+director+Martin+McDonagh%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
-   "date": "2026-11-29",
-   "time": "21:00",
-   "film_key": "storie-parallele",
-   "film_it": "STORIE PARALLELE",
-   "film_original": "Parallel tales",
-   "cinema": "Cinema Diamante",
-   "audio": "FR",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "21:00*",
-   "lang_source": "inferred: production Francia, Italia, Belgio, 2026, director Asghar Farhadi",
-   "end_time": "23:00",
-   "runtime_min": null,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=STORIE+PARALLELE+%E2%80%94+Cinema+Diamante&dates=20261129T210000%2F20261129T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+FR+%28inferred%3A+production+Francia%2C+Italia%2C+Belgio%2C+2026%2C+director+Asghar+Farhadi%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-25",
-   "is_new": false
-  },
   {
    "date": "2026-12-01",
    "time": "20:30",
@@ -723,6 +668,28 @@
    "is_new": false
   },
   {
+   "date": "2026-12-21",
+   "time": "21:30",
+   "film_key": "wild-horse-nine",
+   "film_it": "Wild Horse Nine",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:30*",
+   "lang_source": "inferred: production USA/G.B. 2026, director Martin McDonagh",
+   "end_time": "23:26",
+   "runtime_min": 116,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wild+Horse+Nine+%E2%80%94+Cinema+Diamante&dates=20261221T213000%2F20261221T232600&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA%2FG.B.+2026%2C+director+Martin+McDonagh%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-11-30",
+   "is_new": true
+  },
+  {
    "date": "2026-12-22",
    "time": "11:20",
    "film_key": "dune-parte-tre",
@@ -921,13 +888,6 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [
-  {
-   "film": "Le nuove disavventure di Cliff Booth",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-11-29",
-   "time": "10:50"
-  }
- ],
- "previous_run": "2026-11-28T14:14:48"
+ "removed_since_last_run": [],
+ "previous_run": "2026-11-29T14:16:35"
 }
