@@ -1,7 +1,7 @@
 {
- "built_at": "2026-11-30T16:57:01",
+ "built_at": "2026-12-01T23:54:52",
  "timezone": "Europe/Rome",
- "content_hash": "bf5505a35b82275b",
+ "content_hash": "4be53b915c6a36e3",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,7 +50,7 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-11-30..2027-01-18",
+   "dates_covered": "2026-12-01..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
@@ -64,7 +64,7 @@
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-11-30..2027-01-21",
+   "dates_covered": "2026-12-01..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
@@ -73,15 +73,15 @@
    "status": "ok",
    "dates_covered": "2026-12-01..2026-12-18",
    "missing_dates": [],
-   "vo_footnote_present": false
+   "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-11-30..2026-12-31",
+   "dates_covered": "2026-12-02..2026-12-31",
    "missing_dates": [],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-18"
+   "probed_through": "2027-04-19"
   }
  },
  "films": {
@@ -100,6 +100,37 @@
    "release_year": "2026",
    "trailer_url": "https://www.youtube.com/results?search_query=Hexe+-+Il+regno+delle+streghe+trailer+2026",
    "poster": "posters/hexe-il-regno-delle-streghe.jpg"
+  },
+  "dune-c-a": {
+   "film_it": "Dune C.A.",
+   "film_original": "",
+   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/M2SwGkxqyhxDyEy9m2PHSYOOBrf5HvlhHo3T5yYW_resized_at_20261118151109.jpg",
+   "genres": [
+    "Avventura",
+    "Fantascienza"
+   ],
+   "director": "",
+   "production": "",
+   "rating": "T",
+   "original_guess": "dune re release",
+   "release_year": "2026",
+   "trailer_url": "https://www.youtube.com/results?search_query=Dune+trailer+2026",
+   "poster": "posters/dune-c-a.jpg"
+  },
+  "you-can-see-everything-c-a": {
+   "film_it": "You Can See Everything C.A.",
+   "film_original": "",
+   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/W2ipamWP3RtWnKSsbNExbIlaqUYixP32dOYgNv4y_resized_at_20261201184254.jpg",
+   "genres": [
+    "Documentario"
+   ],
+   "director": "",
+   "production": "",
+   "rating": "6+",
+   "original_guess": "you can see everything",
+   "release_year": "2026",
+   "trailer_url": "https://www.youtube.com/results?search_query=You+Can+See+Everything+trailer+2026",
+   "poster": "posters/you-can-see-everything-c-a.jpg"
   },
   "avengers-doomsday": {
    "film_it": "Avengers: Doomsday",
@@ -159,6 +190,28 @@
    "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
    "poster": "posters/fjord.jpg"
   },
+  "behemoth-una-vita-da-ricomporre": {
+   "film_it": "BEHEMOTH! Una vita. Da Ricomporre.",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandinapg1-1.jpg",
+   "genres": [],
+   "director": "Tony Gilroy",
+   "production": "USA 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+trailer+2026",
+   "poster": "posters/behemoth-una-vita-da-ricomporre.jpg"
+  },
+  "i-swear-e-piu-forte-di-me": {
+   "film_it": "I SWEAR - E' più forte di me",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandina-8.jpg",
+   "genres": [],
+   "director": "Kirk Jones",
+   "production": "G.B. 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+trailer+2026",
+   "poster": "posters/i-swear-e-piu-forte-di-me.jpg"
+  },
   "wild-horse-nine": {
    "film_it": "Wild Horse Nine",
    "film_original": "",
@@ -180,6 +233,17 @@
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=El+Ser+Querido+trailer+2026",
    "poster": "posters/l-essere-amato.jpg"
+  },
+  "storie-parallele": {
+   "film_it": "STORIE PARALLELE",
+   "film_original": "Parallel tales",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandina-4.jpg",
+   "genres": [],
+   "director": "Asghar Farhadi",
+   "production": "Francia, Italia, Belgio, 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=Parallel+tales+trailer+2026",
+   "poster": "posters/storie-parallele.jpg"
   }
  },
  "screenings": [
@@ -228,6 +292,182 @@
    "is_new": false
   },
   {
+   "date": "2026-12-04",
+   "time": "21:00",
+   "film_key": "fjord",
+   "film_it": "FJORD",
+   "film_original": "",
+   "cinema": "Cinema Fiume",
+   "audio": "?",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:00*",
+   "lang_source": "inferred: undetermined (production Norvegia, Romania, Svezia, Finlandia, Danimarca 2026)",
+   "end_time": "23:25",
+   "runtime_min": 145,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261204T210000%2F20261204T232500&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-06",
+   "time": "20:30",
+   "film_key": "behemoth-una-vita-da-ricomporre",
+   "film_it": "BEHEMOTH! Una vita. Da Ricomporre.",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:30*",
+   "lang_source": "inferred: production USA 2026, director Tony Gilroy",
+   "end_time": "22:35",
+   "runtime_min": 125,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+%E2%80%94+Cinema+Diamante&dates=20261206T203000%2F20261206T223500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Tony+Gilroy%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "21:00",
+   "film_key": "i-swear-e-piu-forte-di-me",
+   "film_it": "I SWEAR - E' più forte di me",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:00*",
+   "lang_source": "inferred: production G.B. 2026, director Kirk Jones",
+   "end_time": "23:00",
+   "runtime_min": 120,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261207T210000%2F20261207T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:45",
+   "film_key": "fjord",
+   "film_it": "FJORD",
+   "film_original": "",
+   "cinema": "Cinema Fiume",
+   "audio": "?",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:45*",
+   "lang_source": "inferred: undetermined (production Norvegia, Romania, Svezia, Finlandia, Danimarca 2026)",
+   "end_time": "23:10",
+   "runtime_min": 145,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261208T204500%2F20261208T231000&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A45%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:40",
+   "film_key": "storie-parallele",
+   "film_it": "STORIE PARALLELE",
+   "film_original": "Parallel tales",
+   "cinema": "Cinema Pindemonte",
+   "audio": "FR",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:40*",
+   "lang_source": "inferred: production Francia, Italia, Belgio, 2026, director Asghar Farhadi",
+   "end_time": "22:40",
+   "runtime_min": null,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=STORIE+PARALLELE+%E2%80%94+Cinema+Pindemonte&dates=20261209T204000%2F20261209T224000&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A40%2A+on+the+programme%29.+Audio+language+FR+%28inferred%3A+production+Francia%2C+Italia%2C+Belgio%2C+2026%2C+director+Asghar+Farhadi%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:50",
+   "film_key": "dune-c-a",
+   "film_it": "Dune C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": "SALA 10",
+   "price_from": "7.9",
+   "marker": "ENG / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "23:35",
+   "runtime_min": 165,
+   "ticket_url": "https://www.ucicinemas.it/movies/dune/acquista/5116/10096/579298",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261209T205000%2F20261209T233500&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+10.+Admission+time+20%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:10",
+   "film_key": "you-can-see-everything-c-a",
+   "film_it": "You Can See Everything C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "15",
+   "marker": "ENG / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:04",
+   "runtime_min": 174,
+   "ticket_url": "https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579417",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T181000%2F20261213T210400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+18%3A10%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "20:00",
+   "film_key": "you-can-see-everything-c-a",
+   "film_it": "You Can See Everything C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "15",
+   "marker": "ENG / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "22:54",
+   "runtime_min": 174,
+   "ticket_url": "https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579418",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261214T200000%2F20261214T225400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+20%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
    "date": "2026-12-15",
    "time": "00:05",
    "film_key": "avengers-doomsday",
@@ -248,6 +488,28 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261215T000500%2F20261216T025500&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+00%3A05%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-11-18",
    "is_new": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "20:00",
+   "film_key": "you-can-see-everything-c-a",
+   "film_it": "You Can See Everything C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "15",
+   "marker": "ENG / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "22:54",
+   "runtime_min": 174,
+   "ticket_url": "https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579419",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261215T200000%2F20261215T225400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+20%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-01",
+   "is_new": true
   },
   {
    "date": "2026-12-15",
@@ -687,7 +949,7 @@
    "ticket_url": null,
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wild+Horse+Nine+%E2%80%94+Cinema+Diamante&dates=20261221T213000%2F20261221T232600&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA%2FG.B.+2026%2C+director+Martin+McDonagh%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-11-30",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-22",
@@ -889,5 +1151,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-11-29T14:16:35"
+ "previous_run": "2026-11-30T16:57:01"
 }
