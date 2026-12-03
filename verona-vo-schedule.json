@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-02T08:05:11",
+ "built_at": "2026-12-03T05:04:33",
  "timezone": "Europe/Rome",
- "content_hash": "e29f463b5181aa4f",
+ "content_hash": "b19537e48df9ebff",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,57 +50,41 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-02..2027-01-18",
+   "dates_covered": "2026-12-04..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-02..2027-01-28",
+   "dates_covered": "2026-12-03..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-02..2027-01-21",
+   "dates_covered": "2026-12-03..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-02..2026-12-18",
+   "dates_covered": "2026-12-03..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-02..2026-12-31",
+   "dates_covered": "2026-12-03..2026-12-31",
    "missing_dates": [],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-20"
+   "probed_through": "2027-04-21"
   }
  },
  "films": {
-  "hexe-il-regno-delle-streghe": {
-   "film_it": "Hexe - Il regno delle streghe",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/Fcp0LrWIl8PFylChrPgO40H5QG9Hh72K6uCh7qI5_resized_at_20261126111953.jpg",
-   "genres": [
-    "Animazione",
-    "Famiglia"
-   ],
-   "director": "",
-   "production": "",
-   "rating": "T",
-   "original_guess": "hexed",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=Hexe+-+Il+regno+delle+streghe+trailer+2026",
-   "poster": "posters/hexe-il-regno-delle-streghe.jpg"
-  },
   "dune-c-a": {
    "film_it": "Dune C.A.",
    "film_original": "",
@@ -247,28 +231,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-02",
-   "time": "19:40",
-   "film_key": "hexe-il-regno-delle-streghe",
-   "film_it": "Hexe - Il regno delle streghe",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 05",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "21:29",
-   "runtime_min": 109,
-   "ticket_url": "https://www.ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5116/10063/579103",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Hexe+-+Il+regno+delle+streghe+%E2%80%94+UCI+Cinemas+Verona&dates=20261202T194000%2F20261202T212900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+19%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-25",
-   "is_new": false
-  },
   {
    "date": "2026-12-04",
    "time": "21:00",
@@ -1129,5 +1091,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-12-01T23:54:52"
+ "previous_run": "2026-12-02T08:05:11"
 }
