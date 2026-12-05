@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-03T05:04:33",
+ "built_at": "2026-12-05T14:24:12",
  "timezone": "Europe/Rome",
- "content_hash": "b19537e48df9ebff",
+ "content_hash": "5e0611077570502e",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,38 +50,54 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-04..2027-01-18",
+   "dates_covered": "2026-12-05..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-03..2027-01-28",
+   "dates_covered": "2026-12-05..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-03..2027-01-21",
+   "dates_covered": "2026-12-05..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-03..2026-12-18",
+   "dates_covered": "2026-12-05..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-03..2026-12-31",
-   "missing_dates": [],
+   "dates_covered": "2026-12-05..2027-01-16",
+   "missing_dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15"
+   ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-21"
+   "probed_through": "2027-04-23"
   }
  },
  "films": {
@@ -231,28 +247,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-04",
-   "time": "21:00",
-   "film_key": "fjord",
-   "film_it": "FJORD",
-   "film_original": "",
-   "cinema": "Cinema Fiume",
-   "audio": "?",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "21:00*",
-   "lang_source": "inferred: undetermined (production Norvegia, Romania, Svezia, Finlandia, Danimarca 2026)",
-   "end_time": "23:25",
-   "runtime_min": 145,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261204T210000%2F20261204T232500&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
   {
    "date": "2026-12-06",
    "time": "20:30",
@@ -1091,5 +1085,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-12-02T08:05:11"
+ "previous_run": "2026-12-03T05:04:33"
 }

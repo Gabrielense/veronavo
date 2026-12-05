@@ -1,12 +1,11 @@
-# Verona original-language screenings — updated 2026-12-03 05:04 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-05 14:24 (Europe/Rome)
 
-39 qualifying showtimes across 5 of the 5 cinemas tracked.
+38 qualifying showtimes across 5 of the 5 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Fri 4 Dec | 21:00 | FJORD | Cinema Fiume | ? audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261204T210000%2F20261204T232500&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Sun 6 Dec | 20:30 | BEHEMOTH! Una vita. Da Ricomporre. | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+%E2%80%94+Cinema+Diamante&dates=20261206T203000%2F20261206T223500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Tony+Gilroy%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Mon 7 Dec | 21:00 | I SWEAR - E' più forte di me | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261207T210000%2F20261207T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Tue 8 Dec | 20:45 | FJORD | Cinema Fiume | ? audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261208T204500%2F20261208T231000&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A45%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
@@ -70,7 +69,6 @@
 
 ## Other original-version
 
-- Fri 4 Dec 21:00 — FJORD, Cinema Fiume (? audio / IT subs) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261204T210000%2F20261204T232500&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome)
 - Tue 8 Dec 20:45 — FJORD, Cinema Fiume (? audio / IT subs) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261208T204500%2F20261208T231000&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A45%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome)
 - Wed 9 Dec 20:40 — STORIE PARALLELE (Parallel tales), Cinema Pindemonte (FR audio / IT subs) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=STORIE+PARALLELE+%E2%80%94+Cinema+Pindemonte&dates=20261209T204000%2F20261209T224000&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A40%2A+on+the+programme%29.+Audio+language+FR+%28inferred%3A+production+Francia%2C+Italia%2C+Belgio%2C+2026%2C+director+Asghar+Farhadi%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome)
 
@@ -90,15 +88,15 @@ _none_
 
 ## Sources & coverage
 
-- Cinema Kappadue — ok, covered 2026-12-04..2027-01-18  
+- Cinema Kappadue — ok, covered 2026-12-05..2027-01-18  
   <https://cinemafiume.it/cinema/cinema-kappadue/>
-- Cinema Diamante — ok, covered 2026-12-03..2027-01-28  
+- Cinema Diamante — ok, covered 2026-12-05..2027-01-28  
   <https://cinemafiume.it/cinema/cinema-diamante/>
-- Cinema Fiume — ok, covered 2026-12-03..2027-01-21  
+- Cinema Fiume — ok, covered 2026-12-05..2027-01-21  
   <https://cinemafiume.it/cinema/cinema-fiume/>
-- Cinema Pindemonte — ok, covered 2026-12-03..2026-12-18  
+- Cinema Pindemonte — ok, covered 2026-12-05..2026-12-18  
   <https://cinemafiume.it/cinema/cinema-pindemonte/>
-- UCI Cinemas Verona — ok, covered 2026-12-03..2026-12-31  
+- UCI Cinemas Verona — ok, covered 2026-12-05..2027-01-16, missing dates: 2027-01-01, 2027-01-02, 2027-01-03, 2027-01-04, 2027-01-05, 2027-01-06, 2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10, 2027-01-11, 2027-01-12, 2027-01-13, 2027-01-14, 2027-01-15  
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>
 
 UCI: films start about 25 minutes after the printed time (about 15 for alternative-content events).
