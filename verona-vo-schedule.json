@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-05T14:24:12",
+ "built_at": "2026-12-07T17:02:19",
  "timezone": "Europe/Rome",
- "content_hash": "5e0611077570502e",
+ "content_hash": "42649be58878b20a",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,35 +50,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-05..2027-01-18",
+   "dates_covered": "2026-12-07..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-05..2027-01-28",
+   "dates_covered": "2026-12-07..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-05..2027-01-21",
+   "dates_covered": "2026-12-07..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-05..2026-12-18",
+   "dates_covered": "2026-12-07..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-05..2027-01-16",
+   "dates_covered": "2026-12-07..2027-01-16",
    "missing_dates": [
     "2027-01-01",
     "2027-01-02",
@@ -97,7 +97,7 @@
     "2027-01-15"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-23"
+   "probed_through": "2027-04-25"
   }
  },
  "films": {
@@ -179,17 +179,6 @@
    "trailer_url": "https://www.youtube.com/results?search_query=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+trailer+2026",
    "poster": "posters/bts-world-tour-arirang-in-jakarta-live-viewing-c-a.jpg"
   },
-  "behemoth-una-vita-da-ricomporre": {
-   "film_it": "BEHEMOTH! Una vita. Da Ricomporre.",
-   "film_original": "",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandinapg1-1.jpg",
-   "genres": [],
-   "director": "Tony Gilroy",
-   "production": "USA 2026",
-   "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+trailer+2026",
-   "poster": "posters/behemoth-una-vita-da-ricomporre.jpg"
-  },
   "i-swear-e-piu-forte-di-me": {
    "film_it": "I SWEAR - E' più forte di me",
    "film_original": "",
@@ -244,31 +233,20 @@
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=Parallel+tales+trailer+2026",
    "poster": "posters/storie-parallele.jpg"
+  },
+  "behemoth-una-vita-da-ricomporre": {
+   "film_it": "BEHEMOTH! Una vita. Da Ricomporre.",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandinapg1-1.jpg",
+   "genres": [],
+   "director": "Tony Gilroy",
+   "production": "USA 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+trailer+2026",
+   "poster": "posters/behemoth-una-vita-da-ricomporre.jpg"
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-06",
-   "time": "20:30",
-   "film_key": "behemoth-una-vita-da-ricomporre",
-   "film_it": "BEHEMOTH! Una vita. Da Ricomporre.",
-   "film_original": "",
-   "cinema": "Cinema Diamante",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "20:30*",
-   "lang_source": "inferred: production USA 2026, director Tony Gilroy",
-   "end_time": "22:35",
-   "runtime_min": 125,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+%E2%80%94+Cinema+Diamante&dates=20261206T203000%2F20261206T223500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Tony+Gilroy%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
   {
    "date": "2026-12-07",
    "time": "21:00",
@@ -358,6 +336,28 @@
    "is_new": false
   },
   {
+   "date": "2026-12-10",
+   "time": "21:30",
+   "film_key": "i-swear-e-piu-forte-di-me",
+   "film_it": "I SWEAR - E' più forte di me",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:30*",
+   "lang_source": "inferred: production G.B. 2026, director Kirk Jones",
+   "end_time": "23:30",
+   "runtime_min": 120,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261210T213000%2F20261210T233000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
    "date": "2026-12-13",
    "time": "18:10",
    "film_key": "you-can-see-everything-c-a",
@@ -378,6 +378,50 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T181000%2F20261213T210400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+18%3A10%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-01",
    "is_new": false
+  },
+  {
+   "date": "2026-12-13",
+   "time": "20:30",
+   "film_key": "i-swear-e-piu-forte-di-me",
+   "film_it": "I SWEAR - E' più forte di me",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:30*",
+   "lang_source": "inferred: production G.B. 2026, director Kirk Jones",
+   "end_time": "22:30",
+   "runtime_min": 120,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261213T203000%2F20261213T223000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "20:40",
+   "film_key": "behemoth-una-vita-da-ricomporre",
+   "film_it": "BEHEMOTH! Una vita. Da Ricomporre.",
+   "film_original": "",
+   "cinema": "Cinema Pindemonte",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:40*",
+   "lang_source": "inferred: production USA 2026, director Tony Gilroy",
+   "end_time": "22:45",
+   "runtime_min": 125,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+%E2%80%94+Cinema+Pindemonte&dates=20261213T204000%2F20261213T224500&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A40%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Tony+Gilroy%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-07",
+   "is_new": true
   },
   {
    "date": "2026-12-14",
@@ -460,10 +504,10 @@
    "price_from": null,
    "marker": "20:30*",
    "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
-   "end_time": "22:50",
-   "runtime_min": 140,
+   "end_time": "23:00",
+   "runtime_min": 150,
    "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Kappadue&dates=20261215T203000%2F20261215T225000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Kappadue&dates=20261215T203000%2F20261215T230000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-11-27",
    "is_new": false
   },
@@ -1085,5 +1129,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-12-03T05:04:33"
+ "previous_run": "2026-12-05T14:24:12"
 }
