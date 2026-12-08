@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-07T17:02:19",
+ "built_at": "2026-12-08T05:13:00",
  "timezone": "Europe/Rome",
- "content_hash": "42649be58878b20a",
+ "content_hash": "6cf1269b1b3c69fe",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,35 +50,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-07..2027-01-18",
+   "dates_covered": "2026-12-08..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-07..2027-01-28",
+   "dates_covered": "2026-12-08..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-07..2027-01-21",
+   "dates_covered": "2026-12-08..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-07..2026-12-18",
+   "dates_covered": "2026-12-08..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-07..2027-01-16",
+   "dates_covered": "2026-12-08..2027-01-16",
    "missing_dates": [
     "2027-01-01",
     "2027-01-02",
@@ -97,7 +97,7 @@
     "2027-01-15"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-25"
+   "probed_through": "2027-04-26"
   }
  },
  "films": {
@@ -248,28 +248,6 @@
  },
  "screenings": [
   {
-   "date": "2026-12-07",
-   "time": "21:00",
-   "film_key": "i-swear-e-piu-forte-di-me",
-   "film_it": "I SWEAR - E' più forte di me",
-   "film_original": "",
-   "cinema": "Cinema Diamante",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "21:00*",
-   "lang_source": "inferred: production G.B. 2026, director Kirk Jones",
-   "end_time": "23:00",
-   "runtime_min": 120,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261207T210000%2F20261207T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
    "date": "2026-12-08",
    "time": "20:45",
    "film_key": "fjord",
@@ -355,7 +333,7 @@
    "ticket_url": null,
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261210T213000%2F20261210T233000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-07",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-13",
@@ -399,7 +377,7 @@
    "ticket_url": null,
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261213T203000%2F20261213T223000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-07",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-13",
@@ -421,7 +399,7 @@
    "ticket_url": null,
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+%E2%80%94+Cinema+Pindemonte&dates=20261213T204000%2F20261213T224500&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A40%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Tony+Gilroy%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-07",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-14",
@@ -1129,5 +1107,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-12-05T14:24:12"
+ "previous_run": "2026-12-07T17:02:19"
 }
