@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-08T05:13:00",
+ "built_at": "2026-12-09T01:56:56",
  "timezone": "Europe/Rome",
- "content_hash": "6cf1269b1b3c69fe",
+ "content_hash": "2c01d16d15498bee",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,35 +50,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-08..2027-01-18",
+   "dates_covered": "2026-12-09..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-08..2027-01-28",
+   "dates_covered": "2026-12-09..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-08..2027-01-21",
+   "dates_covered": "2026-12-09..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-08..2026-12-18",
+   "dates_covered": "2026-12-09..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-08..2027-01-16",
+   "dates_covered": "2026-12-09..2027-01-16",
    "missing_dates": [
     "2027-01-01",
     "2027-01-02",
@@ -97,7 +97,7 @@
     "2027-01-15"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-26"
+   "probed_through": "2027-04-27"
   }
  },
  "films": {
@@ -212,17 +212,6 @@
    "trailer_url": "https://www.youtube.com/results?search_query=El+Ser+Querido+trailer+2026",
    "poster": "posters/l-essere-amato.jpg"
   },
-  "fjord": {
-   "film_it": "FJORD",
-   "film_original": "",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-6.jpg",
-   "genres": [],
-   "director": "Cristian Mungiu",
-   "production": "Norvegia, Romania, Svezia, Finlandia, Danimarca 2026",
-   "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
-   "poster": "posters/fjord.jpg"
-  },
   "storie-parallele": {
    "film_it": "STORIE PARALLELE",
    "film_original": "Parallel tales",
@@ -247,28 +236,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-08",
-   "time": "20:45",
-   "film_key": "fjord",
-   "film_it": "FJORD",
-   "film_original": "",
-   "cinema": "Cinema Fiume",
-   "audio": "?",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "20:45*",
-   "lang_source": "inferred: undetermined (production Norvegia, Romania, Svezia, Finlandia, Danimarca 2026)",
-   "end_time": "23:10",
-   "runtime_min": 145,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Fiume&dates=20261208T204500%2F20261208T231000&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A45%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
   {
    "date": "2026-12-09",
    "time": "20:40",
@@ -1107,5 +1074,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-12-07T17:02:19"
+ "previous_run": "2026-12-08T05:13:00"
 }
