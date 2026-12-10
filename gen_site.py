@@ -56,6 +56,17 @@ h2 .count{color:var(--dim);font-weight:400;font-size:.85rem;margin-left:6px}
 .chip{background:var(--bg2);border:1px solid var(--line);color:var(--dim);border-radius:999px;
  padding:7px 13px;font-size:.84rem;cursor:pointer;font-family:inherit;white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--txt);color:#11141a;border-color:var(--txt);font-weight:600}
+.hide{background:none;border:1px solid var(--line);color:var(--dim);font:inherit;font-size:.75rem;font-weight:600;
+ padding:3px 10px;border-radius:999px;cursor:pointer}
+.acts .hide{border-color:transparent;padding:5px 10px}
+.hide:hover{color:var(--txt);border-color:var(--dim)}
+.chip.hid{border-style:dashed}
+.hpanel{background:var(--card);border:1px dashed var(--line);border-radius:var(--r);padding:12px 14px;margin:14px 0}
+.hpanel[hidden]{display:none}
+.hpanel p{color:var(--dim);font-size:.82rem;margin:0 0 8px}
+.hpanel ul{list-style:none;margin:0;padding:0}
+.hpanel li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0;font-size:.9rem}
+.hpanel .hide{color:var(--accent2);white-space:nowrap}
 .daygroup{margin-top:22px}
 .dayhead{font-size:.8rem;text-transform:uppercase;letter-spacing:.09em;color:var(--dim);
  border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:12px;display:flex;justify-content:space-between;gap:10px}
@@ -138,7 +149,7 @@ footer a{color:var(--accent2)}
  .acts{grid-column:1/-1;flex-direction:row;min-width:0}
  .btn{flex:1}
 }
-@media print{.filters,.acts{display:none}body{background:#fff;color:#000}}
+@media print{.filters,.acts,.hide,.hpanel{display:none}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
@@ -159,6 +170,7 @@ footer a{color:var(--accent2)}
   </div>
   <div class="filters" id="filters"></div>
  </div>
+ <div class="hpanel" id="hidden" hidden></div>
  <div id="films"></div>
  <div id="schedule" hidden></div>
 
@@ -210,7 +222,7 @@ function isOver(s){
  if(end<s.time)return false;               // runs past midnight, so still on today
  return end<=NOW.time;
 }
-// Every render reads LIVE, never D.screenings: the payload still holds the
+// Every render starts from LIVE, never D.screenings: the payload still holds the
 // whole build, we just stop showing what the clock has overtaken.
 const LIVE=D.screenings.filter(s=>!isOver(s));
 
@@ -233,15 +245,74 @@ function filmTitle(s){
 let active='all';
 let view='film';
 const expanded={};
-const counts={all:LIVE.length};
-for(const k in CATS)counts[k]=LIVE.filter(s=>s.category===k).length;
+
+// Films this visitor has hidden, as a list of film_key. It lives only in their
+// own browser. Keys of films no longer listed are kept on purpose, so a film
+// that leaves the programme and comes back is still hidden.
+const HIDE_KEY='veronavo.hidden';
+function loadHidden(){
+ try{const a=JSON.parse(localStorage.getItem(HIDE_KEY));return new Set(Array.isArray(a)?a:[]);}
+ catch(e){return new Set();}
+}
+let hidden=loadHidden();
+let panelOpen=false;
+function saveHidden(){
+ try{localStorage.setItem(HIDE_KEY,JSON.stringify([...hidden]));}catch(e){}  // storage blocked: lasts until reload
+}
+// Every list and count reads visible(), so a hidden film is gone from all of them.
+function visible(){return LIVE.filter(s=>!hidden.has(s.film_key));}
+function inCategory(){return visible().filter(s=>active==='all'||s.category===active);}
+function hiddenListed(){
+ const t={};
+ LIVE.forEach(s=>{if(hidden.has(s.film_key)&&!t[s.film_key])t[s.film_key]=s;});
+ return Object.values(t);
+}
+function emptyMsg(){
+ return '<div class="empty">'+(LIVE.length&&!visible().length
+   ?'You have hidden every film on the schedule.':'Nothing scheduled in this category right now.')+'</div>';
+}
+function hideBtn(s,label){
+ return `<button class="hide" data-hide="${esc(s.film_key)}" aria-label="Hide ${esc(s.film_it)}">${label}</button>`;
+}
+function refresh(){renderFilters();renderHidden();renderAll();renderNext();renderTheaters();}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-hide],[data-unhide],[data-unhide-all]');
+ if(!b)return;
+ if('hide' in b.dataset)hidden.add(b.dataset.hide);
+ else if('unhide' in b.dataset)hidden.delete(b.dataset.unhide);
+ else hiddenListed().forEach(s=>hidden.delete(s.film_key));
+ saveHidden();refresh();
+ // the pressed button no longer exists, so hand keyboard focus to the nearest control
+ (document.querySelector('.chip.hid')||document.querySelector('.chip')).focus({preventScroll:true});
+});
+// keep other open tabs of the page in step
+window.addEventListener('storage',e=>{if(e.key===HIDE_KEY||e.key===null){hidden=loadHidden();refresh();}});
+
+function renderHidden(){
+ const hs=hiddenListed(), el=document.getElementById('hidden');
+ if(!hs.length)panelOpen=false;
+ el.hidden=!panelOpen;
+ el.innerHTML='<p>Hidden in this browser only.</p><ul>'+hs.map(s=>
+  `<li><span>${filmTitle(s)}</span><button class="hide" data-unhide="${esc(s.film_key)}" aria-label="Show ${esc(s.film_it)} again">Show again</button></li>`).join('')+
+  '</ul>'+(hs.length>1?'<button class="hide" data-unhide-all>Show all again</button>':'');
+}
 
 function renderFilters(){
+ const vis=visible(), counts={all:vis.length};
+ for(const k in CATS)counts[k]=vis.filter(s=>s.category===k).length;
+ if(!counts[active])active='all';          // its last film was just hidden
+ const nh=hiddenListed().length;
  const keys=['all',...Object.keys(CATS).filter(k=>counts[k]>0)];
  document.getElementById('filters').innerHTML=keys.map(k=>
   `<button class="chip" data-k="${k}" aria-pressed="${k===active}">`+
-  (k==='all'?'All screenings':CATS[k])+` (${counts[k]})</button>`).join('');
- document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{active=b.dataset.k;renderFilters();renderAll();});
+  (k==='all'?'All screenings':CATS[k])+` (${counts[k]})</button>`).join('')+
+  (nh?`<button class="chip hid" aria-expanded="${panelOpen}" aria-controls="hidden">Hidden films (${nh})</button>`:'');
+ document.querySelectorAll('.chip[data-k]').forEach(b=>b.onclick=()=>{active=b.dataset.k;renderFilters();renderAll();});
+ const h=document.querySelector('.chip.hid');
+ if(h)h.onclick=()=>{
+  panelOpen=!panelOpen;renderHidden();h.setAttribute('aria-expanded',String(panelOpen));
+  if(panelOpen)document.getElementById('hidden').scrollIntoView({block:'center'});
+ };
 }
 
 function renderViews(){
@@ -273,9 +344,9 @@ function showtimeRow(s){
 }
 
 function renderFilms(){
- const rows=LIVE.filter(s=>active==='all'||s.category===active);
+ const rows=inCategory();
  const el=document.getElementById('films');
- if(!rows.length){el.innerHTML='<div class="empty">Nothing scheduled in this category right now.</div>';return;}
+ if(!rows.length){el.innerHTML=emptyMsg();return;}
  const byFilm={};
  rows.forEach(s=>(byFilm[s.film_key]=byFilm[s.film_key]||[]).push(s));
  const keys=Object.keys(byFilm).sort((a,b)=>
@@ -286,7 +357,7 @@ function renderFilms(){
   const badges=cats.map(c=>{
     const ex=ss.find(s=>s.category===c);
     return `<span class="badge b-${c}">${langTxt(ex)}</span>`;}).join('')+
-   (f.trailer_url?`<a class="flink tr" href="${esc(f.trailer_url)}" target="_blank" rel="noopener noreferrer">Trailer \u2197</a>`:'');
+   (f.trailer_url?`<a class="flink tr" href="${esc(f.trailer_url)}" target="_blank" rel="noopener noreferrer">Trailer \u2197</a>`:'')+hideBtn(first,'Hide');
   const bits=[];
   if(f.genres&&f.genres.length)bits.push(esc(f.genres.join(', ')));
   if(first.runtime_min)bits.push(first.runtime_min+' min');
@@ -318,9 +389,9 @@ function actions(s){
 }
 
 function renderSchedule(){
- const rows=LIVE.filter(s=>active==='all'||s.category===active);
+ const rows=inCategory();
  const el=document.getElementById('schedule');
- if(!rows.length){el.innerHTML='<div class="empty">Nothing scheduled in this category right now.</div>';return;}
+ if(!rows.length){el.innerHTML=emptyMsg();return;}
  const byDay={};
  rows.forEach(s=>(byDay[s.date]=byDay[s.date]||[]).push(s));
  el.innerHTML=Object.keys(byDay).sort().map(day=>{
@@ -339,13 +410,13 @@ function renderSchedule(){
      (s.room?`<span>&middot; ${esc(s.room)}</span>`:'')+
      (s.price_from?`<span>&middot; from &euro;${(+s.price_from).toFixed(2)}</span>`:'')+
      `<span>&middot; marked <code>${esc(s.marker)}</code></span></div></div>
-     <div class="acts">${actions(s)}</div></article>`;
+     <div class="acts">${actions(s)}${hideBtn(s,'Hide film')}</div></article>`;
    }).join('')+`</section>`;
  }).join('');
 }
 
 function renderNext(){
- const n=LIVE.find(s=>s.category==='english_audio'||s.category==='english_subs');
+ const n=visible().find(s=>s.category==='english_audio'||s.category==='english_subs');
  const el=document.getElementById('next');
  if(!n){el.innerHTML='<span>No English-friendly screening currently listed.</span>';return;}
  el.innerHTML=`<span>Next in English: <b>${esc(n.film_it)}</b> &mdash; ${fmtDay(n.date)} at ${esc(n.time)}, ${esc(n.cinema)}</span>`+
@@ -356,7 +427,7 @@ function renderNext(){
 
 function renderTheaters(){
  document.getElementById('theaters').innerHTML=Object.entries(D.theaters).map(([n,t])=>{
-  const cnt=LIVE.filter(s=>s.cinema===n).length;
+  const cnt=visible().filter(s=>s.cinema===n).length;
   return `<div class="tcard"><h3>${esc(n)}</h3><p class="ad">${esc(t.address)}`+
   (t.phone?`<br>tel ${esc(t.phone)}`:'')+`</p>
    <div class="lk">
@@ -381,7 +452,7 @@ function renderFooter(){
   'This page is an unofficial reading aid &mdash; always confirm on the cinema\\u2019s own site before travelling.';
 }
 
-renderFilters();renderViews();renderAll();renderNext();renderTheaters();renderFooter();
+renderViews();refresh();renderFooter();
 </script>
 </body>
 </html>

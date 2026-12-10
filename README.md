@@ -5,6 +5,8 @@ English audio, English subtitles, or Spanish original audio, with the other orig
 showings kept in a separate group.
 
 **The page:** `index.html` — self-contained, data inlined, no build step to view it.
+Films can be hidden with their **Hide** button; the choice is kept in the visitor's own browser
+(`localStorage`) and undone from **Hidden films**.
 
 ## What it covers
 
