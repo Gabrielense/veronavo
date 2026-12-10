@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-10T14:12:54",
+ "built_at": "2026-12-10T20:54:39",
  "timezone": "Europe/Rome",
- "content_hash": "6196af83c9967b75",
+ "content_hash": "a0cbbf8cf2a38816",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -97,22 +97,6 @@
   }
  },
  "films": {
-  "dune-c-a": {
-   "film_it": "Dune C.A.",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/M2SwGkxqyhxDyEy9m2PHSYOOBrf5HvlhHo3T5yYW_resized_at_20261118151109.jpg",
-   "genres": [
-    "Avventura",
-    "Fantascienza"
-   ],
-   "director": "",
-   "production": "",
-   "rating": "T",
-   "original_guess": "dune re release",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=Dune+trailer+2026",
-   "poster": "posters/dune-c-a.jpg"
-  },
   "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a": {
    "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
    "film_original": "",
@@ -239,50 +223,6 @@
  "screenings": [
   {
    "date": "2026-12-10",
-   "time": "18:30",
-   "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
-   "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "JA",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "11",
-   "marker": "JP / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "20:29",
-   "runtime_min": 119,
-   "ticket_url": "https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579568",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261210T183000%2F20261210T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-10",
-   "time": "19:00",
-   "film_key": "dune-c-a",
-   "film_it": "Dune C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 02",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "21:45",
-   "runtime_min": 165,
-   "ticket_url": "https://www.ucicinemas.it/movies/dune/acquista/5116/10096/579592",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261210T190000%2F20261210T214500&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-10",
    "time": "21:30",
    "film_key": "i-swear-e-piu-forte-di-me",
    "film_it": "I SWEAR - E' più forte di me",
@@ -345,7 +285,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579683",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T133000%2F20261212T152900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+13%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-10",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-12",
@@ -1206,6 +1146,19 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-10T00:58:07"
+ "removed_since_last_run": [
+  {
+   "film": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-10",
+   "time": "18:30"
+  },
+  {
+   "film": "Dune C.A.",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-10",
+   "time": "19:00"
+  }
+ ],
+ "previous_run": "2026-12-10T14:12:54"
 }
