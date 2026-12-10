@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-10T00:58:07",
+ "built_at": "2026-12-10T14:12:54",
  "timezone": "Europe/Rome",
- "content_hash": "419395100a1dd9b8",
+ "content_hash": "6196af83c9967b75",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -80,10 +80,6 @@
    "status": "ok",
    "dates_covered": "2026-12-10..2027-01-16",
    "missing_dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
@@ -331,6 +327,28 @@
   },
   {
    "date": "2026-12-12",
+   "time": "13:30",
+   "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
+   "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 08",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "15:29",
+   "runtime_min": 119,
+   "ticket_url": "https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579683",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T133000%2F20261212T152900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+13%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-10",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-12",
    "time": "18:30",
    "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
    "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
@@ -485,28 +503,6 @@
   },
   {
    "date": "2026-12-15",
-   "time": "00:05",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 05",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "02:55",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576745",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261215T000500%2F20261216T025500&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+00%3A05%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-15",
    "time": "18:30",
    "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
    "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
@@ -569,6 +565,28 @@
    "ticket_url": null,
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Kappadue&dates=20261215T203000%2F20261215T230000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-11-27",
+   "is_new": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "00:05",
+   "film_key": "avengers-doomsday",
+   "film_it": "Avengers: Doomsday",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": "SALA 05",
+   "price_from": "7.9",
+   "marker": "ENG / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "02:55",
+   "runtime_min": 170,
+   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576745",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T000500%2F20261216T025500&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+00%3A05%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-11-18",
    "is_new": false
   },
   {
@@ -1189,5 +1207,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-12-09T18:59:30"
+ "previous_run": "2026-12-10T00:58:07"
 }

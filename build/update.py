@@ -163,7 +163,10 @@ def parse_uci():
                         subs=(sb.get('name') or '').strip() if isinstance(sb,dict) else (sb or '').strip()
                         for p in (it.get('performances') or []):
                             if p.get('day')!=day: continue
-                            rows.append({'date':day,'time':p.get('actual_start_at') or (p.get('starts_at') or '')[11:16],
+                            # 'day' is the cinema's programme day: a 00:05 show on the night of
+                            # Tue 15 is filed under the 15th but starts on Wed 16. starts_at
+                            # carries the real calendar date, so that is what gets published.
+                            rows.append({'date':(p.get('starts_at') or day)[:10],'programme_day':day,'time':p.get('actual_start_at') or (p.get('starts_at') or '')[11:16],
                                 'title':html.unescape(mv['title']),'slug':mv['slug'],'version_slug':it.get('slug'),
                                 'screen':scrname,'room':p.get('room'),
                                 'lang':lang,'subs':subs,'price':p.get('price_starting_from'),
@@ -333,7 +336,7 @@ def build():
         sources[THEATERS[cinema]['site']]={'cinema':cinema,'status':c['status'],
             'dates_covered':f"{alld[0]}..{alld[-1]}" if alld else '','missing_dates':[],
             'vo_footnote_present':c['has_vo_note']}
-    withperf=sorted({r['date'] for r in urows})
+    withperf=sorted({r['programme_day'] for r in urows})
     gaps=[d for d in probed if withperf and withperf[0]<d<withperf[-1] and d not in withperf]
     sources[THEATERS['UCI Cinemas Verona']['site']]={'cinema':'UCI Cinemas Verona',
         'status':'ok' if urows else 'failed',

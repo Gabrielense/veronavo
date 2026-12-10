@@ -46,7 +46,9 @@ data[]                         one entry per film
       performances[]
         day                    YYYY-MM-DD  — filter on this, entries for other days appear
         actual_start_at        "20:40"     — the printed admission time
-        starts_at / ends_at    full timestamps
+        starts_at / ends_at    full timestamps. Publish the DATE from starts_at, not `day`:
+                               `day` is the programme day, so an after-midnight show is
+                               filed a day early (day 2026-12-15, starts_at 2026-12-16 00:05)
         room                   "SALA 08"
         price_starting_from    "7.9"
         cart_link              "/movies/<slug>/acquista/5116/9899/576745"
@@ -73,6 +75,6 @@ those screenings are in Italian. Exclude it along with `ITA`.
 ## Verification done on 18 Nov 2026
 
 Loaded the real page in a browser, selected 15 Dec, and confirmed the only English
-showtime that day is Avengers: Doomsday at 00:05, `2D / ENG / sottotitoli ITA`, from €7.90,
+showtime that day is Avengers: Doomsday at 00:05 (so really Wed 16 Dec, see `day` above), `2D / ENG / sottotitoli ITA`, from €7.90,
 with buy link `/movies/avengers-doomsday/acquista/5116/9899/576745` — matching the API
 byte for byte.
