@@ -1,12 +1,11 @@
-# Verona original-language screenings — updated 2026-12-11 03:37 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-11 21:59 (Europe/Rome)
 
-41 qualifying showtimes across 4 of the 5 cinemas tracked.
+40 qualifying showtimes across 4 of the 5 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Fri 11 Dec | 18:30 | Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A. | UCI Cinemas Verona | JA audio / IT subs | [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579570) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261211T183000%2F20261211T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sat 12 Dec | 13:30 | Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A. | UCI Cinemas Verona | JA audio / IT subs | [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579683) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T133000%2F20261212T152900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+13%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sat 12 Dec | 18:30 | Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A. | UCI Cinemas Verona | JA audio / IT subs | [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579572) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T183000%2F20261212T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 13 Dec | 18:10 | You Can See Everything C.A. | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579417) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T181000%2F20261213T210400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+18%3A10%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -85,7 +84,6 @@
 
 ## Other original-version
 
-- Fri 11 Dec 18:30 — Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579570) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261211T183000%2F20261211T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Sat 12 Dec 13:30 — Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579683) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T133000%2F20261212T152900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+13%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Sat 12 Dec 18:30 — Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579572) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T183000%2F20261212T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Sun 13 Dec 18:30 — Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579574) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T183000%2F20261213T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
@@ -95,8 +93,7 @@
 
 ## Removed since last run
 
-_none_
-
+- {'film': 'Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-11', 'time': '18:30'}
 
 ## Cinemas
 

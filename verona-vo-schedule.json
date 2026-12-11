@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-11T03:37:50",
+ "built_at": "2026-12-11T21:59:44",
  "timezone": "Europe/Rome",
- "content_hash": "cec7d61ed78ed0fd",
+ "content_hash": "c8cf0d6bbc771265",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -221,28 +221,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-11",
-   "time": "18:30",
-   "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
-   "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "JA",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "11",
-   "marker": "JP / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "20:29",
-   "runtime_min": 119,
-   "ticket_url": "https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579570",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261211T183000%2F20261211T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-09",
-   "is_new": false
-  },
   {
    "date": "2026-12-12",
    "time": "13:30",
@@ -1124,6 +1102,13 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-10T20:54:39"
+ "removed_since_last_run": [
+  {
+   "film": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-11",
+   "time": "18:30"
+  }
+ ],
+ "previous_run": "2026-12-11T03:37:50"
 }
