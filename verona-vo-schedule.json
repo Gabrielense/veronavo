@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-10T20:54:39",
+ "built_at": "2026-12-11T03:37:50",
  "timezone": "Europe/Rome",
- "content_hash": "a0cbbf8cf2a38816",
+ "content_hash": "cec7d61ed78ed0fd",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -57,28 +57,28 @@
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-10..2027-01-28",
+   "dates_covered": "2026-12-11..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-10..2027-01-21",
+   "dates_covered": "2026-12-11..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-10..2026-12-18",
+   "dates_covered": "2026-12-11..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-10..2027-01-16",
+   "dates_covered": "2026-12-11..2027-01-16",
    "missing_dates": [
     "2027-01-05",
     "2027-01-06",
@@ -93,7 +93,7 @@
     "2027-01-15"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-28"
+   "probed_through": "2027-04-29"
   }
  },
  "films": {
@@ -221,28 +221,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-10",
-   "time": "21:30",
-   "film_key": "i-swear-e-piu-forte-di-me",
-   "film_it": "I SWEAR - E' più forte di me",
-   "film_original": "",
-   "cinema": "Cinema Diamante",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "21:30*",
-   "lang_source": "inferred: production G.B. 2026, director Kirk Jones",
-   "end_time": "23:30",
-   "runtime_min": 120,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261210T213000%2F20261210T233000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-07",
-   "is_new": false
-  },
   {
    "date": "2026-12-11",
    "time": "18:30",
@@ -1146,19 +1124,6 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [
-  {
-   "film": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-10",
-   "time": "18:30"
-  },
-  {
-   "film": "Dune C.A.",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-10",
-   "time": "19:00"
-  }
- ],
- "previous_run": "2026-12-10T14:12:54"
+ "removed_since_last_run": [],
+ "previous_run": "2026-12-10T20:54:39"
 }
