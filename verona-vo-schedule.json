@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-11T21:59:44",
+ "built_at": "2026-12-12T20:45:41",
  "timezone": "Europe/Rome",
- "content_hash": "c8cf0d6bbc771265",
+ "content_hash": "1af2b09855882038",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,35 +50,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-11..2027-01-18",
+   "dates_covered": "2026-12-12..2027-01-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-11..2027-01-28",
+   "dates_covered": "2026-12-12..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-11..2027-01-21",
+   "dates_covered": "2026-12-12..2027-01-21",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-11..2026-12-18",
+   "dates_covered": "2026-12-12..2026-12-18",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-11..2027-01-16",
+   "dates_covered": "2026-12-12..2027-01-16",
    "missing_dates": [
     "2027-01-05",
     "2027-01-06",
@@ -93,10 +93,25 @@
     "2027-01-15"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-04-29"
+   "probed_through": "2027-04-30"
   }
  },
  "films": {
+  "you-can-see-everything-c-a": {
+   "film_it": "You Can See Everything C.A.",
+   "film_original": "",
+   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/W2ipamWP3RtWnKSsbNExbIlaqUYixP32dOYgNv4y_resized_at_20261201184254.jpg",
+   "genres": [
+    "Documentario"
+   ],
+   "director": "",
+   "production": "",
+   "rating": "6+",
+   "original_guess": "you can see everything",
+   "release_year": "2026",
+   "trailer_url": "https://www.youtube.com/results?search_query=You+Can+See+Everything+trailer+2026",
+   "poster": "posters/you-can-see-everything-c-a.jpg"
+  },
   "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a": {
    "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
    "film_original": "",
@@ -112,21 +127,6 @@
    "release_year": "2026",
    "trailer_url": "https://www.youtube.com/results?search_query=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+trailer+2026",
    "poster": "posters/puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a.jpg"
-  },
-  "you-can-see-everything-c-a": {
-   "film_it": "You Can See Everything C.A.",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/W2ipamWP3RtWnKSsbNExbIlaqUYixP32dOYgNv4y_resized_at_20261201184254.jpg",
-   "genres": [
-    "Documentario"
-   ],
-   "director": "",
-   "production": "",
-   "rating": "6+",
-   "original_guess": "you can see everything",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=You+Can+See+Everything+trailer+2026",
-   "poster": "posters/you-can-see-everything-c-a.jpg"
   },
   "avengers-doomsday": {
    "film_it": "Avengers: Doomsday",
@@ -221,50 +221,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-12",
-   "time": "13:30",
-   "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
-   "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "JA",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "11",
-   "marker": "JP / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "15:29",
-   "runtime_min": 119,
-   "ticket_url": "https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579683",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T133000%2F20261212T152900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+13%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "18:30",
-   "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
-   "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "JA",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "11",
-   "marker": "JP / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "20:29",
-   "runtime_min": 119,
-   "ticket_url": "https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579572",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261212T183000%2F20261212T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-09",
-   "is_new": false
-  },
   {
    "date": "2026-12-13",
    "time": "18:10",
@@ -1106,9 +1062,15 @@
   {
    "film": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
    "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
+   "time": "13:30"
+  },
+  {
+   "film": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-12",
    "time": "18:30"
   }
  ],
- "previous_run": "2026-12-11T03:37:50"
+ "previous_run": "2026-12-11T21:59:44"
 }
