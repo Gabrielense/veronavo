@@ -1,13 +1,11 @@
-# Verona original-language screenings — updated 2026-12-12 20:45 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-13 19:57 (Europe/Rome)
 
-38 qualifying showtimes across 4 of the 5 cinemas tracked.
+36 qualifying showtimes across 4 of the 5 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sun 13 Dec | 18:10 | You Can See Everything C.A. | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579417) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T181000%2F20261213T210400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+18%3A10%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
-| Sun 13 Dec | 18:30 | Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A. | UCI Cinemas Verona | JA audio / IT subs | [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579574) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T183000%2F20261213T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 13 Dec | 20:30 | I SWEAR - E' più forte di me | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261213T203000%2F20261213T223000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Sun 13 Dec | 20:40 | BEHEMOTH! Una vita. Da Ricomporre. | Cinema Pindemonte | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+%E2%80%94+Cinema+Pindemonte&dates=20261213T204000%2F20261213T224500&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A40%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Tony+Gilroy%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Mon 14 Dec | 18:30 | Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A. | UCI Cinemas Verona | JA audio / IT subs | [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579576) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261214T183000%2F20261214T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -28,6 +26,9 @@
 | Sat 19 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577650) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261219T112000%2F20261219T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sat 19 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576875) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261219T114000%2F20261219T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sat 19 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576899) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261219T204000%2F20261219T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
+| Sun 20 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577654) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T112000%2F20261220T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
+| Sun 20 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576879) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T114000%2F20261220T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
+| Sun 20 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576893) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T204000%2F20261220T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 
 
 ## Full schedule
@@ -36,7 +37,6 @@
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sun 13 Dec | 18:10 | You Can See Everything C.A. | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579417) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T181000%2F20261213T210400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+18%3A10%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 13 Dec | 20:30 | I SWEAR - E' più forte di me | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+SWEAR+-+E%27+pi%C3%B9+forte+di+me+%E2%80%94+Cinema+Diamante&dates=20261213T203000%2F20261213T223000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Kirk+Jones%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Sun 13 Dec | 20:40 | BEHEMOTH! Una vita. Da Ricomporre. | Cinema Pindemonte | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=BEHEMOTH%21+Una+vita.+Da+Ricomporre.+%E2%80%94+Cinema+Pindemonte&dates=20261213T204000%2F20261213T224500&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A40%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Tony+Gilroy%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Mon 14 Dec | 20:00 | You Can See Everything C.A. | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579418) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261214T200000%2F20261214T225400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+20%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -85,15 +85,14 @@
 
 ## Other original-version
 
-- Sun 13 Dec 18:30 — Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579574) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261213T183000%2F20261213T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Mon 14 Dec 18:30 — Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579576) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261214T183000%2F20261214T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Tue 15 Dec 18:30 — Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579578) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261215T183000%2F20261215T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 
 
 ## Removed since last run
 
-- {'film': 'Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-12', 'time': '13:30'}
-- {'film': 'Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-12', 'time': '18:30'}
+- {'film': 'You Can See Everything C.A.', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-13', 'time': '18:10'}
+- {'film': 'Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-13', 'time': '18:30'}
 
 ## Cinemas
 
@@ -105,15 +104,15 @@
 
 ## Sources & coverage
 
-- Cinema Kappadue — ok, covered 2026-12-12..2027-01-18  
+- Cinema Kappadue — ok, covered 2026-12-13..2027-01-18  
   <https://cinemafiume.it/cinema/cinema-kappadue/>
-- Cinema Diamante — ok, covered 2026-12-12..2027-01-28  
+- Cinema Diamante — ok, covered 2026-12-13..2027-01-28  
   <https://cinemafiume.it/cinema/cinema-diamante/>
-- Cinema Fiume — ok, covered 2026-12-12..2027-01-21  
+- Cinema Fiume — ok, covered 2026-12-13..2027-01-21  
   <https://cinemafiume.it/cinema/cinema-fiume/>
-- Cinema Pindemonte — ok, covered 2026-12-12..2026-12-18  
+- Cinema Pindemonte — ok, covered 2026-12-13..2026-12-18  
   <https://cinemafiume.it/cinema/cinema-pindemonte/>
-- UCI Cinemas Verona — ok, covered 2026-12-12..2027-01-16, missing dates: 2027-01-05, 2027-01-06, 2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10, 2027-01-11, 2027-01-12, 2027-01-13, 2027-01-14, 2027-01-15  
+- UCI Cinemas Verona — ok, covered 2026-12-13..2027-01-16, missing dates: 2027-01-05, 2027-01-06, 2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10, 2027-01-11, 2027-01-12, 2027-01-13, 2027-01-14, 2027-01-15  
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>
 
 UCI: films start about 25 minutes after the printed time (about 15 for alternative-content events).
