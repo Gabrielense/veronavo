@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-14T02:00:05",
+ "built_at": "2026-12-14T22:42:35",
  "timezone": "Europe/Rome",
- "content_hash": "f2944c66837fba1c",
+ "content_hash": "fb959e8dd45b3d8e",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -71,14 +71,14 @@
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-15..2026-12-18",
+   "dates_covered": "2026-12-15..2026-12-23",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-14..2027-01-16",
+   "dates_covered": "2026-12-15..2027-01-16",
    "missing_dates": [
     "2027-01-05",
     "2027-01-06",
@@ -97,6 +97,22 @@
   }
  },
  "films": {
+  "avengers-doomsday": {
+   "film_it": "Avengers: Doomsday",
+   "film_original": "",
+   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/xnAHKwTiUthyK4aSreGkdTkJdIOPTeo45RBAl31H_resized_at_20261125155156.jpg",
+   "genres": [
+    "Azione",
+    "Fantascienza"
+   ],
+   "director": "",
+   "production": "",
+   "rating": "T",
+   "original_guess": "avengers doomsday",
+   "release_year": "2026",
+   "trailer_url": "https://www.youtube.com/results?search_query=Avengers%3A+Doomsday+trailer+2026",
+   "poster": "posters/avengers-doomsday.jpg"
+  },
   "you-can-see-everything-c-a": {
    "film_it": "You Can See Everything C.A.",
    "film_original": "",
@@ -127,22 +143,6 @@
    "release_year": "2026",
    "trailer_url": "https://www.youtube.com/results?search_query=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+trailer+2026",
    "poster": "posters/puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a.jpg"
-  },
-  "avengers-doomsday": {
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/xnAHKwTiUthyK4aSreGkdTkJdIOPTeo45RBAl31H_resized_at_20261125155156.jpg",
-   "genres": [
-    "Azione",
-    "Fantascienza"
-   ],
-   "director": "",
-   "production": "",
-   "rating": "T",
-   "original_guess": "avengers doomsday",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=Avengers%3A+Doomsday+trailer+2026",
-   "poster": "posters/avengers-doomsday.jpg"
   },
   "dune-parte-tre": {
    "film_it": "Dune - Parte Tre",
@@ -175,10 +175,21 @@
    "trailer_url": "https://www.youtube.com/results?search_query=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+trailer+2026",
    "poster": "posters/bts-world-tour-arirang-in-jakarta-live-viewing-c-a.jpg"
   },
+  "un-talento-per-il-crimine": {
+   "film_it": "UN TALENTO PER IL CRIMINE",
+   "film_original": "A talent for murder",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandinapg1-4.jpg",
+   "genres": [],
+   "director": "Anton Corbijn",
+   "production": "Australia 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=A+talent+for+murder+trailer+2026",
+   "poster": "posters/un-talento-per-il-crimine.jpg"
+  },
   "wild-horse-nine": {
    "film_it": "Wild Horse Nine",
    "film_original": "",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandinapg1-4.jpg",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-10.jpg",
    "genres": [],
    "director": "Martin McDonagh",
    "production": "USA/G.B. 2026",
@@ -189,60 +200,16 @@
   "l-essere-amato": {
    "film_it": "L'essere amato",
    "film_original": "El Ser Querido",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-10.jpg",
+   "poster_url": null,
    "genres": [],
    "director": "Rodrigo Sorogoyen",
    "production": "Spagna 2026",
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=El+Ser+Querido+trailer+2026",
-   "poster": "posters/l-essere-amato.jpg"
+   "poster": null
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-14",
-   "time": "18:30",
-   "film_key": "puella-magi-madoka-magica-il-risveglio-di-walpurgis-c-a",
-   "film_it": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "JA",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "11",
-   "marker": "JP / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "20:29",
-   "runtime_min": 119,
-   "ticket_url": "https://www.ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5116/10100/579576",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Puella+Magi+Madoka+Magica+-+Il+risveglio+di+Walpurgis+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261214T183000%2F20261214T202900&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+18%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:00",
-   "film_key": "you-can-see-everything-c-a",
-   "film_it": "You Can See Everything C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "15",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "22:54",
-   "runtime_min": 174,
-   "ticket_url": "https://www.ucicinemas.it/movies/you-can-see-everything/acquista/5116/10011/579418",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=You+Can+See+Everything+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261214T200000%2F20261214T225400&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+20%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
   {
    "date": "2026-12-15",
    "time": "18:30",
@@ -530,6 +497,28 @@
    "is_new": false
   },
   {
+   "date": "2026-12-18",
+   "time": "21:00",
+   "film_key": "dune-parte-tre",
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "cinema": "Cinema Fiume",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:00*",
+   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
+   "end_time": "23:30",
+   "runtime_min": 150,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Fiume&dates=20261218T210000%2F20261218T233000&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
    "date": "2026-12-19",
    "time": "11:20",
    "film_key": "dune-parte-tre",
@@ -662,6 +651,28 @@
    "is_new": false
   },
   {
+   "date": "2026-12-20",
+   "time": "21:00",
+   "film_key": "un-talento-per-il-crimine",
+   "film_it": "UN TALENTO PER IL CRIMINE",
+   "film_original": "A talent for murder",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:00*",
+   "lang_source": "inferred: production Australia 2026, director Anton Corbijn",
+   "end_time": "22:46",
+   "runtime_min": 106,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=UN+TALENTO+PER+IL+CRIMINE+%E2%80%94+Cinema+Diamante&dates=20261220T210000%2F20261220T224600&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+Australia+2026%2C+director+Anton+Corbijn%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
    "date": "2026-12-21",
    "time": "11:20",
    "film_key": "dune-parte-tre",
@@ -792,6 +803,28 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261222T114000%2F20261222T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-11-18",
    "is_new": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:30",
+   "film_key": "dune-parte-tre",
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "cinema": "Cinema Fiume",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:30*",
+   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
+   "end_time": "23:00",
+   "runtime_min": 150,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Fiume&dates=20261222T203000%2F20261222T230000&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-14",
+   "is_new": true
   },
   {
    "date": "2026-12-22",
@@ -948,6 +981,19 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-13T19:57:19"
+ "removed_since_last_run": [
+  {
+   "film": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-14",
+   "time": "18:30"
+  },
+  {
+   "film": "You Can See Everything C.A.",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-14",
+   "time": "20:00"
+  }
+ ],
+ "previous_run": "2026-12-14T02:00:05"
 }
