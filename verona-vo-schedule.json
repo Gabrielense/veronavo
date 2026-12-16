@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-16T15:59:44",
+ "built_at": "2026-12-16T23:08:34",
  "timezone": "Europe/Rome",
- "content_hash": "81214b3d7dcf92c6",
+ "content_hash": "98b9dd3933884964",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -190,28 +190,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-16",
-   "time": "20:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "23:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576892",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T204000%2F20261216T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-12-17",
    "time": "11:20",
@@ -848,22 +826,16 @@
    "ticket_url": null,
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Diamante&dates=20270204T213000%2F20270204T235500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-16",
-   "is_new": true
+   "is_new": false
   }
  ],
  "removed_since_last_run": [
   {
-   "film": "Dune - Parte Tre",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-16",
-   "time": "11:20"
-  },
-  {
    "film": "Avengers: Doomsday",
    "cinema": "UCI Cinemas Verona",
    "date": "2026-12-16",
-   "time": "11:40"
+   "time": "20:40"
   }
  ],
- "previous_run": "2026-12-16T01:14:01"
+ "previous_run": "2026-12-16T15:59:44"
 }
