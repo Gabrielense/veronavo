@@ -1,13 +1,11 @@
-# Verona original-language screenings — updated 2026-12-16 01:14 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-16 15:59 (Europe/Rome)
 
-31 qualifying showtimes across 3 of the 5 cinemas tracked.
+30 qualifying showtimes across 3 of the 5 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Wed 16 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577638) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T112000%2F20261216T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
-| Wed 16 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576858) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T114000%2F20261216T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Wed 16 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576892) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T204000%2F20261216T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Thu 17 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577642) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261217T112000%2F20261217T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Thu 17 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576865) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261217T114000%2F20261217T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -42,8 +40,6 @@
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Wed 16 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577638) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T112000%2F20261216T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
-| Wed 16 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576858) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T114000%2F20261216T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Wed 16 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576892) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T204000%2F20261216T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Thu 17 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577642) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261217T112000%2F20261217T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Thu 17 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576865) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261217T114000%2F20261217T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -87,12 +83,13 @@
 
 ## Other original-version
 
-_none_
+- Thu 4 Feb 21:30 — FJORD, Cinema Diamante (? audio / IT subs) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Diamante&dates=20270204T213000%2F20270204T235500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome)
 
 
 ## Removed since last run
 
-- {'film': 'Avengers: Doomsday', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-16', 'time': '00:05'}
+- {'film': 'Dune - Parte Tre', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-16', 'time': '11:20'}
+- {'film': 'Avengers: Doomsday', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-16', 'time': '11:40'}
 
 ## Cinemas
 
@@ -104,13 +101,13 @@ _none_
 
 ## Sources & coverage
 
-- Cinema Kappadue — ok, covered 2026-12-16..2027-01-18  
+- Cinema Kappadue — ok, covered 2026-12-16..2027-01-25  
   <https://cinemafiume.it/cinema/cinema-kappadue/>
-- Cinema Diamante — ok, covered 2026-12-16..2027-01-28  
+- Cinema Diamante — ok, covered 2026-12-16..2027-02-04  
   <https://cinemafiume.it/cinema/cinema-diamante/>
-- Cinema Fiume — ok, covered 2026-12-16..2027-01-21  
+- Cinema Fiume — ok, covered 2026-12-16..2027-01-28  
   <https://cinemafiume.it/cinema/cinema-fiume/>
-- Cinema Pindemonte — ok, covered 2026-12-16..2026-12-23  
+- Cinema Pindemonte — ok, covered 2026-12-16..2027-01-22  
   <https://cinemafiume.it/cinema/cinema-pindemonte/>
 - UCI Cinemas Verona — ok, covered 2026-12-16..2027-01-16, missing dates: 2027-01-05, 2027-01-06, 2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10, 2027-01-11, 2027-01-12, 2027-01-13, 2027-01-14, 2027-01-15  
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>

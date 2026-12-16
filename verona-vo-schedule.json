@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-16T01:14:01",
+ "built_at": "2026-12-16T15:59:44",
  "timezone": "Europe/Rome",
- "content_hash": "50993933fc52936f",
+ "content_hash": "81214b3d7dcf92c6",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -50,28 +50,28 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-16..2027-01-18",
+   "dates_covered": "2026-12-16..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-16..2027-01-28",
+   "dates_covered": "2026-12-16..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-16..2027-01-21",
+   "dates_covered": "2026-12-16..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-16..2026-12-23",
+   "dates_covered": "2026-12-16..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": false
   },
@@ -169,60 +169,27 @@
   "l-essere-amato": {
    "film_it": "L'essere amato",
    "film_original": "El Ser Querido",
-   "poster_url": null,
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-6.jpg",
    "genres": [],
    "director": "Rodrigo Sorogoyen",
    "production": "Spagna 2026",
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=El+Ser+Querido+trailer+2026",
+   "poster": "posters/l-essere-amato.jpg"
+  },
+  "fjord": {
+   "film_it": "FJORD",
+   "film_original": "",
+   "poster_url": null,
+   "genres": [],
+   "director": "Cristian Mungiu",
+   "production": "Norvegia, Romania, Svezia, Finlandia, Danimarca 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
    "poster": null
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-16",
-   "time": "11:20",
-   "film_key": "dune-parte-tre",
-   "film_it": "Dune - Parte Tre",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "13:40",
-   "runtime_min": 140,
-   "ticket_url": "https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577638",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T112000%2F20261216T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-16",
-   "time": "11:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 05",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "14:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576858",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261216T114000%2F20261216T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-12-16",
    "time": "20:40",
@@ -860,15 +827,43 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=L%27essere+amato+%E2%80%94+Cinema+Diamante&dates=20270128T213000%2F20270128T234500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+ES+%28inferred%3A+production+Spagna+2026%2C+director+Rodrigo+Sorogoyen%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-11-18",
    "is_new": false
+  },
+  {
+   "date": "2027-02-04",
+   "time": "21:30",
+   "film_key": "fjord",
+   "film_it": "FJORD",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "?",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:30*",
+   "lang_source": "inferred: undetermined (production Norvegia, Romania, Svezia, Finlandia, Danimarca 2026)",
+   "end_time": "23:55",
+   "runtime_min": 145,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=FJORD+%E2%80%94+Cinema+Diamante&dates=20270204T213000%2F20270204T235500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+%3F+%28inferred%3A+undetermined+%28production+Norvegia%2C+Romania%2C+Svezia%2C+Finlandia%2C+Danimarca+2026%29%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-16",
+   "is_new": true
   }
  ],
  "removed_since_last_run": [
   {
+   "film": "Dune - Parte Tre",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-16",
+   "time": "11:20"
+  },
+  {
    "film": "Avengers: Doomsday",
    "cinema": "UCI Cinemas Verona",
    "date": "2026-12-16",
-   "time": "00:05"
+   "time": "11:40"
   }
  ],
- "previous_run": "2026-12-14T22:42:35"
+ "previous_run": "2026-12-16T01:14:01"
 }
