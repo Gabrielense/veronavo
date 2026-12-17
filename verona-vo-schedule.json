@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-17T11:42:00",
+ "built_at": "2026-12-17T20:38:41",
  "timezone": "Europe/Rome",
- "content_hash": "c1146d23b9d65ac8",
+ "content_hash": "78c85a42b88045fd",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -52,7 +52,7 @@
    "status": "ok",
    "dates_covered": "2026-12-18..2027-01-25",
    "missing_dates": [],
-   "vo_footnote_present": false
+   "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
@@ -78,7 +78,7 @@
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-17..2027-01-16",
+   "dates_covered": "2026-12-17..2027-01-27",
    "missing_dates": [
     "2027-01-05",
     "2027-01-06",
@@ -89,8 +89,10 @@
     "2027-01-11",
     "2027-01-12",
     "2027-01-13",
-    "2027-01-14",
-    "2027-01-15"
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
    "probed_through": "2027-05-05"
@@ -144,6 +146,23 @@
    "trailer_url": "https://www.youtube.com/results?search_query=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+trailer+2026",
    "poster": "posters/bts-world-tour-arirang-in-jakarta-live-viewing-c-a.jpg"
   },
+  "gintama-the-movie-yoshiwara-in-fiamme-c-a": {
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/7h3xT3MQAMGsYSeY0cbvOnzmmV74fugpEwTcWa9C_resized_at_20261216183434.jpg",
+   "genres": [
+    "Animazione",
+    "Azione",
+    "Fantascienza"
+   ],
+   "director": "",
+   "production": "",
+   "rating": "10+",
+   "original_guess": "gintama the movie yoshiwara",
+   "release_year": "2027",
+   "trailer_url": "https://www.youtube.com/results?search_query=Gintama+the+movie+-+Yoshiwara+in+fiamme+trailer+2027",
+   "poster": "posters/gintama-the-movie-yoshiwara-in-fiamme-c-a.jpg"
+  },
   "un-talento-per-il-crimine": {
    "film_it": "UN TALENTO PER IL CRIMINE",
    "film_original": "A talent for murder",
@@ -190,28 +209,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-17",
-   "time": "20:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "23:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576897",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261217T204000%2F20261217T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-12-18",
    "time": "11:20",
@@ -741,6 +738,160 @@
    "is_new": false
   },
   {
+   "date": "2027-01-14",
+   "time": "19:00",
+   "film_key": "gintama-the-movie-yoshiwara-in-fiamme-c-a",
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 02",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:03",
+   "runtime_min": 123,
+   "ticket_url": "https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579799",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270114T190000%2F20270114T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-17",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
+   "film_key": "gintama-the-movie-yoshiwara-in-fiamme-c-a",
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 02",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:03",
+   "runtime_min": 123,
+   "ticket_url": "https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579800",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270115T190000%2F20270115T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-17",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "film_key": "gintama-the-movie-yoshiwara-in-fiamme-c-a",
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 02",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:03",
+   "runtime_min": 123,
+   "ticket_url": "https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579801",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270116T190000%2F20270116T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-17",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-17",
+   "time": "19:00",
+   "film_key": "gintama-the-movie-yoshiwara-in-fiamme-c-a",
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 02",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:03",
+   "runtime_min": 123,
+   "ticket_url": "https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579802",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270117T190000%2F20270117T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-17",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-18",
+   "time": "19:00",
+   "film_key": "gintama-the-movie-yoshiwara-in-fiamme-c-a",
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 02",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:03",
+   "runtime_min": 123,
+   "ticket_url": "https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579803",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270118T190000%2F20270118T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-17",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-19",
+   "time": "19:00",
+   "film_key": "gintama-the-movie-yoshiwara-in-fiamme-c-a",
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 02",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:03",
+   "runtime_min": 123,
+   "ticket_url": "https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579804",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270119T190000%2F20270119T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-17",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-20",
+   "time": "19:00",
+   "film_key": "gintama-the-movie-yoshiwara-in-fiamme-c-a",
+   "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "JA",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 02",
+   "price_from": "11",
+   "marker": "JP / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "21:03",
+   "runtime_min": 123,
+   "ticket_url": "https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579805",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270120T190000%2F20270120T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-17",
+   "is_new": true
+  },
+  {
    "date": "2027-01-28",
    "time": "21:30",
    "film_key": "l-essere-amato",
@@ -787,17 +938,11 @@
  ],
  "removed_since_last_run": [
   {
-   "film": "Dune - Parte Tre",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-17",
-   "time": "11:20"
-  },
-  {
    "film": "Avengers: Doomsday",
    "cinema": "UCI Cinemas Verona",
    "date": "2026-12-17",
-   "time": "11:40"
+   "time": "20:40"
   }
  ],
- "previous_run": "2026-12-16T23:08:34"
+ "previous_run": "2026-12-17T11:42:00"
 }
