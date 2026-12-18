@@ -15,6 +15,8 @@
   },
   "Cinema Kappadue": {
    "address": "Via Antonio Rosmini 1, 37123 Verona",
+   "lat": "45.4398434",
+   "lon": "10.9814551",
    "phone": "045 8005895",
    "site": "https://cinemafiume.it/cinema/cinema-kappadue/",
    "note": "Original-version slots are marked with * on the cinema's own programme; subtitles are Italian.",
@@ -23,6 +25,8 @@
   },
   "Cinema Diamante": {
    "address": "Via Pietro Zecchinato 5, 37136 Verona",
+   "lat": "45.4203812",
+   "lon": "10.9735020",
    "phone": "045 509911",
    "site": "https://cinemafiume.it/cinema/cinema-diamante/",
    "note": "Original-version slots are marked with * on the cinema's own programme; subtitles are Italian.",
@@ -31,6 +35,8 @@
   },
   "Cinema Fiume": {
    "address": "Vicolo Cere 14, 37123 Verona",
+   "lat": "45.4427184",
+   "lon": "10.9770895",
    "phone": "045 8002050",
    "site": "https://cinemafiume.it/cinema/cinema-fiume/",
    "note": "Part of the Cinema Fiume group; original-version slots would be marked with *.",
@@ -39,6 +45,8 @@
   },
   "Cinema Pindemonte": {
    "address": "Via Sabotino 2/b, 37123 Verona",
+   "lat": "45.4565988",
+   "lon": "10.9820694",
    "phone": "045 913591",
    "site": "https://cinemafiume.it/cinema/cinema-pindemonte/",
    "note": "Part of the Cinema Fiume group; original-version slots would be marked with *.",
@@ -47,6 +55,8 @@
   },
   "Multisala Rivoli": {
    "address": "Piazza Brà 10, 37121 Verona",
+   "lat": "45.4395880",
+   "lon": "10.9926450",
    "phone": "045 8032935",
    "site": "https://www.multisalarivoli.it/",
    "note": "Original-version screenings are listed as a film of their own, labelled ORIG. VERSION with the audio language stated; subtitles are Italian.",

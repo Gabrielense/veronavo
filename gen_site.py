@@ -23,6 +23,8 @@ HTML = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verona in Original Language</title>
 <meta name="description" content="Every film screening in Verona with English audio, English subtitles or Spanish original audio - across UCI Verona, The Space Verona, Multisala Rivoli and the Cinema Fiume group.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}
@@ -120,21 +122,51 @@ h2 .count{color:var(--dim);font-weight:400;font-size:.85rem;margin-left:6px}
 .sh .a .box{color:var(--dim);font-size:.72rem;padding:5px 2px}
 .more{background:none;border:0;color:var(--accent2);font:inherit;font-size:.82rem;font-weight:600;
  cursor:pointer;padding:7px 0 0;text-align:left}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:12px;margin-top:14px}
-.tcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
-.tcard h3{margin:0 0 4px;font-size:1rem}
-.tcard .ad{color:var(--dim);font-size:.87rem;margin:0 0 8px}
-.tcard .nt{color:var(--dim);font-size:.78rem;margin:8px 0 0;line-height:1.45}
-.tcard .lk{display:flex;gap:7px;flex-wrap:wrap;margin-top:4px}
 .pill{font-size:.76rem;text-decoration:none;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font-weight:600}
 .pill.m{color:var(--accent2);border-color:color-mix(in srgb,var(--accent2) 40%,transparent)}
-.tcard .cnt{font-size:.74rem;color:var(--dim);margin-top:9px}
+.cmap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:12px;margin-top:14px;align-items:start}
+#map{height:460px;border-radius:var(--r);border:1px solid var(--line);background:var(--bg2);z-index:0}
+#map .nomap{color:var(--dim);padding:22px;text-align:center}
+.clist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;max-height:460px;overflow:auto}
+.cin{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:11px 13px;cursor:pointer;
+ display:grid;grid-template-columns:30px 1fr;gap:4px 11px;align-items:start;transition:border-color .15s}
+.cin:hover,.cin:focus-visible{border-color:color-mix(in srgb,var(--accent2) 55%,transparent);outline:0}
+.cin.on{border-color:var(--accent)}
+.cin .n{grid-row:1/3;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;
+ font-size:.82rem;display:flex;align-items:center;justify-content:center}
+.cin h3{margin:0;font-size:.97rem;line-height:1.25}
+.cin h3 a{text-decoration:none}
+.cin h3 a:hover{text-decoration:underline}
+.cin .ad{color:var(--dim);font-size:.8rem;margin:0}
+.cin .lk{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:5px}
+.pin{width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem/30px ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+ text-align:center;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.55);box-sizing:border-box;line-height:26px}
+.pin.on{background:#fff;color:var(--accent)}
+.leaflet-container{font:inherit}
+/* OSM's standard tiles, inverted to sit in the dark page */
+.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.88) saturate(.6)}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--card);color:var(--txt);border:1px solid var(--line)}
+.leaflet-popup-content{margin:12px 14px;font-size:.85rem;line-height:1.45}
+.leaflet-popup-content h3{margin:0 0 3px;font-size:1rem}
+.leaflet-popup-content .ad{color:var(--dim);margin:0 0 4px}
+.leaflet-popup-content .ct{margin:0 0 8px}
+.leaflet-popup-content .lk{display:flex;gap:6px;flex-wrap:wrap}
+.leaflet-container .leaflet-popup-content a{color:var(--txt)}
+.leaflet-container .leaflet-popup-content a.pill.m{color:var(--accent2)}
+.leaflet-container a.leaflet-popup-close-button{color:var(--dim)}
+.leaflet-control-attribution{background:rgba(14,16,20,.75)!important;color:var(--dim)!important}
+.leaflet-control-attribution a{color:var(--accent2)!important}
+.leaflet-bar a{background:var(--card);color:var(--txt);border-bottom-color:var(--line)}
+.leaflet-bar a:hover{background:var(--bg2)}
 .empty{color:var(--dim);background:var(--card);border:1px dashed var(--line);border-radius:var(--r);padding:22px;text-align:center}
 footer{margin:46px 0 30px;padding-top:20px;border-top:1px solid var(--line);color:var(--dim);font-size:.82rem;line-height:1.6}
 footer h3{color:var(--txt);font-size:.92rem;margin:0 0 8px}
 footer ul{margin:0 0 14px;padding-left:18px}
 footer a{color:var(--accent2)}
 @media (max-width:620px){
+ .cmap{grid-template-columns:1fr}
+ #map{height:340px}
+ .clist{max-height:none}
  .film{grid-template-columns:72px 1fr;gap:12px}
  .film>img{width:72px;height:108px}
  .sh{grid-template-columns:1fr auto;gap:4px 10px;padding:9px}
@@ -149,7 +181,7 @@ footer a{color:var(--accent2)}
  .acts{grid-column:1/-1;flex-direction:row;min-width:0}
  .btn{flex:1}
 }
-@media print{.filters,.acts,.hide,.hpanel{display:none}body{background:#fff;color:#000}}
+@media print{#map,.filters,.acts,.hide,.hpanel{display:none}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
@@ -175,9 +207,9 @@ footer a{color:var(--accent2)}
  <div id="schedule" hidden></div>
 
 
- <h2>The five cinemas</h2>
- <p class="hint">Tap a map link to open it in Google Maps, or get directions from where you are.</p>
- <div class="cards" id="theaters"></div>
+ <h2>Where to watch</h2>
+ <p class="hint" id="cinemaHint">Tap a pin or a cinema for its website and directions.</p>
+ <div class="cmap"><div id="map" role="region" aria-label="Map of cinemas"></div><ul class="clist" id="theaters"></ul></div>
 </main>
 
 <footer class="wrap">
@@ -427,18 +459,64 @@ function renderNext(){
 }
 
 
+// Cinemas map. Counts come from LIVE (every showtime not yet over), not visible():
+// whether a cinema shows original-language films doesn't depend on what the visitor hid.
+// A cinema with nothing upcoming is left off both the map and the list.
+let MAP=null,PINS={};
 function renderTheaters(){
- document.getElementById('theaters').innerHTML=Object.entries(D.theaters).map(([n,t])=>{
-  const cnt=visible().filter(s=>s.cinema===n).length;
-  return `<div class="tcard"><h3>${esc(n)}</h3><p class="ad">${esc(t.address)}`+
-  (t.phone?`<br>tel ${esc(t.phone)}`:'')+`</p>
-   <div class="lk">
-    <a class="pill m" href="${esc(t.map_url)}" target="_blank" rel="noopener noreferrer">Map</a>
-    <a class="pill m" href="${esc(t.directions_url)}" target="_blank" rel="noopener noreferrer">Directions</a>
-    <a class="pill" href="${esc(t.site)}" target="_blank" rel="noopener noreferrer">Programme</a>
-   </div>
-   <p class="cnt">${cnt} original-language showtime${cnt===1?'':'s'} listed</p>
-   <p class="nt">${esc(t.note)} ${esc(t.booking_note)}</p></div>`;}).join('');
+ if(MAP)return; // nothing here depends on hidden films, so draw once and keep the visitor's view
+ const cnt={};LIVE.forEach(s=>{cnt[s.cinema]=(cnt[s.cinema]||0)+1;});
+ const shown=Object.entries(D.theaters).filter(([n,t])=>cnt[n]>0)
+  .sort((a,b)=>cnt[b[0]]-cnt[a[0]]||a[0].localeCompare(b[0]));
+ const off=Object.keys(D.theaters).filter(n=>!cnt[n]);
+ const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener noreferrer"`;
+ const n_=c=>`${c} original-language showtime${c===1?'':'s'}`;
+ const links=t=>`<a class="pill" ${ext(t.site)}>Website &#8599;</a><a class="pill m" ${ext(t.directions_url)}>Directions &#8599;</a>`;
+ document.getElementById('cinemaHint').textContent='Tap a pin or a cinema for its website and directions. '+
+  (off.length?'Cinemas with no original-language showtimes coming up are left off ('+off.join(', ')+').':'');
+ const list=document.getElementById('theaters');
+ list.innerHTML=shown.length?shown.map(([n,t])=>
+  `<li class="cin" tabindex="0" data-c="${esc(n)}"><span class="n">${cnt[n]}</span>`+
+  `<h3><a ${ext(t.site)}>${esc(n)}</a></h3><p class="ad">${esc(t.address)}</p>`+
+  `<div class="lk">${links(t)}</div></li>`).join('')
+  :'<li class="empty">No cinema has original-language showtimes coming up.</li>';
+ const el=document.getElementById('map');
+ if(typeof L==='undefined'){el.innerHTML='<p class="nomap">The map could not load. The cinemas are listed alongside.</p>';return;}
+ if(!MAP){
+  MAP=L.map(el,{scrollWheelZoom:false,zoomControl:true});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
+   attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(MAP);
+  MAP.on('popupclose',()=>select(null));
+ }
+ Object.values(PINS).forEach(m=>m.remove());PINS={};
+ const pts=[];
+ shown.forEach(([n,t])=>{
+  if(!t.lat||!t.lon)return;
+  const ll=[+t.lat,+t.lon];pts.push(ll);
+  const m=L.marker(ll,{title:n,alt:n,icon:L.divIcon({className:'',html:`<div class="pin">${cnt[n]}</div>`,iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-14]})})
+   .bindPopup(`<h3><a ${ext(t.site)}>${esc(n)}</a></h3><p class="ad">${esc(t.address)}`+(t.phone?` &middot; tel ${esc(t.phone)}`:'')+
+    `</p><p class="ct">${n_(cnt[n])} coming up</p><div class="lk">${links(t)}</div>`,{autoPanPaddingTopLeft:[54,12],autoPanPaddingBottomRight:[12,30]})
+   .on('click',()=>select(n)).addTo(MAP);
+  PINS[n]=m;
+ });
+ if(pts.length===1)MAP.setView(pts[0],14);else if(pts.length)MAP.fitBounds(pts,{padding:[34,34]});
+ else MAP.setView([45.438,10.993],12);
+ list.querySelectorAll('.cin').forEach(li=>{
+  const go=()=>{const m=PINS[li.dataset.c];if(!m)return;
+   MAP.flyTo(m.getLatLng(),Math.max(MAP.getZoom(),14),{duration:.6});m.openPopup();select(li.dataset.c);
+   if(matchMedia('(max-width:620px)').matches)el.scrollIntoView({behavior:'smooth',block:'center'});};
+  li.addEventListener('click',e=>{if(!e.target.closest('a'))go();});
+  li.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('a')){e.preventDefault();go();}});
+ });
+}
+function select(n){
+ const list=document.getElementById('theaters');
+ list.querySelectorAll('.cin').forEach(li=>{li.classList.toggle('on',li.dataset.c===n);
+  // keep the chosen cinema in sight in the list's own scroll box (desktop), without moving the page
+  if(li.dataset.c===n&&list.scrollHeight>list.clientHeight){
+   const top=li.offsetTop-list.offsetTop;
+   if(top<list.scrollTop||top+li.offsetHeight>list.scrollTop+list.clientHeight)list.scrollTo({top:top-8,behavior:'smooth'});}});
+ Object.entries(PINS).forEach(([k,m])=>{const p=m.getElement()&&m.getElement().querySelector('.pin');if(p)p.classList.toggle('on',k===n);});
 }
 
 function renderFooter(){
