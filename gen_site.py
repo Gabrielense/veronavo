@@ -163,6 +163,10 @@ footer{margin:46px 0 30px;padding-top:20px;border-top:1px solid var(--line);colo
 footer h3{color:var(--txt);font-size:.92rem;margin:0 0 8px}
 footer ul{margin:0 0 14px;padding-left:18px}
 footer a{color:var(--accent2)}
+.more-info summary{display:inline-block;cursor:pointer;list-style:none;color:var(--dim);font-size:.78rem;padding:4px 11px;border:1px solid var(--line);border-radius:999px;margin-bottom:14px;user-select:none}
+.more-info summary::-webkit-details-marker{display:none}
+.more-info summary:hover,.more-info summary:focus-visible{color:var(--txt);border-color:var(--dim);outline:0}
+.more-info[open] summary{color:var(--txt)}
 @media (max-width:620px){
  .cmap{grid-template-columns:1fr}
  #map{height:340px}
@@ -213,6 +217,8 @@ footer a{color:var(--accent2)}
 </main>
 
 <footer class="wrap">
+ <details class="more-info">
+ <summary>View notes &amp; sources</summary>
  <h3>How to read this</h3>
  <ul>
   <li><strong>UCI Verona</strong> labels each showtime with its audio and subtitle languages. The printed time is the admission time &mdash; the film itself starts about <strong>25 minutes later</strong> (about 15 for alternative-content events).</li>
@@ -224,6 +230,7 @@ footer a{color:var(--accent2)}
  </ul>
  <h3>Sources &amp; coverage</h3>
  <ul id="sources"></ul>
+ </details>
  <p id="credit"></p>
 </footer>
 
