@@ -58,6 +58,9 @@ from a source that states it for the same film (UCI or Rivoli), recorded as e.g.
 `"same film listed with EN audio at UCI Cinemas Verona"`; with no such source it shows `?`.
 The Space sits behind Cloudflare, which answers bursts of requests with HTTP 401, so the
 builder makes a single call (it returns every date) and retries it with long pauses.
+**Cloudflare refuses GitHub's runners outright (HTTP 403)**, so the scheduled workflow
+cannot refresh The Space: its showtimes update only when `build/update.py` runs from a
+home connection, and the workflow carries the last ones forward in between.
 
 ## Files
 

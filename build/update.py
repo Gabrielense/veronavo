@@ -134,7 +134,9 @@ def fetch_rivoli():
 
 def fetch_space():
     """One call returns every date. Cloudflare answers bursts with 401, so the
-    call is made once and retried with long pauses rather than per date."""
+    call is made once and retried with long pauses rather than per date.
+    From GitHub Actions it answers 403 every time: The Space refreshes only when
+    the build runs from a home connection, and in between its showtimes are carried."""
     out=os.path.join(RAW,'thespace.json')
     if os.path.exists(out): os.remove(out)
     url=SPACE_API.format(cid=SPACE_CINEMA_ID)
@@ -148,6 +150,9 @@ def fetch_space():
                 log(f"  space  ok (attempt {attempt+1})"); return
         except Exception: pass
         log(f"  space  attempt {attempt+1}: HTTP {code}")
+        # 403 is Cloudflare refusing this network outright (it does so for GitHub's
+        # runners); only 401/429/5xx are the passing rate limit worth waiting out
+        if code=='403': break
     if os.path.exists(out): os.remove(out)
 
 # ---------------------------------------------------------------- Fiume parsing
