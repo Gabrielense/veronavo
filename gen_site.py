@@ -132,6 +132,13 @@ h2 .count{color:var(--dim);font-weight:400;font-size:.85rem;margin-left:6px}
  display:grid;grid-template-columns:30px 1fr;gap:4px 11px;align-items:start;transition:border-color .15s}
 .cin:hover,.cin:focus-visible{border-color:color-mix(in srgb,var(--accent2) 55%,transparent);outline:0}
 .cin.on{border-color:var(--accent)}
+.cin.zero{opacity:.62}
+.cin.zero .n,.pin.zero{background:#4b5563}
+.pin.zero.on{background:#fff;color:#4b5563}
+.cin h3,.cin .ad{grid-column:2}
+.cin .zs{font-style:italic}
+#cinemaHint .tog{margin-left:2px;cursor:pointer;font:inherit;font-size:.76rem;font-weight:600}
+#cinemaHint .tog[aria-pressed="true"]{color:var(--accent2);border-color:color-mix(in srgb,var(--accent2) 40%,transparent)}
 .cin .n{grid-row:1/3;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;
  font-size:.82rem;display:flex;align-items:center;justify-content:center}
 .cin h3{margin:0;font-size:.97rem;line-height:1.25}
@@ -466,27 +473,42 @@ function renderNext(){
 }
 
 
-// Cinemas map. Counts come from LIVE (every showtime not yet over), not visible():
-// whether a cinema shows original-language films doesn't depend on what the visitor hid.
-// A cinema with nothing upcoming is left off both the map and the list.
-let MAP=null,PINS={};
+// Cinemas map. Counts come from visible(): a cinema whose films the visitor has all
+// hidden drops off like one with nothing upcoming. "Show all cinemas" brings every
+// cinema back, the empty ones with a grey pin.
+let MAP=null,PINS={},SHOW_ALL=false,PIN_SET='',SEL=null;
 function renderTheaters(){
- if(MAP)return; // nothing here depends on hidden films, so draw once and keep the visitor's view
- const cnt={};LIVE.forEach(s=>{cnt[s.cinema]=(cnt[s.cinema]||0)+1;});
- const shown=Object.entries(D.theaters).filter(([n,t])=>cnt[n]>0)
-  .sort((a,b)=>cnt[b[0]]-cnt[a[0]]||a[0].localeCompare(b[0]));
- const off=Object.keys(D.theaters).filter(n=>!cnt[n]);
+ const sel=SEL,cnt={},live={}; // removing an open pin below fires popupclose, which clears SEL
+ visible().forEach(s=>{cnt[s.cinema]=(cnt[s.cinema]||0)+1;});
+ LIVE.forEach(s=>{live[s.cinema]=(live[s.cinema]||0)+1;});
+ const all=Object.entries(D.theaters);
+ const off=all.filter(([n])=>!cnt[n]).map(([n])=>n);
+ const shown=all.filter(([n])=>SHOW_ALL||cnt[n]>0)
+  .sort((a,b)=>(cnt[b[0]]||0)-(cnt[a[0]]||0)||a[0].localeCompare(b[0]));
  const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener noreferrer"`;
- const n_=c=>`${c} original-language showtime${c===1?'':'s'}`;
+ const status=n=>cnt[n]?`${cnt[n]} original-language showtime${cnt[n]===1?'':'s'} coming up`:
+  live[n]?'Only films you have hidden are showing here':'No original-language showtimes coming up';
  const links=t=>`<a class="pill" ${ext(t.site)}>Website &#8599;</a><a class="pill m" ${ext(t.directions_url)}>Directions &#8599;</a>`;
- document.getElementById('cinemaHint').textContent='Tap a pin or a cinema for its website and directions. '+
-  (off.length?'Cinemas with no original-language showtimes coming up are left off ('+off.join(', ')+').':'');
+ const hint=document.getElementById('cinemaHint');
+ hint.innerHTML='Tap a pin or a cinema for its website and directions. '+
+  (off.length&&!SHOW_ALL?`${off.length===1?'One cinema is':off.length+' cinemas are'} left off: nothing in original language coming up, or only films you have hidden. `:'')+
+  (off.length?`<button type="button" class="pill tog" id="allCin" aria-pressed="${SHOW_ALL}">${SHOW_ALL?'Only cinemas with films':'Show all cinemas'}</button>`:'');
+ const tog=document.getElementById('allCin');
+ if(tog)tog.onclick=()=>{SHOW_ALL=!SHOW_ALL;renderTheaters();};
  const list=document.getElementById('theaters');
  list.innerHTML=shown.length?shown.map(([n,t])=>
-  `<li class="cin" tabindex="0" data-c="${esc(n)}"><span class="n">${cnt[n]}</span>`+
+  `<li class="cin${cnt[n]?'':' zero'}${n===SEL?' on':''}" tabindex="0" data-c="${esc(n)}"><span class="n">${cnt[n]||0}</span>`+
   `<h3><a ${ext(t.site)}>${esc(n)}</a></h3><p class="ad">${esc(t.address)}</p>`+
+  (cnt[n]?'':`<p class="ad zs">${status(n)}</p>`)+
   `<div class="lk">${links(t)}</div></li>`).join('')
-  :'<li class="empty">No cinema has original-language showtimes coming up.</li>';
+  :'<li class="empty">No cinema has original-language films coming up that you haven&rsquo;t hidden.</li>';
+ list.querySelectorAll('.cin').forEach(li=>{
+  const go=()=>{select(li.dataset.c);const m=PINS[li.dataset.c];if(!m)return;
+   MAP.flyTo(m.getLatLng(),Math.max(MAP.getZoom(),14),{duration:.6});m.openPopup();select(li.dataset.c);
+   if(matchMedia('(max-width:620px)').matches)document.getElementById('map').scrollIntoView({behavior:'smooth',block:'center'});};
+  li.addEventListener('click',e=>{if(!e.target.closest('a'))go();});
+  li.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('a')){e.preventDefault();go();}});
+ });
  const el=document.getElementById('map');
  if(typeof L==='undefined'){el.innerHTML='<p class="nomap">The map could not load. The cinemas are listed alongside.</p>';return;}
  if(!MAP){
@@ -495,28 +517,29 @@ function renderTheaters(){
    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(MAP);
   MAP.on('popupclose',()=>select(null));
  }
+ const openN=Object.keys(PINS).find(k=>PINS[k].isPopupOpen());
  Object.values(PINS).forEach(m=>m.remove());PINS={};
  const pts=[];
  shown.forEach(([n,t])=>{
   if(!t.lat||!t.lon)return;
   const ll=[+t.lat,+t.lon];pts.push(ll);
-  const m=L.marker(ll,{title:n,alt:n,icon:L.divIcon({className:'',html:`<div class="pin">${cnt[n]}</div>`,iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-14]})})
+  const m=L.marker(ll,{title:n,alt:n,zIndexOffset:cnt[n]?100:0,
+    icon:L.divIcon({className:'',html:`<div class="pin${cnt[n]?'':' zero'}${n===sel?' on':''}">${cnt[n]||0}</div>`,iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-14]})})
    .bindPopup(`<h3><a ${ext(t.site)}>${esc(n)}</a></h3><p class="ad">${esc(t.address)}`+(t.phone?` &middot; tel ${esc(t.phone)}`:'')+
-    `</p><p class="ct">${n_(cnt[n])} coming up</p><div class="lk">${links(t)}</div>`,{autoPanPaddingTopLeft:[54,12],autoPanPaddingBottomRight:[12,30]})
+    `</p><p class="ct">${status(n)}</p><div class="lk">${links(t)}</div>`,{autoPanPaddingTopLeft:[54,12],autoPanPaddingBottomRight:[12,30]})
    .on('click',()=>select(n)).addTo(MAP);
   PINS[n]=m;
  });
- if(pts.length===1)MAP.setView(pts[0],14);else if(pts.length)MAP.fitBounds(pts,{padding:[34,34]});
- else MAP.setView([45.438,10.993],12);
- list.querySelectorAll('.cin').forEach(li=>{
-  const go=()=>{const m=PINS[li.dataset.c];if(!m)return;
-   MAP.flyTo(m.getLatLng(),Math.max(MAP.getZoom(),14),{duration:.6});m.openPopup();select(li.dataset.c);
-   if(matchMedia('(max-width:620px)').matches)el.scrollIntoView({behavior:'smooth',block:'center'});};
-  li.addEventListener('click',e=>{if(!e.target.closest('a'))go();});
-  li.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('a')){e.preventDefault();go();}});
- });
+ if(openN&&PINS[openN])PINS[openN].openPopup();
+ select(sel&&shown.some(([n])=>n===sel)?sel:null);
+ // Re-frame only when the set of pins changes, so hiding a film elsewhere doesn't jolt the map
+ const key=shown.map(([n])=>n).sort().join('|');
+ if(key!==PIN_SET){PIN_SET=key;
+  if(pts.length===1)MAP.setView(pts[0],14);else if(pts.length)MAP.fitBounds(pts,{padding:[34,34]});
+  else MAP.setView([45.438,10.993],12);}
 }
 function select(n){
+ SEL=n;
  const list=document.getElementById('theaters');
  list.querySelectorAll('.cin').forEach(li=>{li.classList.toggle('on',li.dataset.c===n);
   // keep the chosen cinema in sight in the list's own scroll box (desktop), without moving the page
