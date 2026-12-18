@@ -14,8 +14,14 @@ Sources (the cinemas' own listings only -- never aggregators):
                           Each version carries language.name + subtitles.name.
                           NOTE: www.ucicinemas.it itself sits behind a Queue-it waiting room
                           and cannot be curled; the backend API can.
+  * Multisala Rivoli    : static HTML on 18tickets. The original version is a film page
+                          of its own, labelled "ORIG. VERSION" and stating "Lingua: INGLESE".
+  * The Space Verona    : JSON API behind Cloudflare, one call for every date.
+                          Sessions are tagged "LINGUA ORIGINALE" without naming the language.
+  Rivoli and The Space are SOFT sources: if one cannot be read, its last known showtimes
+  are carried forward and the rest of the update still publishes.
 """
-import json,os,re,sys,html,glob,datetime,urllib.parse,subprocess,collections,hashlib
+import json,os,re,sys,html,glob,time,datetime,urllib.parse,subprocess,collections,hashlib
 
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW=os.path.join(ROOT,'build','raw')
@@ -34,6 +40,19 @@ UCI_LEAD_MIN=25
 FIUME={'cinema-kappadue':'Cinema Kappadue','cinema-diamante':'Cinema Diamante',
        'cinema-fiume':'Cinema Fiume','cinema-pindemonte':'Cinema Pindemonte'}
 HORIZON=140  # days of UCI dates to probe
+UA='Mozilla/5.0'
+
+RIVOLI='Multisala Rivoli'
+RIVOLI_SITE='https://www.multisalarivoli.it'
+SPACE='The Space Cinema Verona'
+SPACE_CINEMA_ID='1023'
+SPACE_API=('https://www.thespacecinema.it/api/microservice/showings/cinemas/{cid}/films'
+           '?minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true')
+SOFT_SOURCES=(RIVOLI,SPACE)
+# Rivoli states the audio language as an Italian word
+IT_LANG={'INGLESE':'EN','SPAGNOLO':'ES','FRANCESE':'FR','TEDESCO':'DE','GIAPPONESE':'JA',
+         'COREANO':'KO','ITALIANO':'IT','PORTOGHESE':'PT','CINESE':'ZH','DANESE':'DA',
+         'SVEDESE':'SV','NORVEGESE':'NO','RUSSO':'RU','HINDI':'HI'}
 
 THEATERS={
  "UCI Cinemas Verona":{"address":"Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -57,6 +76,15 @@ THEATERS={
    "site":"https://cinemafiume.it/cinema/cinema-pindemonte/",
    "note":"Part of the Cinema Fiume group; original-version slots would be marked with *.",
    "online_tickets":False,"booking_note":"No online ticketing — box office only."},
+ RIVOLI:{"address":"Piazza Brà 10, 37121 Verona","phone":"045 8032935",
+   "site":"https://www.multisalarivoli.it/",
+   "note":"Original-version screenings are listed as a film of their own, labelled ORIG. VERSION with the audio language stated; subtitles are Italian.",
+   "online_tickets":True,"booking_note":"Tickets on sale online from the film's page."},
+ SPACE:{"address":"Via Trentino 1, La Grande Mela Shoppingland, 37060 Lugagnano di Sona VR",
+   "lat":"45.4396384","lon":"10.8645705","phone":None,
+   "site":"https://www.thespacecinema.it/cinema/verona/al-cinema",
+   "note":"Multiplex at La Grande Mela, Sona. Original-language sessions are tagged LINGUA ORIGINALE without naming the language; the audio shown here comes from another cinema's listing of the same film.",
+   "online_tickets":True,"booking_note":"Tickets on sale online, per showtime."},
 }
 
 MONTHS={'gennaio':1,'febbraio':2,'marzo':3,'aprile':4,'maggio':5,'giugno':6,'luglio':7,
@@ -89,6 +117,38 @@ def fetch():
         subprocess.run(['curl','-s','--max-time','120']+args,check=False)
     got=len(glob.glob(os.path.join(RAW,'uci','*.json')))
     log(f"  uci    {got}/{len(dates)} day files")
+    fetch_rivoli(); fetch_space()
+
+def fetch_rivoli():
+    d=os.path.join(RAW,'rivoli'); os.makedirs(d,exist_ok=True)
+    for old in glob.glob(os.path.join(d,'*.html')): os.remove(old)
+    home=os.path.join(d,'home.html')
+    subprocess.run(['curl','-sL','--max-time','60','-A',UA,'-o',home,RIVOLI_SITE+'/'],check=False)
+    s=open(home,encoding='utf-8',errors='replace').read() if os.path.exists(home) else ''
+    # the home page lists every film on sale; there is no separate programme page
+    ids=sorted(set(re.findall(r'multisalarivoli\.it/film/(\d+)',s)))
+    args=[]
+    for i in ids: args+=['-o',os.path.join(d,f'{i}.html'),f'{RIVOLI_SITE}/film/{i}']
+    if args: subprocess.run(['curl','-sL','--max-time','120','-A',UA]+args,check=False)
+    log(f"  rivoli {len(ids)} film pages")
+
+def fetch_space():
+    """One call returns every date. Cloudflare answers bursts with 401, so the
+    call is made once and retried with long pauses rather than per date."""
+    out=os.path.join(RAW,'thespace.json')
+    if os.path.exists(out): os.remove(out)
+    url=SPACE_API.format(cid=SPACE_CINEMA_ID)
+    for attempt in range(4):
+        if attempt: time.sleep(30*attempt)
+        r=subprocess.run(['curl','-s','--max-time','60','-A',UA,'-H','Accept: application/json',
+                          '-o',out,'-w','%{http_code}',url],capture_output=True,text=True,check=False)
+        code=r.stdout.strip()
+        try:
+            if code=='200' and isinstance(json.load(open(out)).get('result'),list):
+                log(f"  space  ok (attempt {attempt+1})"); return
+        except Exception: pass
+        log(f"  space  attempt {attempt+1}: HTTP {code}")
+    if os.path.exists(out): os.remove(out)
 
 # ---------------------------------------------------------------- Fiume parsing
 def fiume_tokens(path):
@@ -150,6 +210,68 @@ def parse_fiume():
                           'poster':poster,'shows':shows})
         out[name]={'status':'ok','films':films,'has_vo_note':note}
     return out
+
+# ---------------------------------------------------------------- Rivoli parsing
+def parse_rivoli():
+    d=os.path.join(RAW,'rivoli'); films=[]
+    pages=[p for p in sorted(glob.glob(os.path.join(d,'*.html'))) if not p.endswith('home.html')]
+    for p in pages:
+        s=open(p,encoding='utf-8',errors='replace').read(); fid=os.path.basename(p)[:-5]
+        t=[l.strip() for l in html.unescape(re.sub(r'<[^>]+>','\n',
+           re.sub(r'<(script|style)[^>]*>.*?</\1>','',s,flags=re.S))).split('\n') if l.strip()]
+        def field(k):
+            i=t.index(k) if k in t else -1
+            return t[i+1] if 0<=i<len(t)-1 else ''
+        shows=set(); title=''
+        for m in re.finditer(r"<a class='film-projection[^>]*>",s):
+            tag=m.group(0)
+            de=re.search(r"data-date-extended='[^']*?(\d{2})/(\d{2})/(\d{4}) ore (\d{1,2}):(\d{2})'",tag)
+            if not de: continue
+            room=re.search(r"data-theater-name='([^']*)'",tag)
+            tt=re.search(r"data-title='([^']*)'",tag)
+            if tt and not title: title=html.unescape(tt.group(1)).strip()
+            shows.add((f"{de.group(3)}-{de.group(2)}-{de.group(1)}",f"{int(de.group(4)):02d}:{de.group(5)}",
+                       html.unescape(room.group(1)) if room else None))
+        # the film's own labels sit between its title and its details; later on the
+        # page, other films' cards carry their own labels
+        head=t[:next((i for i,x in enumerate(t) if x.startswith('Durata:')),60)]
+        dur=next((re.search(r'(\d+)',x).group(1) for x in t if re.match(r'^Durata:\s*\d+',x)),None)
+        price=next((re.search(r'(\d+)[,.](\d{2})',x) for x in head if re.match(r'^INGRESSO \d',x)),None)
+        poster=re.search(r"<meta content='([^']+)' property='og:image'>",s)
+        films.append({'id':fid,'url':f'{RIVOLI_SITE}/film/{fid}','title':title or (t[0] if t else ''),
+            'orig_label':'ORIG. VERSION' in head,'lingua':field('Lingua:').strip(),
+            'director':field('Regia:'),'year':field('Anno:')[:4] or None,
+            'runtime':int(dur) if dur else None,
+            'price':float(price.group(1)+'.'+price.group(2)) if price else None,
+            'poster':poster.group(1) if poster else None,
+            'shows':[{'date':a,'time':b,'room':c} for a,b,c in sorted(shows)]})
+    return {'status':'ok' if films else 'failed','films':films}
+
+# ---------------------------------------------------------------- The Space parsing
+def parse_space():
+    try: result=json.load(open(os.path.join(RAW,'thespace.json')))['result']
+    except Exception: return {'status':'failed','films':[]}
+    films=[]
+    for f in result or []:
+        shows=[]
+        for g in f.get('showingGroups') or []:
+            for x in g.get('sessions') or []:
+                st=x.get('startTime') or ''; et=x.get('endTime') or ''
+                if len(st)<16: continue
+                attrs=x.get('attributes') or []
+                pr=re.search(r'(\d+)[,.](\d{2})',x.get('formattedPrice') or '')
+                shows.append({'date':st[:10],'time':st[11:16],
+                    'langs':[a.get('value') for a in attrs if a.get('attributeType')=='Language' and a.get('value')],
+                    'format':' '.join(a['value'] for a in attrs if a.get('attributeType')=='Session'
+                                      and a.get('value') and a['value']!='2D'),
+                    'end':(et[:10],et[11:16]) if len(et)>=16 else None,'room':x.get('screenName'),
+                    'price':float(pr.group(1)+'.'+pr.group(2)) if pr else None,
+                    'ticket_url':'https://www.thespacecinema.it'+x['bookingUrl'] if x.get('bookingUrl') else None})
+        films.append({'title':(f.get('filmTitle') or '').strip(),'original':(f.get('originalTitle') or '').strip(),
+            'director':(f.get('director') or '').strip(),'genres':f.get('genres') or [],
+            'runtime':f.get('runningTime'),'poster':f.get('posterImageSrc'),
+            'release_year':(f.get('releaseDate') or '')[:4] or None,'shows':shows})
+    return {'status':'ok','films':films}
 
 # ---------------------------------------------------------------- UCI parsing
 def parse_uci():
@@ -301,6 +423,80 @@ def build():
                       f"Original version with Italian subtitles (marked {s['marker']} on the programme). "
                       f"Audio language {audio} ({src}). No online ticketing — box office only. Source: cinemafiume.it")})
 
+    # ---- Multisala Rivoli: the original version is its own film page, language stated
+    ri=parse_rivoli()
+    for f in ri['films']:
+        L=f['lingua'].upper()
+        audio=IT_LANG.get(L,L.title() if L else '?')
+        if audio=='IT' or (audio=='?' and not f['orig_label']): continue
+        it,orig=split_title(f['title']); it=display(it); key=fkey(it)
+        fm=films.setdefault(key,{'film_it':it,'film_original':orig,'poster_url':f['poster'],
+            'genres':[],'director':f['director'],'production':'','rating':None,'release_year':f['year']})
+        for fld,val in (('director',f['director']),('poster_url',f['poster'])):
+            if not fm.get(fld) and val: fm[fld]=val
+        for s in f['shows']:
+            end=plus_minutes(s['date'],s['time'],f['runtime'])
+            screenings.append({'date':s['date'],'time':s['time'],'film_key':key,'film_it':fm['film_it'],
+                'film_original':fm.get('film_original') or orig,'cinema':RIVOLI,'audio':audio,'subs':'IT',
+                'category':category(audio,'IT'),'format':'','room':s['room'],'price_from':f['price'],
+                'marker':'ORIG. VERSION'+(f" · Lingua {f['lingua']}" if f['lingua'] else ''),
+                'lang_source':'badge' if audio!='?' else 'undetermined: labelled ORIG. VERSION, no language given',
+                'end_time':end[1],'runtime_min':f['runtime'],'ticket_url':f['url'],
+                'calendar_url':gcal(fm['film_it'],RIVOLI,s['date'],s['time'],end,
+                  f"Original version with Italian subtitles (listed as ORIG. VERSION"
+                  f"{', Lingua '+f['lingua'] if f['lingua'] else ''}). {s['room'] or ''}. "
+                  f"Tickets: {f['url']} Source: multisalarivoli.it")})
+
+    # ---- The Space: "LINGUA ORIGINALE" names no language, so take the audio from a
+    # source that states it for the same film (UCI's badge, Rivoli's "Lingua:").
+    stated={}
+    for s in screenings:
+        if s['lang_source']=='badge' and s['audio'] not in ('IT','?'):
+            stated.setdefault(s['film_key'],{}).setdefault(s['audio'],s['cinema'])
+    sp=parse_space()
+    for f in sp['films']:
+        vo=[s for s in f['shows'] if s['langs'] and any(l!='ITALIANO' for l in s['langs'])]
+        if not vo: continue
+        it,orig=split_title(f['title']); it=display(it); key=fkey(it)
+        fm=films.setdefault(key,{'film_it':it,'film_original':f['original'] or orig,'poster_url':f['poster'],
+            'genres':f['genres'],'director':f['director'],'production':'','rating':None,
+            'release_year':f['release_year']})
+        for fld,val in (('director',f['director']),('poster_url',f['poster']),('genres',f['genres'])):
+            if not fm.get(fld) and val: fm[fld]=val
+        known=stated.get(key,{})
+        if len(known)==1:
+            audio,where=next(iter(known.items()))
+            src=f"same film listed with {audio} audio at {where}"
+        else:
+            audio='?'
+            src=('undetermined: The Space tags it LINGUA ORIGINALE without naming the language'+
+                 (f" and other cinemas list it in {', '.join(sorted(known))}" if known else ''))
+        for s in vo:
+            marker=' / '.join(l for l in s['langs'] if l!='ITALIANO')
+            if marker!='LINGUA ORIGINALE' and marker.upper() in IT_LANG:
+                a,lsrc=IT_LANG[marker.upper()],'badge'
+            else: a,lsrc=audio,src
+            end=s['end'] or plus_minutes(s['date'],s['time'],f['runtime'])
+            screenings.append({'date':s['date'],'time':s['time'],'film_key':key,'film_it':fm['film_it'],
+                'film_original':fm.get('film_original') or '','cinema':SPACE,'audio':a,'subs':'IT',
+                'category':category(a,'IT'),'format':s['format'],'room':s['room'],'price_from':s['price'],
+                'marker':marker,'lang_source':lsrc,'end_time':end[1],'runtime_min':f['runtime'],
+                'ticket_url':s['ticket_url'],
+                'calendar_url':gcal(fm['film_it'],SPACE,s['date'],s['time'],end,
+                  f"Original language with Italian subtitles (tagged {marker}). Audio {a} ({lsrc}). "
+                  f"{s['room'] or ''}. Source: thespacecinema.it")})
+
+    # ---- a soft source that could not be read keeps its last known showtimes
+    stale=[]
+    for name,src in ((RIVOLI,ri),(SPACE,sp)):
+        if src['status']=='ok': continue
+        kept=[s for s in (prev.get('screenings') or []) if s['cinema']==name]
+        for s in kept:
+            screenings.append(s)
+            if s['film_key'] not in films and s['film_key'] in (prev.get('films') or {}):
+                films[s['film_key']]=prev['films'][s['film_key']]
+        stale.append(name); log(f"  !! {name} could not be read — kept its {len(kept)} previous showtime(s)")
+
     screenings=[s for s in screenings if s['date']>=TODAY.isoformat()]
     screenings.sort(key=lambda s:(s['date'],s['time'],s['cinema'],s['film_it']))
 
@@ -352,6 +548,11 @@ def build():
         'dates_covered':f"{withperf[0]}..{withperf[-1]}" if withperf else '',
         'missing_dates':gaps,'api':UCI_API.format(slug=UCI_SLUG,date='{YYYY-MM-DD}'),
         'probed_through':probed[-1] if probed else ''}
+    for name,src in ((RIVOLI,ri),(SPACE,sp)):
+        alld=sorted({s['date'] for f in src['films'] for s in f['shows']})
+        sources[THEATERS[name]['site']]={'cinema':name,
+            'status':'ok' if src['status']=='ok' else 'unreadable this run, last known showtimes kept',
+            'dates_covered':f"{alld[0]}..{alld[-1]}" if alld else '','missing_dates':[]}
 
     content_hash=hashlib.sha256(json.dumps(
         {'screenings':[{k:v for k,v in s.items() if k not in ('first_seen','is_new')} for s in screenings],
@@ -370,7 +571,8 @@ def build():
     if prev: log(f"  {new_count} new since {prev.get('built_at','?')[:16]}, {len(removed)} removed")
     else:    log("  first run — nothing to compare against")
     for u,src in sources.items():
-        if src['status']!='ok': log(f"  !! SOURCE FAILED: {src['cinema']} {u}")
+        if src['status']!='ok' and src['cinema'] not in SOFT_SOURCES:
+            log(f"  !! SOURCE FAILED: {src['cinema']} {u}")
 
     bits=[f"{len(screenings)} showtimes", f"{len(films)} films"]
     if prev: bits.append(f"{new_count} new, {len(removed)} gone")
@@ -379,7 +581,9 @@ def build():
     data['_check']={'unchanged':bool(prev) and prev.get('content_hash')==content_hash,
                     'screenings':len(screenings),'films':len(films),'new':new_count,
                     'removed':len(removed),'uci_performances':len(urows),
-                    'failed_sources':[src['cinema'] for src in sources.values() if src['status']!='ok']}
+                    'failed_sources':[src['cinema'] for src in sources.values()
+                                      if src['status']!='ok' and src['cinema'] not in SOFT_SOURCES],
+                    'stale_sources':stale}
     return data
 
 WD_S=['Mon','Tue','Wed','Thu','Fri','Sat','Sun']
@@ -470,7 +674,7 @@ def validate(data):
         problems.append('UCI returned no performances at all for any date '
                         '(the API is reachable but empty, or the fetch was blocked)')
     for u,src in data['sources'].items():
-        if src['cinema']!='UCI Cinemas Verona' and not src['dates_covered']:
+        if src['cinema']!='UCI Cinemas Verona' and src['cinema'] not in SOFT_SOURCES and not src['dates_covered']:
             problems.append(f"{src['cinema']} page parsed to zero showtimes")
     return problems
 

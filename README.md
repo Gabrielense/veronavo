@@ -10,7 +10,7 @@ Films can be hidden with their **Hide** button; the choice is kept in the visito
 
 ## What it covers
 
-Five cinemas, read from their own listings only (never an aggregator — aggregators show
+Seven cinemas, read from their own listings only (never an aggregator — aggregators show
 today only and miss UCI's English screenings entirely):
 
 | Cinema | Source |
@@ -20,6 +20,12 @@ today only and miss UCI's English screenings entirely):
 | Cinema Diamante | cinemafiume.it programme page |
 | Cinema Fiume | cinemafiume.it programme page |
 | Cinema Pindemonte | cinemafiume.it programme page |
+| Multisala Rivoli | multisalarivoli.it home page + one page per film (18tickets) |
+| The Space Cinema Verona (Sona) | thespacecinema.it JSON API, one call for every date |
+
+Rivoli and The Space are *soft* sources: if one cannot be read, its last known showtimes
+are carried forward and the rest of the update still publishes. UCI and the Fiume group
+are hard sources: if one fails, nothing is published.
 
 ## What counts as a screening worth listing
 
@@ -33,7 +39,7 @@ A showtime is kept only when the cinema's own listing marks it, per showtime:
 No marker means an Italian dub and is dropped. A film's country of origin is never
 treated as evidence on its own — only the marker on that specific showtime counts.
 
-### The two sources say different amounts
+### The sources say different amounts
 
 UCI labels each showtime with both audio and subtitle language, so those entries are
 exact (`lang_source: "badge"`).
@@ -43,6 +49,15 @@ that subtitles are Italian, but **never names the audio language**. For those th
 inferred from the film's production country and director, and every screening records how
 it was decided in its `lang_source` field, e.g.
 `"inferred: production USA/G.B. 2026, director Martin McDonagh"`.
+
+Multisala Rivoli lists each original-version screening as a film page of its own, labelled
+`ORIG. VERSION` and stating `Lingua: INGLESE`, so those are exact too (`badge`).
+
+The Space tags sessions `LINGUA ORIGINALE` without naming the language. Its audio is taken
+from a source that states it for the same film (UCI or Rivoli), recorded as e.g.
+`"same film listed with EN audio at UCI Cinemas Verona"`; with no such source it shows `?`.
+The Space sits behind Cloudflare, which answers bursts of requests with HTTP 401, so the
+builder makes a single call (it returns every date) and retries it with long pauses.
 
 ## Files
 
@@ -106,7 +121,7 @@ poster, title, runtime, director and trailer carry the card without it.
 
 - UCI's printed time is the **admission** time; the film starts about 25 minutes later
   (about 15 for alternative-content events). The site shows the printed time and says so.
-- Only UCI sells tickets online. The Fiume houses are box office only.
+- UCI, The Space and Rivoli sell tickets online. The Fiume houses are box office only.
 - The Fiume programme runs several weeks further ahead than UCI's, so the far end of the
   schedule is Fiume-only. Coverage per source is printed at the bottom of the page.
 - Always confirm on the cinema's own site before travelling.

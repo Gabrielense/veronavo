@@ -72,6 +72,9 @@ for u,s in d['sources'].items():
     out.append(f"- {s['cinema']} — {s['status']}, covered {s['dates_covered']}{md}  \n  <{u}>")
 out.append("\nUCI: films start about 25 minutes after the printed time (about 15 for alternative-content events).")
 out.append("\nThe Cinema Fiume group marks original-version slots with `*` and does not state the audio language; "
-           "audio is inferred from the film's production country and director, and every showtime records how.\n")
+           "audio is inferred from the film's production country and director, and every showtime records how.")
+out.append("\nMultisala Rivoli lists the original version as a film of its own and states the language. "
+           "The Space Verona tags sessions LINGUA ORIGINALE without naming the language; audio is taken from "
+           "another cinema's listing of the same film.\n")
 open(os.path.join(P,'verona-vo-schedule.md'),'w').write('\n'.join(out))
 print("wrote verona-vo-schedule.md")

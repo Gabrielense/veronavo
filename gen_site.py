@@ -22,7 +22,7 @@ HTML = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verona in Original Language</title>
-<meta name="description" content="Every film screening in Verona with English audio, English subtitles or Spanish original audio - across UCI Verona and the Cinema Fiume group.">
+<meta name="description" content="Every film screening in Verona with English audio, English subtitles or Spanish original audio - across UCI Verona, The Space Verona, Multisala Rivoli and the Cinema Fiume group.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}
@@ -156,7 +156,7 @@ footer a{color:var(--accent2)}
 <header>
  <div class="wrap">
   <h1>Verona <span class="em">in original language</span></h1>
-  <p class="sub">Every screening with <strong>English audio</strong>, <strong>English subtitles</strong> or <strong>Spanish original audio</strong> &mdash; UCI Verona plus the four Cinema Fiume houses.</p>
+  <p class="sub">Every screening with <strong>English audio</strong>, <strong>English subtitles</strong> or <strong>Spanish original audio</strong> &mdash; UCI Verona, The Space Verona, Multisala Rivoli and the four Cinema Fiume houses.</p>
   <div class="next" id="next"></div>
   <p class="built" id="built"></p>
  </div>
@@ -185,8 +185,10 @@ footer a{color:var(--accent2)}
  <ul>
   <li><strong>UCI Verona</strong> labels each showtime with its audio and subtitle languages. The printed time is the admission time &mdash; the film itself starts about <strong>25 minutes later</strong> (about 15 for alternative-content events).</li>
   <li><strong>The Cinema Fiume group</strong> (Kappadue, Diamante, Fiume, Pindemonte) marks original-version slots with an asterisk and subtitles are Italian, but the page never states the audio language. Audio here is inferred from the film's production country and director; each entry records how.</li>
+  <li><strong>Multisala Rivoli</strong> lists each original-version screening as a film of its own, labelled ORIG. VERSION, and states the audio language. Subtitles are Italian.</li>
+  <li><strong>The Space Verona</strong> (La Grande Mela, Sona) tags sessions LINGUA ORIGINALE but does not say which language. Audio here is taken from another cinema's listing of the same film, and shown as &ldquo;?&rdquo; when none states it.</li>
   <li>Showtimes with no original-version marker are Italian dubs and are left out.</li>
-  <li>Online ticketing exists only at UCI. The Fiume houses sell at the box office.</li>
+  <li>UCI, The Space and Rivoli sell tickets online. The Fiume houses sell at the box office.</li>
  </ul>
  <h3>Sources &amp; coverage</h3>
  <ul id="sources"></ul>
