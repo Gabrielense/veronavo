@@ -1,4 +1,4 @@
-# Verona original-language screenings — updated 2026-12-18 20:38 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-18 23:10 (Europe/Rome)
 
 30 qualifying showtimes across 3 of the 5 cinemas tracked.
 
@@ -82,7 +82,8 @@
 
 ## Removed since last run
 
-- {'film': 'Avengers: Doomsday', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-18', 'time': '20:40'}
+_none_
+
 
 ## Cinemas
 

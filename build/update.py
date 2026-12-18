@@ -95,13 +95,18 @@ def fiume_tokens(path):
     s=open(path,encoding='utf-8',errors='replace').read()
     pat=re.compile(r'<h(\d) class="elementor-heading-title[^"]*">(.*?)</h\1>'
                    r'|<div class="jet-listing-dynamic-field__content"[^>]*>(.*?)</div>',re.S)
-    toks=[]
+    toks=[];tpos=[]
     for m in pat.finditer(s):
         raw=m.group(2) if m.group(2) is not None else m.group(3)
-        toks.append(html.unescape(re.sub(r'<[^>]+>','',raw)).strip())
-    posters=[m.group(1) for m in re.finditer(
-        r'(?:src|data-src)="(https://cinemafiume\.it/wp-content/uploads/(?!elementor/thumbs)[^"]*locandina[^"]*)"',s)]
-    return toks,posters,('Proiezione in versione originale' in s)
+        toks.append(html.unescape(re.sub(r'<[^>]+>','',raw)).strip()); tpos.append(m.start())
+    # Every <img> from the uploads folder except the cinema logo and the shared
+    # trailer button, with its offset in the page. Filenames are whatever the
+    # cinema uploaded ("locandina-6.jpg", "UTPIC_WEBdata.jpg", "FARGO_WEB_DATE.jpg"),
+    # so matching on the name skipped some and shifted every later film's poster.
+    posters=[(m.start(),m.group(1)) for m in re.finditer(
+        r'<img[^>]*?\bsrc="(https://cinemafiume\.it/wp-content/uploads/[^"]+)"',s)
+        if not re.search(r'/(logo[-_][^/]*|trailer-film\.[a-z]+)$',m.group(1))]
+    return toks,tpos,posters,('Proiezione in versione originale' in s)
 
 def it_date(tok):
     m=re.match(r'^'+DOW+r'\S*\s+(\d{1,2})\s+([A-Za-zÀ-ÿ]+)\s*$',tok,re.I)
@@ -118,10 +123,14 @@ def parse_fiume():
         p=os.path.join(RAW,slug+'.html')
         if not os.path.exists(p) or os.path.getsize(p)<5000:
             out[name]={'status':'failed','films':[],'has_vo_note':False}; continue
-        toks,posters,note=fiume_tokens(p); films=[]; pi=0
+        toks,tpos,posters,note=fiume_tokens(p); films=[]; prev_end=0
         for i,t in enumerate(toks):
             if not t.startswith('Regia :'): continue
             title=toks[i-2]
+            # the poster is the image inside this film's card: after the previous
+            # film's details, before this film's title
+            mine=[u for at,u in posters if prev_end<at<tpos[i-2]]
+            poster=mine[-1] if mine else None; prev_end=tpos[i]
             get=lambda k: next((x.split(':',1)[1].strip() for x in toks[i:i+5] if x.startswith(k)),'')
             j=i
             while j<len(toks) and toks[j]!='Programmazione:': j+=1
@@ -138,8 +147,7 @@ def parse_fiume():
                 break
             films.append({'title':title,'director':t.split(':',1)[1].strip(),
                           'production':get('Produzione'),'cast':get('Cast'),'durata':get('Durata'),
-                          'poster':posters[pi] if pi<len(posters) else None,'shows':shows})
-            pi+=1
+                          'poster':poster,'shows':shows})
         out[name]={'status':'ok','films':films,'has_vo_note':note}
     return out
 
@@ -325,7 +333,8 @@ def build():
         ext=os.path.splitext(u.split('?')[0])[1].lower()
         if ext not in ('.jpg','.jpeg','.png','.webp'): ext='.jpg'
         rel=f"posters/{key}{ext}"; dst=os.path.join(ROOT,rel)
-        if not os.path.exists(dst):
+        # fetch again when the source image changed, not only when the file is missing
+        if not os.path.exists(dst) or (prev.get('films') or {}).get(key,{}).get('poster_url')!=u:
             subprocess.run(['curl','-sL','--max-time','60','-o',dst,u],check=False)
         fm['poster']=rel if os.path.exists(dst) and os.path.getsize(dst)>1000 else None
 

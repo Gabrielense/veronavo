@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-18T20:38:16",
+ "built_at": "2026-12-18T23:10:08",
  "timezone": "Europe/Rome",
- "content_hash": "692e3080fc54fc63",
+ "content_hash": "f94ce986d30bd24c",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -166,7 +166,7 @@
   "un-talento-per-il-crimine": {
    "film_it": "UN TALENTO PER IL CRIMINE",
    "film_original": "A talent for murder",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandinapg1-4.jpg",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/UTPIC_WEBdata.jpg",
    "genres": [],
    "director": "Anton Corbijn",
    "production": "Australia 2026",
@@ -177,7 +177,7 @@
   "wild-horse-nine": {
    "film_it": "Wild Horse Nine",
    "film_original": "",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-10.jpg",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandinapg1-4.jpg",
    "genres": [],
    "director": "Martin McDonagh",
    "production": "USA/G.B. 2026",
@@ -188,7 +188,7 @@
   "l-essere-amato": {
    "film_it": "L'essere amato",
    "film_original": "El Ser Querido",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-6.jpg",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-10.jpg",
    "genres": [],
    "director": "Rodrigo Sorogoyen",
    "production": "Spagna 2026",
@@ -199,13 +199,13 @@
   "fjord": {
    "film_it": "FJORD",
    "film_original": "",
-   "poster_url": null,
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandina-6.jpg",
    "genres": [],
    "director": "Cristian Mungiu",
    "production": "Norvegia, Romania, Svezia, Finlandia, Danimarca 2026",
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
-   "poster": null
+   "poster": "posters/fjord.jpg"
   }
  },
  "screenings": [
@@ -870,13 +870,6 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [
-  {
-   "film": "Avengers: Doomsday",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-18",
-   "time": "20:40"
-  }
- ],
- "previous_run": "2026-12-18T16:22:03"
+ "removed_since_last_run": [],
+ "previous_run": "2026-12-18T20:38:16"
 }
