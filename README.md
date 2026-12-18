@@ -62,6 +62,13 @@ builder makes a single call (it returns every date) and retries it with long pau
 cannot refresh The Space: its showtimes update only when `build/update.py` runs from a
 home connection, and the workflow carries the last ones forward in between.
 
+That home run is `build/mac-update.sh`, started daily at 09:30 by launchd
+(`~/Library/LaunchAgents/local.veronavo.update.plist`; log in
+`~/Library/Logs/veronavo-update.log`). It does what the workflow does: rebuild, commit
+and push if anything changed, and publish a release when showtimes changed. It skips
+the run if the clone has uncommitted changes. To stop it:
+`launchctl bootout gui/$(id -u)/local.veronavo.update`.
+
 ## Files
 
 ```
@@ -71,6 +78,7 @@ verona-vo-schedule.json    the data + source coverage
 verona-vo-schedule.md      the same schedule as readable Markdown
 posters/                   poster images, one per film
 build/update.py            fetch → parse → diff → write everything
+build/mac-update.sh        daily run from the Mac (launchd), for The Space
 gen_site.py                verona-vo-schedule.json → index.html
 gen_md.py                  verona-vo-schedule.json → verona-vo-schedule.md
 uci-api-notes.md           how UCI's showtimes are actually obtained
