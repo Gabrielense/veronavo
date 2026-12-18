@@ -64,7 +64,10 @@ home connection, and the workflow carries the last ones forward in between.
 
 That home run is `build/mac-update.sh`, started daily at 09:30 by launchd
 (`~/Library/LaunchAgents/local.veronavo.update.plist`; log in
-`~/Library/Logs/veronavo-update.log`). It does what the workflow does: rebuild, commit
+`~/Library/Logs/veronavo-update.log`). It runs from its own clone,
+`~/Library/Application Support/veronavo-runner`, not from this one: macOS won't let a
+background job into ~/Downloads, and a clone outside it needs no permission. That clone
+pulls before every run, so changes pushed from here reach it on its own. It does what the workflow does: rebuild, commit
 and push if anything changed, and publish a release when showtimes changed. It skips
 the run if the clone has uncommitted changes. To stop it:
 `launchctl bootout gui/$(id -u)/local.veronavo.update`.
