@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-18T16:22:03",
+ "built_at": "2026-12-18T20:38:16",
  "timezone": "Europe/Rome",
- "content_hash": "c379b7f0570cbb6a",
+ "content_hash": "692e3080fc54fc63",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -209,28 +209,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-18",
-   "time": "20:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "23:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576898",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261218T204000%2F20261218T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-12-18",
    "time": "21:00",
@@ -897,8 +875,8 @@
    "film": "Avengers: Doomsday",
    "cinema": "UCI Cinemas Verona",
    "date": "2026-12-18",
-   "time": "11:40"
+   "time": "20:40"
   }
  ],
- "previous_run": "2026-12-18T11:21:21"
+ "previous_run": "2026-12-18T16:22:03"
 }
