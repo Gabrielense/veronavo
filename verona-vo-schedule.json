@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-18T23:21:53",
+ "built_at": "2026-12-19T09:30:06",
  "timezone": "Europe/Rome",
- "content_hash": "16eda16893a9d782",
+ "content_hash": "718b1bed7d94af09",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,35 +78,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-18..2027-01-25",
+   "dates_covered": "2026-12-19..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-18..2027-02-04",
+   "dates_covered": "2026-12-19..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-18..2027-01-28",
+   "dates_covered": "2026-12-19..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-18..2027-01-22",
+   "dates_covered": "2026-12-19..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-18..2027-01-27",
+   "dates_covered": "2026-12-19..2027-01-27",
    "missing_dates": [
     "2027-01-05",
     "2027-01-06",
@@ -123,7 +123,7 @@
     "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-05-06"
+   "probed_through": "2027-05-07"
   },
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
@@ -134,7 +134,7 @@
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
    "cinema": "The Space Cinema Verona",
    "status": "ok",
-   "dates_covered": "2026-12-18..2027-01-20",
+   "dates_covered": "2026-12-19..2027-01-20",
    "missing_dates": []
   }
  },
@@ -250,28 +250,6 @@
  },
  "screenings": [
   {
-   "date": "2026-12-18",
-   "time": "21:00",
-   "film_key": "dune-parte-tre",
-   "film_it": "DUNE - Parte tre",
-   "film_original": "",
-   "cinema": "Cinema Fiume",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "21:00*",
-   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
-   "end_time": "23:30",
-   "runtime_min": 150,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Fiume&dates=20261218T210000%2F20261218T233000&location=Vicolo+Cere+14%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
    "date": "2026-12-19",
    "time": "11:20",
    "film_key": "dune-parte-tre",
@@ -335,7 +313,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52904",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261219T144000%2F20261219T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-19",
@@ -379,7 +357,7 @@
    "ticket_url": "https://www.multisalarivoli.it/film/179054",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+Multisala+Rivoli&dates=20261220T103000%2F20261220T131500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179054+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-20",
@@ -401,7 +379,7 @@
    "ticket_url": "https://www.multisalarivoli.it/film/179088",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+Multisala+Rivoli&dates=20261220T103000%2F20261220T125000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179088+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-20",
@@ -467,7 +445,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52900",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261220T144000%2F20261220T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-20",
@@ -577,7 +555,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52847",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261221T144000%2F20261221T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-21",
@@ -599,7 +577,7 @@
    "ticket_url": "https://www.multisalarivoli.it/film/179087",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+Multisala+Rivoli&dates=20261221T201500%2F20261221T223500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+1.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179087+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-21",
@@ -709,7 +687,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52844",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261222T144000%2F20261222T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-22",
@@ -819,7 +797,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52841",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261223T144000%2F20261223T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-23",
@@ -863,7 +841,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53416",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261224T144000%2F20261224T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-24",
@@ -907,7 +885,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53391",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261225T111500%2F20261225T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-26",
@@ -929,7 +907,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53435",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261226T111500%2F20261226T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-27",
@@ -951,7 +929,7 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53449",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261227T111500%2F20261227T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-29",
@@ -1175,5 +1153,5 @@
   }
  ],
  "removed_since_last_run": [],
- "previous_run": "2026-12-18T23:10:08"
+ "previous_run": "2026-12-18T23:21:53"
 }
