@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-19T09:30:06",
+ "built_at": "2026-12-19T15:30:11",
  "timezone": "Europe/Rome",
- "content_hash": "718b1bed7d94af09",
+ "content_hash": "1ffc3991eebe4f84",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -133,8 +133,8 @@
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
    "cinema": "The Space Cinema Verona",
-   "status": "ok",
-   "dates_covered": "2026-12-19..2027-01-20",
+   "status": "unreadable this run, last known showtimes kept",
+   "dates_covered": "",
    "missing_dates": []
   }
  },
@@ -249,50 +249,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-19",
-   "time": "11:20",
-   "film_key": "dune-parte-tre",
-   "film_it": "Dune - Parte Tre",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "13:40",
-   "runtime_min": 140,
-   "ticket_url": "https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577650",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261219T112000%2F20261219T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-19",
-   "time": "11:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 05",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "14:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576875",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261219T114000%2F20261219T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-12-19",
    "time": "14:40",
@@ -1152,6 +1108,19 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-18T23:21:53"
+ "removed_since_last_run": [
+  {
+   "film": "Dune - Parte Tre",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-19",
+   "time": "11:20"
+  },
+  {
+   "film": "Avengers: Doomsday",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-19",
+   "time": "11:40"
+  }
+ ],
+ "previous_run": "2026-12-19T09:30:06"
 }
