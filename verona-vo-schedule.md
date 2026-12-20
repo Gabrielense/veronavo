@@ -1,16 +1,11 @@
-# Verona original-language screenings — updated 2026-12-19 15:30 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-20 10:51 (Europe/Rome)
 
-39 qualifying showtimes across 5 of the 7 cinemas tracked.
+34 qualifying showtimes across 5 of the 7 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sat 19 Dec | 14:40 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52904) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261219T144000%2F20261219T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
-| Sat 19 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576899) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261219T204000%2F20261219T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
-| Sun 20 Dec | 10:30 | Avengers: Doomsday | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179054) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+Multisala+Rivoli&dates=20261220T103000%2F20261220T131500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179054+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
-| Sun 20 Dec | 10:30 | Dune - Parte Tre | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179088) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+Multisala+Rivoli&dates=20261220T103000%2F20261220T125000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179088+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
-| Sun 20 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577654) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T112000%2F20261220T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 20 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576879) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T114000%2F20261220T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 20 Dec | 14:40 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52900) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261220T144000%2F20261220T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
 | Sun 20 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576893) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T204000%2F20261220T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -34,6 +29,7 @@
 | Thu 24 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576891) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261224T204000%2F20261224T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Fri 25 Dec | 11:15 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53391) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261225T111500%2F20261225T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
 | Sat 26 Dec | 11:15 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53435) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261226T111500%2F20261226T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
+| Sun 27 Dec | 11:15 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53449) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261227T111500%2F20261227T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
 
 
 ## Full schedule
@@ -42,11 +38,6 @@
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sat 19 Dec | 14:40 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52904) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261219T144000%2F20261219T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
-| Sat 19 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576899) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261219T204000%2F20261219T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
-| Sun 20 Dec | 10:30 | Avengers: Doomsday | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179054) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+Multisala+Rivoli&dates=20261220T103000%2F20261220T131500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179054+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
-| Sun 20 Dec | 10:30 | Dune - Parte Tre | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179088) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+Multisala+Rivoli&dates=20261220T103000%2F20261220T125000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179088+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
-| Sun 20 Dec | 11:20 | Dune - Parte Tre | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577654) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T112000%2F20261220T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 20 Dec | 11:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576879) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T114000%2F20261220T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 20 Dec | 14:40 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52900) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261220T144000%2F20261220T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
 | Sun 20 Dec | 20:40 | Avengers: Doomsday | UCI Cinemas Verona | EN audio / IT subs | [tickets](https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576893) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261220T204000%2F20261220T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -99,8 +90,9 @@
 
 ## Removed since last run
 
-- {'film': 'Dune - Parte Tre', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-19', 'time': '11:20'}
-- {'film': 'Avengers: Doomsday', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-19', 'time': '11:40'}
+- {'film': 'Avengers: Doomsday', 'cinema': 'Multisala Rivoli', 'date': '2026-12-20', 'time': '10:30'}
+- {'film': 'Dune - Parte Tre', 'cinema': 'Multisala Rivoli', 'date': '2026-12-20', 'time': '10:30'}
+- {'film': 'Dune - Parte Tre', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-20', 'time': '11:20'}
 
 ## Cinemas
 
@@ -114,17 +106,17 @@
 
 ## Sources & coverage
 
-- Cinema Kappadue — ok, covered 2026-12-19..2027-01-25  
+- Cinema Kappadue — ok, covered 2026-12-20..2027-01-25  
   <https://cinemafiume.it/cinema/cinema-kappadue/>
-- Cinema Diamante — ok, covered 2026-12-19..2027-02-04  
+- Cinema Diamante — ok, covered 2026-12-20..2027-02-04  
   <https://cinemafiume.it/cinema/cinema-diamante/>
-- Cinema Fiume — ok, covered 2026-12-19..2027-01-28  
+- Cinema Fiume — ok, covered 2026-12-20..2027-01-28  
   <https://cinemafiume.it/cinema/cinema-fiume/>
-- Cinema Pindemonte — ok, covered 2026-12-19..2027-01-22  
+- Cinema Pindemonte — ok, covered 2026-12-20..2027-01-22  
   <https://cinemafiume.it/cinema/cinema-pindemonte/>
-- UCI Cinemas Verona — ok, covered 2026-12-19..2027-01-27, missing dates: 2027-01-05, 2027-01-06, 2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10, 2027-01-11, 2027-01-12, 2027-01-13, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24  
+- UCI Cinemas Verona — ok, covered 2026-12-20..2027-01-27, missing dates: 2027-01-05, 2027-01-06, 2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10, 2027-01-11, 2027-01-12, 2027-01-13, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24  
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>
-- Multisala Rivoli — ok, covered 2026-12-19..2026-12-22  
+- Multisala Rivoli — ok, covered 2026-12-20..2026-12-22  
   <https://www.multisalarivoli.it/>
 - The Space Cinema Verona — unreadable this run, last known showtimes kept, covered   
   <https://www.thespacecinema.it/cinema/verona/al-cinema>
