@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-20T10:51:26",
+ "built_at": "2026-12-20T11:55:24",
  "timezone": "Europe/Rome",
- "content_hash": "2c89f06473770fe0",
+ "content_hash": "fcda8a3a9b81d1fa",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -133,8 +133,8 @@
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
    "cinema": "The Space Cinema Verona",
-   "status": "unreadable this run, last known showtimes kept",
-   "dates_covered": "",
+   "status": "ok",
+   "dates_covered": "2026-12-20..2027-01-20",
    "missing_dates": []
   }
  },
@@ -147,7 +147,7 @@
     "Azione",
     "Fantascienza"
    ],
-   "director": "",
+   "director": "Anthony Russo, Joe Russo",
    "production": "",
    "rating": "T",
    "original_guess": "avengers doomsday",
@@ -998,25 +998,6 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [
-  {
-   "film": "Avengers: Doomsday",
-   "cinema": "Multisala Rivoli",
-   "date": "2026-12-20",
-   "time": "10:30"
-  },
-  {
-   "film": "Dune - Parte Tre",
-   "cinema": "Multisala Rivoli",
-   "date": "2026-12-20",
-   "time": "10:30"
-  },
-  {
-   "film": "Dune - Parte Tre",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-20",
-   "time": "11:20"
-  }
- ],
- "previous_run": "2026-12-19T15:30:11"
+ "removed_since_last_run": [],
+ "previous_run": "2026-12-20T10:51:26"
 }

@@ -1,4 +1,4 @@
-# Verona original-language screenings — updated 2026-12-20 10:51 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-20 11:55 (Europe/Rome)
 
 34 qualifying showtimes across 5 of the 7 cinemas tracked.
 
@@ -90,9 +90,8 @@
 
 ## Removed since last run
 
-- {'film': 'Avengers: Doomsday', 'cinema': 'Multisala Rivoli', 'date': '2026-12-20', 'time': '10:30'}
-- {'film': 'Dune - Parte Tre', 'cinema': 'Multisala Rivoli', 'date': '2026-12-20', 'time': '10:30'}
-- {'film': 'Dune - Parte Tre', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-20', 'time': '11:20'}
+_none_
+
 
 ## Cinemas
 
@@ -118,7 +117,7 @@
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>
 - Multisala Rivoli — ok, covered 2026-12-20..2026-12-22  
   <https://www.multisalarivoli.it/>
-- The Space Cinema Verona — unreadable this run, last known showtimes kept, covered   
+- The Space Cinema Verona — ok, covered 2026-12-20..2027-01-20  
   <https://www.thespacecinema.it/cinema/verona/al-cinema>
 
 UCI: films start about 25 minutes after the printed time (about 15 for alternative-content events).
