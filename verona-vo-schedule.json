@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-21T13:00:21",
+ "built_at": "2026-12-21T19:51:21",
  "timezone": "Europe/Rome",
- "content_hash": "1b0d83eddbe0d66f",
+ "content_hash": "fd12ad430951f7d3",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -101,7 +101,7 @@
    "status": "ok",
    "dates_covered": "2026-12-22..2027-01-22",
    "missing_dates": [],
-   "vo_footnote_present": false
+   "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
@@ -120,7 +120,7 @@
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
    "status": "ok",
-   "dates_covered": "2026-12-21..2026-12-22",
+   "dates_covered": "2026-12-21..2026-12-23",
    "missing_dates": []
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
@@ -249,28 +249,6 @@
    "runtime_min": 151,
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52847",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261221T144000%2F20261221T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-21",
-   "time": "20:15",
-   "film_key": "dune-parte-tre",
-   "film_it": "Dune - Parte Tre",
-   "film_original": "",
-   "cinema": "Multisala Rivoli",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "Sala 1",
-   "price_from": null,
-   "marker": "ORIG. VERSION · Lingua INGLESE",
-   "lang_source": "badge",
-   "end_time": "22:35",
-   "runtime_min": 140,
-   "ticket_url": "https://www.multisalarivoli.it/film/179087",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+Multisala+Rivoli&dates=20261221T201500%2F20261221T223500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+1.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179087+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
    "is_new": false
   },
@@ -850,16 +828,10 @@
  "removed_since_last_run": [
   {
    "film": "Dune - Parte Tre",
-   "cinema": "UCI Cinemas Verona",
+   "cinema": "Multisala Rivoli",
    "date": "2026-12-21",
-   "time": "11:20"
-  },
-  {
-   "film": "Avengers: Doomsday",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-21",
-   "time": "11:40"
+   "time": "20:15"
   }
  ],
- "previous_run": "2026-12-21T09:30:06"
+ "previous_run": "2026-12-21T13:00:21"
 }
