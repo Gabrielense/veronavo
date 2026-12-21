@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-20T20:11:27",
+ "built_at": "2026-12-21T09:30:06",
  "timezone": "Europe/Rome",
- "content_hash": "838bc120e34aab8e",
+ "content_hash": "775359a14a3aa253",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,35 +78,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-20..2027-01-25",
+   "dates_covered": "2026-12-21..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-20..2027-02-04",
+   "dates_covered": "2026-12-21..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-20..2027-01-28",
+   "dates_covered": "2026-12-21..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-20..2027-01-22",
+   "dates_covered": "2026-12-22..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-20..2027-01-27",
+   "dates_covered": "2026-12-21..2027-01-27",
    "missing_dates": [
     "2027-01-05",
     "2027-01-06",
@@ -123,12 +123,12 @@
     "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-05-08"
+   "probed_through": "2027-05-09"
   },
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
    "status": "ok",
-   "dates_covered": "2026-12-20..2026-12-22",
+   "dates_covered": "2026-12-21..2026-12-22",
    "missing_dates": []
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
@@ -203,17 +203,6 @@
    "trailer_url": "https://www.youtube.com/results?search_query=Gintama+the+movie+-+Yoshiwara+in+fiamme+trailer+2027",
    "poster": "posters/gintama-the-movie-yoshiwara-in-fiamme-c-a.jpg"
   },
-  "un-talento-per-il-crimine": {
-   "film_it": "UN TALENTO PER IL CRIMINE",
-   "film_original": "A talent for murder",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/UTPIC_WEBdata.jpg",
-   "genres": [],
-   "director": "Anton Corbijn",
-   "production": "Australia 2026",
-   "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=A+talent+for+murder+trailer+2026",
-   "poster": "posters/un-talento-per-il-crimine.jpg"
-  },
   "wild-horse-nine": {
    "film_it": "Wild Horse Nine",
    "film_original": "",
@@ -249,50 +238,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-20",
-   "time": "14:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "The Space Cinema Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "Sala 1",
-   "price_from": 9.99,
-   "marker": "LINGUA ORIGINALE",
-   "lang_source": "same film listed with EN audio at UCI Cinemas Verona",
-   "end_time": "17:46",
-   "runtime_min": 151,
-   "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52900",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261220T144000%2F20261220T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-20",
-   "time": "21:00",
-   "film_key": "un-talento-per-il-crimine",
-   "film_it": "UN TALENTO PER IL CRIMINE",
-   "film_original": "A talent for murder",
-   "cinema": "Cinema Diamante",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "21:00*",
-   "lang_source": "inferred: production Australia 2026, director Anton Corbijn",
-   "end_time": "22:46",
-   "runtime_min": 106,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=UN+TALENTO+PER+IL+CRIMINE+%E2%80%94+Cinema+Diamante&dates=20261220T210000%2F20261220T224600&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+Australia+2026%2C+director+Anton+Corbijn%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
   {
    "date": "2026-12-21",
    "time": "11:20",
@@ -954,13 +899,6 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [
-  {
-   "film": "Avengers: Doomsday",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-20",
-   "time": "20:40"
-  }
- ],
- "previous_run": "2026-12-20T15:43:25"
+ "removed_since_last_run": [],
+ "previous_run": "2026-12-20T20:11:27"
 }
