@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-22T09:30:06",
+ "built_at": "2026-12-22T12:43:03",
  "timezone": "Europe/Rome",
- "content_hash": "40f2ec8a3cd74379",
+ "content_hash": "4ff19623a572078e",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -195,6 +195,17 @@
    "trailer_url": "https://www.youtube.com/results?search_query=Gintama+the+movie+-+Yoshiwara+in+fiamme+trailer+2027",
    "poster": "posters/gintama-the-movie-yoshiwara-in-fiamme-c-a.jpg"
   },
+  "la-bola-negra": {
+   "film_it": "LA BOLA NEGRA",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/12/locandinapg1-1.jpg",
+   "genres": [],
+   "director": "Javier Ambrossi, Javier Calvo",
+   "production": "Spagna 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=LA+BOLA+NEGRA+trailer+2026",
+   "poster": "posters/la-bola-negra.jpg"
+  },
   "l-essere-amato": {
    "film_it": "L'essere amato",
    "film_original": "El Ser Querido",
@@ -216,53 +227,20 @@
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
    "poster": "posters/fjord.jpg"
+  },
+  "un-talento-per-il-crimine": {
+   "film_it": "UN TALENTO PER IL CRIMINE",
+   "film_original": "A talent for murder",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/UTPIC_WEBdata.jpg",
+   "genres": [],
+   "director": "Anton Corbijn",
+   "production": "Australia 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=A+talent+for+murder+trailer+2026",
+   "poster": "posters/un-talento-per-il-crimine.jpg"
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-22",
-   "time": "11:20",
-   "film_key": "dune-parte-tre",
-   "film_it": "Dune - Parte Tre",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "13:40",
-   "runtime_min": 140,
-   "ticket_url": "https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577662",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261222T112000%2F20261222T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 05",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "14:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576887",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261222T114000%2F20261222T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-12-22",
    "time": "14:40",
@@ -528,6 +506,50 @@
    "is_new": false
   },
   {
+   "date": "2026-12-27",
+   "time": "20:50",
+   "film_key": "dune-parte-tre",
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:50*",
+   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
+   "end_time": "23:20",
+   "runtime_min": 150,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261227T205000%2F20261227T232000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A50%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "21:00",
+   "film_key": "un-talento-per-il-crimine",
+   "film_it": "UN TALENTO PER IL CRIMINE",
+   "film_original": "A talent for murder",
+   "cinema": "Cinema Pindemonte",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:00*",
+   "lang_source": "inferred: production Australia 2026, director Anton Corbijn",
+   "end_time": "22:46",
+   "runtime_min": 106,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=UN+TALENTO+PER+IL+CRIMINE+%E2%80%94+Cinema+Pindemonte&dates=20261228T210000%2F20261228T224600&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+Australia+2026%2C+director+Anton+Corbijn%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
    "date": "2026-12-29",
    "time": "12:45",
    "film_key": "bts-world-tour-arirang-in-jakarta-live-viewing-c-a",
@@ -548,6 +570,50 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=KO+audio%2C+subtitles+EN+%E2%80%94+2D%2C+SALA+06.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-11-18",
    "is_new": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:30",
+   "film_key": "dune-parte-tre",
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "cinema": "Cinema Diamante",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:30*",
+   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
+   "end_time": "23:00",
+   "runtime_min": 150,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261229T203000%2F20261229T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-31",
+   "time": "20:00",
+   "film_key": "la-bola-negra",
+   "film_it": "LA BOLA NEGRA",
+   "film_original": "",
+   "cinema": "Cinema Kappadue",
+   "audio": "ES",
+   "subs": "IT",
+   "category": "spanish",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:00*",
+   "lang_source": "inferred: production Spagna 2026, director Javier Ambrossi, Javier Calvo",
+   "end_time": "22:35",
+   "runtime_min": 155,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=LA+BOLA+NEGRA+%E2%80%94+Cinema+Kappadue&dates=20261231T200000%2F20261231T223500&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A00%2A+on+the+programme%29.+Audio+language+ES+%28inferred%3A+production+Spagna+2026%2C+director+Javier+Ambrossi%2C+Javier+Calvo%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-22",
+   "is_new": true
   },
   {
    "date": "2027-01-14",
@@ -748,6 +814,19 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-21T23:07:46"
+ "removed_since_last_run": [
+  {
+   "film": "Dune - Parte Tre",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-22",
+   "time": "11:20"
+  },
+  {
+   "film": "Avengers: Doomsday",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-22",
+   "time": "11:40"
+  }
+ ],
+ "previous_run": "2026-12-22T09:30:06"
 }
