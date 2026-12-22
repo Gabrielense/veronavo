@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-21T23:07:46",
+ "built_at": "2026-12-22T09:30:06",
  "timezone": "Europe/Rome",
- "content_hash": "65f65e8cce8edd32",
+ "content_hash": "40f2ec8a3cd74379",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,21 +78,21 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-21..2027-01-25",
+   "dates_covered": "2026-12-22..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-21..2027-02-04",
+   "dates_covered": "2026-12-22..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-21..2027-01-28",
+   "dates_covered": "2026-12-22..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
@@ -106,7 +106,7 @@
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-21..2027-01-27",
+   "dates_covered": "2026-12-22..2027-01-27",
    "missing_dates": [
     "2027-01-05",
     "2027-01-21",
@@ -115,7 +115,7 @@
     "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-05-09"
+   "probed_through": "2027-05-10"
   },
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
@@ -195,17 +195,6 @@
    "trailer_url": "https://www.youtube.com/results?search_query=Gintama+the+movie+-+Yoshiwara+in+fiamme+trailer+2027",
    "poster": "posters/gintama-the-movie-yoshiwara-in-fiamme-c-a.jpg"
   },
-  "wild-horse-nine": {
-   "film_it": "Wild Horse Nine",
-   "film_original": "",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/10/locandinapg1-4.jpg",
-   "genres": [],
-   "director": "Martin McDonagh",
-   "production": "USA/G.B. 2026",
-   "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=Wild+Horse+Nine+trailer+2026",
-   "poster": "posters/wild-horse-nine.jpg"
-  },
   "l-essere-amato": {
    "film_it": "L'essere amato",
    "film_original": "El Ser Querido",
@@ -230,50 +219,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-21",
-   "time": "14:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "The Space Cinema Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "Sala 1",
-   "price_from": 9.99,
-   "marker": "LINGUA ORIGINALE",
-   "lang_source": "same film listed with EN audio at UCI Cinemas Verona",
-   "end_time": "17:46",
-   "runtime_min": 151,
-   "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52847",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261221T144000%2F20261221T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-21",
-   "time": "21:30",
-   "film_key": "wild-horse-nine",
-   "film_it": "Wild Horse Nine",
-   "film_original": "",
-   "cinema": "Cinema Diamante",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "21:30*",
-   "lang_source": "inferred: production USA/G.B. 2026, director Martin McDonagh",
-   "end_time": "23:26",
-   "runtime_min": 116,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wild+Horse+Nine+%E2%80%94+Cinema+Diamante&dates=20261221T213000%2F20261221T232600&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA%2FG.B.+2026%2C+director+Martin+McDonagh%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
   {
    "date": "2026-12-22",
    "time": "11:20",
@@ -803,13 +748,6 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [
-  {
-   "film": "Avengers: Doomsday",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-21",
-   "time": "20:40"
-  }
- ],
- "previous_run": "2026-12-21T19:51:21"
+ "removed_since_last_run": [],
+ "previous_run": "2026-12-21T23:07:46"
 }
