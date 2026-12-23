@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-23T12:20:53",
+ "built_at": "2026-12-23T17:26:05",
  "timezone": "Europe/Rome",
- "content_hash": "2fc2faa1dd5efdf7",
+ "content_hash": "de68b52ab50a95e9",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -573,7 +573,7 @@
   },
   {
    "date": "2026-12-28",
-   "time": "13:00",
+   "time": "12:45",
    "film_key": "king",
    "film_it": "King",
    "film_original": "",
@@ -586,12 +586,12 @@
    "price_from": "10",
    "marker": "HI / sottotitoli ITA",
    "lang_source": "badge",
-   "end_time": "16:17",
+   "end_time": "16:02",
    "runtime_min": 197,
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580044",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261228T130000%2F20261228T161700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+13%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
-   "is_new": false
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261228T124500%2F20261228T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-23",
+   "is_new": true
   },
   {
    "date": "2026-12-28",
@@ -705,7 +705,7 @@
   },
   {
    "date": "2026-12-29",
-   "time": "13:00",
+   "time": "12:45",
    "film_key": "king",
    "film_it": "King",
    "film_original": "",
@@ -718,12 +718,12 @@
    "price_from": "10",
    "marker": "HI / sottotitoli ITA",
    "lang_source": "badge",
-   "end_time": "16:17",
+   "end_time": "16:02",
    "runtime_min": 197,
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580048",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T130000%2F20261229T161700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+13%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
-   "is_new": false
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-23",
+   "is_new": true
   },
   {
    "date": "2026-12-29",
@@ -992,17 +992,17 @@
  ],
  "removed_since_last_run": [
   {
-   "film": "Dune - Parte Tre",
+   "film": "King",
    "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-23",
-   "time": "11:20"
+   "date": "2026-12-28",
+   "time": "13:00"
   },
   {
-   "film": "Avengers: Doomsday",
+   "film": "King",
    "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-23",
-   "time": "11:40"
+   "date": "2026-12-29",
+   "time": "13:00"
   }
  ],
- "previous_run": "2026-12-23T09:31:17"
+ "previous_run": "2026-12-23T12:20:53"
 }
