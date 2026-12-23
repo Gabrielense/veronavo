@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-23T09:31:17",
+ "built_at": "2026-12-23T12:20:53",
  "timezone": "Europe/Rome",
- "content_hash": "7c524047e1ab5575",
+ "content_hash": "2fc2faa1dd5efdf7",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -147,22 +147,6 @@
    "trailer_url": "https://www.youtube.com/results?search_query=Avengers%3A+Doomsday+trailer+2026",
    "poster": "posters/avengers-doomsday.jpg"
   },
-  "dune-parte-tre": {
-   "film_it": "Dune - Parte Tre",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/9sNwy1S1uGzostKuVWXMcjpTkLbpiHFyNJXyM612_resized_at_20261028105919.jpg",
-   "genres": [
-    "Avventura",
-    "Fantascienza"
-   ],
-   "director": "Denis Villeneuve",
-   "production": "USA 2026",
-   "rating": "6+",
-   "original_guess": "dune part three",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=Dune+-+Parte+Tre+trailer+2026",
-   "poster": "posters/dune-parte-tre.jpg"
-  },
   "king": {
    "film_it": "King",
    "film_original": "",
@@ -172,7 +156,7 @@
    ],
    "director": "",
    "production": "",
-   "rating": "TBC",
+   "rating": "6+",
    "original_guess": "king",
    "release_year": "2026",
    "trailer_url": "https://www.youtube.com/results?search_query=King+trailer+2026",
@@ -221,6 +205,17 @@
    "trailer_url": "https://www.youtube.com/results?search_query=LA+BOLA+NEGRA+trailer+2026",
    "poster": "posters/la-bola-negra.jpg"
   },
+  "dune-parte-tre": {
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandinapg2.jpg",
+   "genres": [],
+   "director": "Denis Villeneuve",
+   "production": "USA 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=DUNE+-+Parte+tre+trailer+2026",
+   "poster": "posters/dune-parte-tre.jpg"
+  },
   "l-essere-amato": {
    "film_it": "L'essere amato",
    "film_original": "El Ser Querido",
@@ -268,50 +263,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-23",
-   "time": "11:20",
-   "film_key": "dune-parte-tre",
-   "film_it": "Dune - Parte Tre",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "13:40",
-   "runtime_min": 140,
-   "ticket_url": "https://www.ucicinemas.it/movies/dune-parte-tre/acquista/5116/9802/577666",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+UCI+Cinemas+Verona&dates=20261223T112000%2F20261223T134000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+11%3A20%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-23",
-   "time": "11:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 05",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "14:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576872",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261223T114000%2F20261223T143000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+05.+Admission+time+11%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
   {
    "date": "2026-12-23",
    "time": "14:40",
@@ -712,7 +663,7 @@
    "date": "2026-12-28",
    "time": "21:30",
    "film_key": "dune-parte-tre",
-   "film_it": "Dune - Parte Tre",
+   "film_it": "DUNE - Parte tre",
    "film_original": "",
    "cinema": "Multisala Rivoli",
    "audio": "EN",
@@ -726,7 +677,7 @@
    "end_time": "23:50",
    "runtime_min": 140,
    "ticket_url": "https://www.multisalarivoli.it/film/179087",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dune+-+Parte+Tre+%E2%80%94+Multisala+Rivoli&dates=20261228T213000%2F20261228T235000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+1.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179087+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Multisala+Rivoli&dates=20261228T213000%2F20261228T235000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+1.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179087+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-22",
    "is_new": false
   },
@@ -1039,6 +990,19 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-22T21:34:55"
+ "removed_since_last_run": [
+  {
+   "film": "Dune - Parte Tre",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-23",
+   "time": "11:20"
+  },
+  {
+   "film": "Avengers: Doomsday",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-23",
+   "time": "11:40"
+  }
+ ],
+ "previous_run": "2026-12-23T09:31:17"
 }
