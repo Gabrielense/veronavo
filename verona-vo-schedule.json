@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-24T12:29:56",
+ "built_at": "2026-12-24T17:20:48",
  "timezone": "Europe/Rome",
- "content_hash": "5adb37ef4f3b162d",
+ "content_hash": "72cf13057f01dbac",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -287,28 +287,6 @@
   },
   {
    "date": "2026-12-24",
-   "time": "17:00",
-   "film_key": "king",
-   "film_it": "King",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "HI",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 10",
-   "price_from": "10",
-   "marker": "HI / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "20:17",
-   "runtime_min": 197,
-   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/579957",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261224T170000%2F20261224T201700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+10.+Admission+time+17%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-24",
    "time": "20:40",
    "film_key": "avengers-doomsday",
    "film_it": "Avengers: Doomsday",
@@ -349,7 +327,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580032",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261224T223000%2F20261225T014700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+22%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-24",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-25",
@@ -951,8 +929,8 @@
    "film": "King",
    "cinema": "UCI Cinemas Verona",
    "date": "2026-12-24",
-   "time": "22:45"
+   "time": "17:00"
   }
  ],
- "previous_run": "2026-12-23T21:24:25"
+ "previous_run": "2026-12-24T12:29:56"
 }
