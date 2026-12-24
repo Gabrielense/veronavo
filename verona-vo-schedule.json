@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-23T21:24:25",
+ "built_at": "2026-12-24T12:29:56",
  "timezone": "Europe/Rome",
- "content_hash": "e94c369da1c3ee45",
+ "content_hash": "5adb37ef4f3b162d",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,35 +78,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-23..2027-01-25",
+   "dates_covered": "2026-12-24..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-23..2027-02-04",
+   "dates_covered": "2026-12-25..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-23..2027-01-28",
+   "dates_covered": "2026-12-24..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-23..2027-01-22",
+   "dates_covered": "2026-12-25..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-23..2027-01-27",
+   "dates_covered": "2026-12-24..2027-01-27",
    "missing_dates": [
     "2027-01-05",
     "2027-01-21",
@@ -115,7 +115,7 @@
     "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-05-11"
+   "probed_through": "2027-05-12"
   },
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
@@ -264,28 +264,6 @@
  },
  "screenings": [
   {
-   "date": "2026-12-23",
-   "time": "14:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "The Space Cinema Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "Sala 1",
-   "price_from": 9.99,
-   "marker": "LINGUA ORIGINALE",
-   "lang_source": "same film listed with EN audio at UCI Cinemas Verona",
-   "end_time": "17:46",
-   "runtime_min": 151,
-   "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52841",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261223T144000%2F20261223T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
    "date": "2026-12-24",
    "time": "14:40",
    "film_key": "avengers-doomsday",
@@ -353,7 +331,7 @@
   },
   {
    "date": "2026-12-24",
-   "time": "22:45",
+   "time": "22:30",
    "film_key": "king",
    "film_it": "King",
    "film_original": "",
@@ -366,12 +344,12 @@
    "price_from": "10",
    "marker": "HI / sottotitoli ITA",
    "lang_source": "badge",
-   "end_time": "02:02",
+   "end_time": "01:47",
    "runtime_min": 197,
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580032",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261224T224500%2F20261225T020200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+22%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
-   "is_new": false
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261224T223000%2F20261225T014700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+22%3A30%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-24",
+   "is_new": true
   },
   {
    "date": "2026-12-25",
@@ -970,11 +948,11 @@
  ],
  "removed_since_last_run": [
   {
-   "film": "Avengers: Doomsday",
+   "film": "King",
    "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-23",
-   "time": "20:40"
+   "date": "2026-12-24",
+   "time": "22:45"
   }
  ],
- "previous_run": "2026-12-23T17:26:05"
+ "previous_run": "2026-12-23T21:24:25"
 }
