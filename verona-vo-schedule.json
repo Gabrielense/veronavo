@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-24T17:20:48",
+ "built_at": "2026-12-24T21:21:27",
  "timezone": "Europe/Rome",
- "content_hash": "72cf13057f01dbac",
+ "content_hash": "1e0f6bd8200d74d8",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -120,7 +120,7 @@
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
    "status": "ok",
-   "dates_covered": "2026-12-24..2026-12-28",
+   "dates_covered": "2026-12-25..2026-12-28",
    "missing_dates": []
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
@@ -131,22 +131,6 @@
   }
  },
  "films": {
-  "avengers-doomsday": {
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/xnAHKwTiUthyK4aSreGkdTkJdIOPTeo45RBAl31H_resized_at_20261125155156.jpg",
-   "genres": [
-    "Azione",
-    "Fantascienza"
-   ],
-   "director": "Joe Russo, Anthony Russo",
-   "production": "",
-   "rating": "T",
-   "original_guess": "avengers doomsday",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=Avengers%3A+Doomsday+trailer+2026",
-   "poster": "posters/avengers-doomsday.jpg"
-  },
   "king": {
    "film_it": "King",
    "film_original": "",
@@ -249,6 +233,18 @@
    "trailer_url": "https://www.youtube.com/results?search_query=A+talent+for+murder+trailer+2026",
    "poster": "posters/un-talento-per-il-crimine.jpg"
   },
+  "avengers-doomsday": {
+   "film_it": "AVENGERS: DOOMSDAY",
+   "film_original": "",
+   "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/179021/standard_5f1f8894-624e-4878-b659-241257db7a32.jpg",
+   "genres": [],
+   "director": "Joe Russo, Anthony Russo",
+   "production": "",
+   "rating": null,
+   "release_year": "2026",
+   "trailer_url": "https://www.youtube.com/results?search_query=AVENGERS%3A+DOOMSDAY+trailer+2026",
+   "poster": "posters/avengers-doomsday.jpg"
+  },
   "jumanji-open-world": {
    "film_it": "JUMANJI: OPEN WORLD",
    "film_original": "",
@@ -283,28 +279,6 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53416",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261224T144000%2F20261224T174600&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+1.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-24",
-   "time": "20:40",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "SALA 08",
-   "price_from": "7.9",
-   "marker": "ENG / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "23:30",
-   "runtime_min": 170,
-   "ticket_url": "https://www.ucicinemas.it/movies/avengers-doomsday/acquista/5116/9899/576891",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+UCI+Cinemas+Verona&dates=20261224T204000%2F20261224T233000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=EN+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+08.+Admission+time+20%3A40%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
    "is_new": false
   },
   {
@@ -421,7 +395,7 @@
    "date": "2026-12-27",
    "time": "10:30",
    "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
+   "film_it": "AVENGERS: DOOMSDAY",
    "film_original": "",
    "cinema": "Multisala Rivoli",
    "audio": "EN",
@@ -435,7 +409,7 @@
    "end_time": "13:15",
    "runtime_min": 165,
    "ticket_url": "https://www.multisalarivoli.it/film/179054",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+Multisala+Rivoli&dates=20261227T103000%2F20261227T131500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179054+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=AVENGERS%3A+DOOMSDAY+%E2%80%94+Multisala+Rivoli&dates=20261227T103000%2F20261227T131500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179054+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-22",
    "is_new": false
   },
@@ -531,7 +505,7 @@
    "date": "2026-12-28",
    "time": "18:10",
    "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
+   "film_it": "AVENGERS: DOOMSDAY",
    "film_original": "",
    "cinema": "Multisala Rivoli",
    "audio": "EN",
@@ -545,7 +519,7 @@
    "end_time": "20:55",
    "runtime_min": 165,
    "ticket_url": "https://www.multisalarivoli.it/film/179021",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+Multisala+Rivoli&dates=20261228T181000%2F20261228T205500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179021+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=AVENGERS%3A+DOOMSDAY+%E2%80%94+Multisala+Rivoli&dates=20261228T181000%2F20261228T205500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179021+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-22",
    "is_new": false
   },
@@ -926,11 +900,11 @@
  ],
  "removed_since_last_run": [
   {
-   "film": "King",
+   "film": "Avengers: Doomsday",
    "cinema": "UCI Cinemas Verona",
    "date": "2026-12-24",
-   "time": "17:00"
+   "time": "20:40"
   }
  ],
- "previous_run": "2026-12-24T12:29:56"
+ "previous_run": "2026-12-24T17:20:48"
 }
