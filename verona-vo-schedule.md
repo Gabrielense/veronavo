@@ -1,13 +1,12 @@
-# Verona original-language screenings — updated 2026-12-26 11:42 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-26 16:29 (Europe/Rome)
 
-25 qualifying showtimes across 6 of the 7 cinemas tracked.
+24 qualifying showtimes across 6 of the 7 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
 | Sat 26 Dec | 11:15 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53435) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261226T111500%2F20261226T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
-| Sat 26 Dec | 13:00 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580036) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261226T130000%2F20261226T161700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+13%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 27 Dec | 10:30 | AVENGERS: DOOMSDAY | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179054) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=AVENGERS%3A+DOOMSDAY+%E2%80%94+Multisala+Rivoli&dates=20261227T103000%2F20261227T131500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179054+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
 | Sun 27 Dec | 11:15 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53449) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261227T111500%2F20261227T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
 | Sun 27 Dec | 13:00 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580040) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261227T130000%2F20261227T161700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+13%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
@@ -56,7 +55,6 @@
 
 ## Other original-version
 
-- Sat 26 Dec 13:00 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580036) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261226T130000%2F20261226T161700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+13%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Sun 27 Dec 13:00 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580040) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261227T130000%2F20261227T161700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+13%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Mon 28 Dec 12:45 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580044) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261228T124500%2F20261228T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Tue 29 Dec 12:45 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580048) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
@@ -73,8 +71,7 @@
 
 ## Removed since last run
 
-_none_
-
+- {'film': 'King', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-26', 'time': '13:00'}
 
 ## Cinemas
 

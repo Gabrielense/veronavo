@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-26T11:42:07",
+ "built_at": "2026-12-26T16:29:08",
  "timezone": "Europe/Rome",
- "content_hash": "85ed26439010e819",
+ "content_hash": "1fb5cb829084ccd7",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -279,28 +279,6 @@
    "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53435",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261226T111500%2F20261226T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-26",
-   "time": "13:00",
-   "film_key": "king",
-   "film_it": "King",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "HI",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "10",
-   "marker": "HI / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "16:17",
-   "runtime_min": 197,
-   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580036",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261226T130000%2F20261226T161700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+13%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
    "is_new": false
   },
   {
@@ -810,6 +788,13 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-25T17:16:37"
+ "removed_since_last_run": [
+  {
+   "film": "King",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-26",
+   "time": "13:00"
+  }
+ ],
+ "previous_run": "2026-12-26T11:42:07"
 }
