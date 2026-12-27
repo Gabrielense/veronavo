@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-26T16:29:08",
+ "built_at": "2026-12-27T11:49:39",
  "timezone": "Europe/Rome",
- "content_hash": "1fb5cb829084ccd7",
+ "content_hash": "60377d9c63d52c48",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,35 +78,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-26..2027-01-25",
+   "dates_covered": "2026-12-27..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-26..2027-02-04",
+   "dates_covered": "2026-12-27..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-26..2027-01-28",
+   "dates_covered": "2026-12-27..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-26..2027-01-22",
+   "dates_covered": "2026-12-27..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-26..2027-01-27",
+   "dates_covered": "2026-12-27..2027-01-27",
    "missing_dates": [
     "2027-01-05",
     "2027-01-21",
@@ -115,12 +115,12 @@
     "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-05-14"
+   "probed_through": "2027-05-15"
   },
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
    "status": "ok",
-   "dates_covered": "2026-12-26..2026-12-28",
+   "dates_covered": "2026-12-27..2026-12-28",
    "missing_dates": []
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
@@ -259,50 +259,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-26",
-   "time": "11:15",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "The Space Cinema Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "Sala 3",
-   "price_from": 9.99,
-   "marker": "LINGUA ORIGINALE",
-   "lang_source": "same film listed with EN audio at UCI Cinemas Verona",
-   "end_time": "14:21",
-   "runtime_min": 151,
-   "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53435",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261226T111500%2F20261226T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-27",
-   "time": "10:30",
-   "film_key": "avengers-doomsday",
-   "film_it": "AVENGERS: DOOMSDAY",
-   "film_original": "",
-   "cinema": "Multisala Rivoli",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "Sala 2",
-   "price_from": 6.0,
-   "marker": "ORIG. VERSION · Lingua INGLESE",
-   "lang_source": "badge",
-   "end_time": "13:15",
-   "runtime_min": 165,
-   "ticket_url": "https://www.multisalarivoli.it/film/179054",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=AVENGERS%3A+DOOMSDAY+%E2%80%94+Multisala+Rivoli&dates=20261227T103000%2F20261227T131500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179054+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
-   "is_new": false
-  },
   {
    "date": "2026-12-27",
    "time": "11:15",
@@ -790,11 +746,11 @@
  ],
  "removed_since_last_run": [
   {
-   "film": "King",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-26",
-   "time": "13:00"
+   "film": "AVENGERS: DOOMSDAY",
+   "cinema": "Multisala Rivoli",
+   "date": "2026-12-27",
+   "time": "10:30"
   }
  ],
- "previous_run": "2026-12-26T11:42:07"
+ "previous_run": "2026-12-26T16:29:08"
 }
