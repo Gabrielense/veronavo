@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-27T20:48:31",
+ "built_at": "2026-12-28T14:21:00",
  "timezone": "Europe/Rome",
- "content_hash": "b9a3c1c98bd0111c",
+ "content_hash": "c806e3a3b3e32ce0",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,35 +78,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-27..2027-01-25",
+   "dates_covered": "2026-12-28..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-27..2027-02-04",
+   "dates_covered": "2026-12-29..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-27..2027-01-28",
+   "dates_covered": "2026-12-28..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-27..2027-01-22",
+   "dates_covered": "2026-12-28..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-27..2027-01-27",
+   "dates_covered": "2026-12-28..2027-01-27",
    "missing_dates": [
     "2027-01-05",
     "2027-01-21",
@@ -115,7 +115,7 @@
     "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-05-15"
+   "probed_through": "2027-05-16"
   },
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
@@ -131,21 +131,6 @@
   }
  },
  "films": {
-  "king": {
-   "film_it": "King",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/KiwzZucrhNgcCtiBeZbFZaTcduQdtbkol9hOUw3V_resized_at_20261222154512.jpg",
-   "genres": [
-    "Commedia"
-   ],
-   "director": "",
-   "production": "",
-   "rating": "6+",
-   "original_guess": "king",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=King+trailer+2026",
-   "poster": "posters/king.jpg"
-  },
   "bts-world-tour-arirang-in-jakarta-live-viewing-c-a": {
    "film_it": "BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A.",
    "film_original": "",
@@ -160,6 +145,21 @@
    "release_year": "2026",
    "trailer_url": "https://www.youtube.com/results?search_query=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+trailer+2026",
    "poster": "posters/bts-world-tour-arirang-in-jakarta-live-viewing-c-a.jpg"
+  },
+  "king": {
+   "film_it": "King",
+   "film_original": "",
+   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/KiwzZucrhNgcCtiBeZbFZaTcduQdtbkol9hOUw3V_resized_at_20261222154512.jpg",
+   "genres": [
+    "Commedia"
+   ],
+   "director": "",
+   "production": "",
+   "rating": "6+",
+   "original_guess": "king",
+   "release_year": "2026",
+   "trailer_url": "https://www.youtube.com/results?search_query=King+trailer+2026",
+   "poster": "posters/king.jpg"
   },
   "gintama-the-movie-yoshiwara-in-fiamme-c-a": {
    "film_it": "Gintama the movie - Yoshiwara in fiamme C.A.",
@@ -188,6 +188,17 @@
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=LA+BOLA+NEGRA+trailer+2026",
    "poster": "posters/la-bola-negra.jpg"
+  },
+  "elsinore": {
+   "film_it": "ELSINORE",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/12/locandina-3.jpg",
+   "genres": [],
+   "director": "Simon Stone",
+   "production": "G.B. 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=ELSINORE+trailer+2026",
+   "poster": "posters/elsinore.jpg"
   },
   "dune-parte-tre": {
    "film_it": "DUNE - Parte tre",
@@ -259,72 +270,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-27",
-   "time": "11:15",
-   "film_key": "avengers-doomsday",
-   "film_it": "Avengers: Doomsday",
-   "film_original": "",
-   "cinema": "The Space Cinema Verona",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": "Sala 3",
-   "price_from": 9.99,
-   "marker": "LINGUA ORIGINALE",
-   "lang_source": "same film listed with EN audio at UCI Cinemas Verona",
-   "end_time": "14:21",
-   "runtime_min": 151,
-   "ticket_url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53449",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261227T111500%2F20261227T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-27",
-   "time": "20:50",
-   "film_key": "dune-parte-tre",
-   "film_it": "DUNE - Parte tre",
-   "film_original": "",
-   "cinema": "Cinema Diamante",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "20:50*",
-   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
-   "end_time": "23:20",
-   "runtime_min": 150,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261227T205000%2F20261227T232000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A50%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-28",
-   "time": "12:45",
-   "film_key": "king",
-   "film_it": "King",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "HI",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "10",
-   "marker": "HI / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "16:02",
-   "runtime_min": 197,
-   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580044",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261228T124500%2F20261228T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-23",
-   "is_new": false
-  },
   {
    "date": "2026-12-28",
    "time": "18:10",
@@ -522,6 +467,28 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=LA+BOLA+NEGRA+%E2%80%94+Cinema+Kappadue&dates=20261231T200000%2F20261231T223500&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A00%2A+on+the+programme%29.+Audio+language+ES+%28inferred%3A+production+Spagna+2026%2C+director+Javier+Ambrossi%2C+Javier+Calvo%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-22",
    "is_new": false
+  },
+  {
+   "date": "2027-01-04",
+   "time": "21:00",
+   "film_key": "elsinore",
+   "film_it": "ELSINORE",
+   "film_original": "",
+   "cinema": "Cinema Kappadue",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "21:00*",
+   "lang_source": "inferred: production G.B. 2026, director Simon Stone",
+   "end_time": "22:50",
+   "runtime_min": 110,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ELSINORE+%E2%80%94+Cinema+Kappadue&dates=20270104T210000%2F20270104T225000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Simon+Stone%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-28",
+   "is_new": true
   },
   {
    "date": "2027-01-14",
@@ -726,9 +693,9 @@
   {
    "film": "King",
    "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-27",
-   "time": "13:00"
+   "date": "2026-12-28",
+   "time": "12:45"
   }
  ],
- "previous_run": "2026-12-27T11:49:39"
+ "previous_run": "2026-12-27T20:48:31"
 }

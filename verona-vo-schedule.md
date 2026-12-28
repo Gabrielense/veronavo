@@ -1,14 +1,11 @@
-# Verona original-language screenings — updated 2026-12-27 20:48 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-28 14:21 (Europe/Rome)
 
-21 qualifying showtimes across 6 of the 7 cinemas tracked.
+19 qualifying showtimes across 5 of the 7 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sun 27 Dec | 11:15 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53449) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261227T111500%2F20261227T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
-| Sun 27 Dec | 20:50 | DUNE - Parte tre | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261227T205000%2F20261227T232000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A50%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
-| Mon 28 Dec | 12:45 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580044) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261228T124500%2F20261228T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Mon 28 Dec | 18:10 | AVENGERS: DOOMSDAY | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179021) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=AVENGERS%3A+DOOMSDAY+%E2%80%94+Multisala+Rivoli&dates=20261228T181000%2F20261228T205500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179021+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
 | Mon 28 Dec | 19:15 | JUMANJI: OPEN WORLD | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/181793) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=JUMANJI%3A+OPEN+WORLD+%E2%80%94+Multisala+Rivoli&dates=20261228T191500%2F20261228T211200&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F181793+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
 | Mon 28 Dec | 21:00 | UN TALENTO PER IL CRIMINE (A talent for murder) | Cinema Pindemonte | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=UN+TALENTO+PER+IL+CRIMINE+%E2%80%94+Cinema+Pindemonte&dates=20261228T210000%2F20261228T224600&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+Australia+2026%2C+director+Anton+Corbijn%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
@@ -18,6 +15,7 @@
 | Tue 29 Dec | 20:30 | DUNE - Parte tre | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261229T203000%2F20261229T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Wed 30 Dec | 12:45 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580052) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261230T124500%2F20261230T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Thu 31 Dec | 20:00 | LA BOLA NEGRA | Cinema Kappadue | ES audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=LA+BOLA+NEGRA+%E2%80%94+Cinema+Kappadue&dates=20261231T200000%2F20261231T223500&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A00%2A+on+the+programme%29.+Audio+language+ES+%28inferred%3A+production+Spagna+2026%2C+director+Javier+Ambrossi%2C+Javier+Calvo%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
+| Mon 4 Jan | 21:00 | ELSINORE | Cinema Kappadue | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=ELSINORE+%E2%80%94+Cinema+Kappadue&dates=20270104T210000%2F20270104T225000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Simon+Stone%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) | NEW |
 
 
 ## Full schedule
@@ -26,13 +24,12 @@
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sun 27 Dec | 11:15 | Avengers: Doomsday | The Space Cinema Verona | EN audio / IT subs | [tickets](https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53449) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Avengers%3A+Doomsday+%E2%80%94+The+Space+Cinema+Verona&dates=20261227T111500%2F20261227T142100&location=Via+Trentino+1%2C+La+Grande+Mela+Shoppingland%2C+37060+Lugagnano+di+Sona+VR&details=Original+language+with+Italian+subtitles+%28tagged+LINGUA+ORIGINALE%29.+Audio+EN+%28same+film+listed+with+EN+audio+at+UCI+Cinemas+Verona%29.+Sala+3.+Source%3A+thespacecinema.it&ctz=Europe%2FRome) |  |
-| Sun 27 Dec | 20:50 | DUNE - Parte tre | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261227T205000%2F20261227T232000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A50%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Mon 28 Dec | 18:10 | AVENGERS: DOOMSDAY | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179021) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=AVENGERS%3A+DOOMSDAY+%E2%80%94+Multisala+Rivoli&dates=20261228T181000%2F20261228T205500&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+2.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179021+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
 | Mon 28 Dec | 19:15 | JUMANJI: OPEN WORLD | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/181793) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=JUMANJI%3A+OPEN+WORLD+%E2%80%94+Multisala+Rivoli&dates=20261228T191500%2F20261228T211200&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F181793+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
 | Mon 28 Dec | 21:00 | UN TALENTO PER IL CRIMINE (A talent for murder) | Cinema Pindemonte | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=UN+TALENTO+PER+IL+CRIMINE+%E2%80%94+Cinema+Pindemonte&dates=20261228T210000%2F20261228T224600&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+Australia+2026%2C+director+Anton+Corbijn%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Mon 28 Dec | 21:30 | DUNE - Parte tre | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/179087) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Multisala+Rivoli&dates=20261228T213000%2F20261228T235000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+1.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F179087+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
 | Tue 29 Dec | 20:30 | DUNE - Parte tre | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261229T203000%2F20261229T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
+| Mon 4 Jan | 21:00 | ELSINORE | Cinema Kappadue | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=ELSINORE+%E2%80%94+Cinema+Kappadue&dates=20270104T210000%2F20270104T225000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+21%3A00%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Simon+Stone%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) | NEW |
 
 ### English subtitles
 
@@ -50,7 +47,6 @@
 
 ## Other original-version
 
-- Mon 28 Dec 12:45 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580044) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261228T124500%2F20261228T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Tue 29 Dec 12:45 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580048) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Wed 30 Dec 12:45 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580052) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261230T124500%2F20261230T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Thu 14 Jan 19:00 — Gintama the movie - Yoshiwara in fiamme C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579799) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270114T190000%2F20270114T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
@@ -65,7 +61,7 @@
 
 ## Removed since last run
 
-- {'film': 'King', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-27', 'time': '13:00'}
+- {'film': 'King', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-28', 'time': '12:45'}
 
 ## Cinemas
 
@@ -79,15 +75,15 @@
 
 ## Sources & coverage
 
-- Cinema Kappadue — ok, covered 2026-12-27..2027-01-25  
+- Cinema Kappadue — ok, covered 2026-12-28..2027-01-25  
   <https://cinemafiume.it/cinema/cinema-kappadue/>
-- Cinema Diamante — ok, covered 2026-12-27..2027-02-04  
+- Cinema Diamante — ok, covered 2026-12-29..2027-02-04  
   <https://cinemafiume.it/cinema/cinema-diamante/>
-- Cinema Fiume — ok, covered 2026-12-27..2027-01-28  
+- Cinema Fiume — ok, covered 2026-12-28..2027-01-28  
   <https://cinemafiume.it/cinema/cinema-fiume/>
-- Cinema Pindemonte — ok, covered 2026-12-27..2027-01-22  
+- Cinema Pindemonte — ok, covered 2026-12-28..2027-01-22  
   <https://cinemafiume.it/cinema/cinema-pindemonte/>
-- UCI Cinemas Verona — ok, covered 2026-12-27..2027-01-27, missing dates: 2027-01-05, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24  
+- UCI Cinemas Verona — ok, covered 2026-12-28..2027-01-27, missing dates: 2027-01-05, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24  
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>
 - Multisala Rivoli — ok, covered 2026-12-28..2026-12-29  
   <https://www.multisalarivoli.it/>
