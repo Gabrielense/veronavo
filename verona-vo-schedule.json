@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-29T00:41:10",
+ "built_at": "2026-12-29T13:34:00",
  "timezone": "Europe/Rome",
- "content_hash": "cd8d6161da2f351a",
+ "content_hash": "d02ebdb820297dac",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -131,21 +131,6 @@
   }
  },
  "films": {
-  "bts-world-tour-arirang-in-jakarta-live-viewing-c-a": {
-   "film_it": "BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A.",
-   "film_original": "",
-   "poster_url": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/kid7RB8P4zaXS9ocbvCLS0GAko4kVU0B6Yfr0HXs_resized_at_20261109103950.jpg",
-   "genres": [
-    "Musica"
-   ],
-   "director": "",
-   "production": "",
-   "rating": null,
-   "original_guess": "bts wt arirang in jakartalive",
-   "release_year": "2026",
-   "trailer_url": "https://www.youtube.com/results?search_query=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+trailer+2026",
-   "poster": "posters/bts-world-tour-arirang-in-jakarta-live-viewing-c-a.jpg"
-  },
   "king": {
    "film_it": "King",
    "film_original": "",
@@ -257,50 +242,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-29",
-   "time": "12:45",
-   "film_key": "bts-world-tour-arirang-in-jakarta-live-viewing-c-a",
-   "film_it": "BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A.",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "KO",
-   "subs": "EN",
-   "category": "english_subs",
-   "format": "",
-   "room": "SALA 06",
-   "price_from": "25",
-   "marker": "KOR / sottotitoli ENG",
-   "lang_source": "badge",
-   "end_time": "16:00",
-   "runtime_min": 195,
-   "ticket_url": "https://www.ucicinemas.it/movies/bts-world-tour-arirang-in-jakarta-live-viewing/acquista/5116/10043/578177",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=KO+audio%2C+subtitles+EN+%E2%80%94+2D%2C+SALA+06.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-29",
-   "time": "12:45",
-   "film_key": "king",
-   "film_it": "King",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "HI",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "10",
-   "marker": "HI / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "16:02",
-   "runtime_min": 197,
-   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580048",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-23",
-   "is_new": false
-  },
   {
    "date": "2026-12-29",
    "time": "20:30",
@@ -676,6 +617,19 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-28T20:54:04"
+ "removed_since_last_run": [
+  {
+   "film": "BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A.",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-29",
+   "time": "12:45"
+  },
+  {
+   "film": "King",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-29",
+   "time": "12:45"
+  }
+ ],
+ "previous_run": "2026-12-29T00:41:10"
 }

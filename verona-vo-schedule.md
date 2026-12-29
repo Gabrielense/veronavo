@@ -1,13 +1,11 @@
-# Verona original-language screenings — updated 2026-12-29 00:41 (Europe/Rome)
+# Verona original-language screenings — updated 2026-12-29 13:34 (Europe/Rome)
 
-19 qualifying showtimes across 4 of the 7 cinemas tracked.
+17 qualifying showtimes across 4 of the 7 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Tue 29 Dec | 12:45 | BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A. | UCI Cinemas Verona | KO audio / EN subs | [tickets](https://www.ucicinemas.it/movies/bts-world-tour-arirang-in-jakarta-live-viewing/acquista/5116/10043/578177) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=KO+audio%2C+subtitles+EN+%E2%80%94+2D%2C+SALA+06.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
-| Tue 29 Dec | 12:45 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580048) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Tue 29 Dec | 20:30 | DUNE - Parte tre | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261229T203000%2F20261229T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
 | Wed 30 Dec | 12:45 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580052) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261230T124500%2F20261230T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Thu 31 Dec | 20:00 | LA BOLA NEGRA | Cinema Kappadue | ES audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=LA+BOLA+NEGRA+%E2%80%94+Cinema+Kappadue&dates=20261231T200000%2F20261231T223500&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A00%2A+on+the+programme%29.+Audio+language+ES+%28inferred%3A+production+Spagna+2026%2C+director+Javier+Ambrossi%2C+Javier+Calvo%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
@@ -31,9 +29,7 @@
 
 ### English subtitles
 
-| Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
-|---|---|---|---|---|---|---|
-| Tue 29 Dec | 12:45 | BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A. | UCI Cinemas Verona | KO audio / EN subs | [tickets](https://www.ucicinemas.it/movies/bts-world-tour-arirang-in-jakarta-live-viewing/acquista/5116/10043/578177) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTS+World+Tour+%E2%80%98ARIRANG%E2%80%99+In+Jakarta%3A+Live+Viewing+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160000&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=KO+audio%2C+subtitles+EN+%E2%80%94+2D%2C+SALA+06.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
+_none_
 
 ### Spanish
 
@@ -45,7 +41,6 @@
 
 ## Other original-version
 
-- Tue 29 Dec 12:45 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580048) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261229T124500%2F20261229T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Wed 30 Dec 12:45 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580052) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261230T124500%2F20261230T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Thu 14 Jan 19:00 — Gintama the movie - Yoshiwara in fiamme C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579799) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270114T190000%2F20270114T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Fri 15 Jan 19:00 — Gintama the movie - Yoshiwara in fiamme C.A., UCI Cinemas Verona (JA audio / IT subs) [tickets](https://www.ucicinemas.it/movies/gintama-the-movie-yoshiwara-in-fiamme/acquista/5116/10177/579800) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gintama+the+movie+-+Yoshiwara+in+fiamme+C.A.+%E2%80%94+UCI+Cinemas+Verona&dates=20270115T190000%2F20270115T210300&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=JA+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+02.+Admission+time+19%3A00%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
@@ -59,8 +54,8 @@
 
 ## Removed since last run
 
-_none_
-
+- {'film': 'BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A.', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-29', 'time': '12:45'}
+- {'film': 'King', 'cinema': 'UCI Cinemas Verona', 'date': '2026-12-29', 'time': '12:45'}
 
 ## Cinemas
 
