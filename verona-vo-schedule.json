@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-29T13:34:00",
+ "built_at": "2026-12-29T18:08:50",
  "timezone": "Europe/Rome",
- "content_hash": "d02ebdb820297dac",
+ "content_hash": "ca02d3aa6a03b4b7",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -108,7 +108,6 @@
    "status": "ok",
    "dates_covered": "2026-12-29..2027-01-27",
    "missing_dates": [
-    "2027-01-05",
     "2027-01-21",
     "2027-01-22",
     "2027-01-23",
@@ -120,7 +119,7 @@
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
    "status": "ok",
-   "dates_covered": "2026-12-29..2026-12-29",
+   "dates_covered": "2026-12-29..2027-01-06",
    "missing_dates": []
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
@@ -239,6 +238,18 @@
    "rating": null,
    "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
    "poster": "posters/fjord.jpg"
+  },
+  "werwulf": {
+   "film_it": "WERWULF",
+   "film_original": "",
+   "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/183344/standard_453dd13a-e8dd-4f43-92c1-43ff0bf2bf94.jpg",
+   "genres": [],
+   "director": "Eggers",
+   "production": "",
+   "rating": null,
+   "release_year": "2026",
+   "trailer_url": "https://www.youtube.com/results?search_query=WERWULF+trailer+2026",
+   "poster": "posters/werwulf.jpg"
   }
  },
  "screenings": [
@@ -288,6 +299,28 @@
   },
   {
    "date": "2026-12-31",
+   "time": "10:50",
+   "film_key": "king",
+   "film_it": "King",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "HI",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "10",
+   "marker": "HI / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "14:07",
+   "runtime_min": 197,
+   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580343",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261231T105000%2F20261231T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "date": "2026-12-31",
    "time": "20:00",
    "film_key": "la-bola-negra",
    "film_it": "LA BOLA NEGRA",
@@ -307,6 +340,72 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=LA+BOLA+NEGRA+%E2%80%94+Cinema+Kappadue&dates=20261231T200000%2F20261231T223500&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A00%2A+on+the+programme%29.+Audio+language+ES+%28inferred%3A+production+Spagna+2026%2C+director+Javier+Ambrossi%2C+Javier+Calvo%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-22",
    "is_new": false
+  },
+  {
+   "date": "2027-01-02",
+   "time": "10:50",
+   "film_key": "king",
+   "film_it": "King",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "HI",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "10",
+   "marker": "HI / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "14:07",
+   "runtime_min": 197,
+   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580351",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270102T105000%2F20270102T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-03",
+   "time": "10:45",
+   "film_key": "rocky-sono-io",
+   "film_it": "ROCKY SONO IO",
+   "film_original": "I Play Rocky",
+   "cinema": "Multisala Rivoli",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": "Sala 3",
+   "price_from": 6.0,
+   "marker": "ORIG. VERSION · Lingua INGLESE",
+   "lang_source": "badge",
+   "end_time": "12:52",
+   "runtime_min": 127,
+   "ticket_url": "https://www.multisalarivoli.it/film/183312",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ROCKY+SONO+IO+%E2%80%94+Multisala+Rivoli&dates=20270103T104500%2F20270103T125200&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F183312+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-03",
+   "time": "10:50",
+   "film_key": "king",
+   "film_it": "King",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "HI",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "10",
+   "marker": "HI / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "14:07",
+   "runtime_min": 197,
+   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580355",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270103T105000%2F20270103T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
   },
   {
    "date": "2027-01-03",
@@ -354,6 +453,28 @@
   },
   {
    "date": "2027-01-04",
+   "time": "10:50",
+   "film_key": "king",
+   "film_it": "King",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "HI",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "10",
+   "marker": "HI / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "14:07",
+   "runtime_min": 197,
+   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580359",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270104T105000%2F20270104T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-04",
    "time": "20:30",
    "film_key": "elsinore",
    "film_it": "ELSINORE",
@@ -373,6 +494,72 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ELSINORE+%E2%80%94+Cinema+Kappadue&dates=20270104T203000%2F20270104T222000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Simon+Stone%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-28",
    "is_new": false
+  },
+  {
+   "date": "2027-01-04",
+   "time": "21:30",
+   "film_key": "werwulf",
+   "film_it": "WERWULF",
+   "film_original": "",
+   "cinema": "Multisala Rivoli",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": "Sala 3",
+   "price_from": null,
+   "marker": "ORIG. VERSION · Lingua INGLESE",
+   "lang_source": "badge",
+   "end_time": "23:30",
+   "runtime_min": 120,
+   "ticket_url": "https://www.multisalarivoli.it/film/183344",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=WERWULF+%E2%80%94+Multisala+Rivoli&dates=20270104T213000%2F20270104T233000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F183344+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-05",
+   "time": "10:50",
+   "film_key": "king",
+   "film_it": "King",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "HI",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "10",
+   "marker": "HI / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "14:07",
+   "runtime_min": 197,
+   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580363",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270105T105000%2F20270105T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "date": "2027-01-06",
+   "time": "10:50",
+   "film_key": "king",
+   "film_it": "King",
+   "film_original": "",
+   "cinema": "UCI Cinemas Verona",
+   "audio": "HI",
+   "subs": "IT",
+   "category": "other",
+   "format": "",
+   "room": "SALA 04",
+   "price_from": "10",
+   "marker": "HI / sottotitoli ITA",
+   "lang_source": "badge",
+   "end_time": "14:07",
+   "runtime_min": 197,
+   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580367",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270106T105000%2F20270106T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-29",
+   "is_new": true
   },
   {
    "date": "2027-01-06",
@@ -617,19 +804,6 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [
-  {
-   "film": "BTS World Tour ‘ARIRANG’ In Jakarta: Live Viewing C.A.",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-29",
-   "time": "12:45"
-  },
-  {
-   "film": "King",
-   "cinema": "UCI Cinemas Verona",
-   "date": "2026-12-29",
-   "time": "12:45"
-  }
- ],
- "previous_run": "2026-12-29T00:41:10"
+ "removed_since_last_run": [],
+ "previous_run": "2026-12-29T13:34:00"
 }
