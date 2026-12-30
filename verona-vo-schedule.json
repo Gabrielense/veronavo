@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-29T18:08:50",
+ "built_at": "2026-12-30T12:52:27",
  "timezone": "Europe/Rome",
- "content_hash": "ca02d3aa6a03b4b7",
+ "content_hash": "572ab42470385107",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,35 +78,35 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-29..2027-01-25",
+   "dates_covered": "2026-12-30..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-diamante/": {
    "cinema": "Cinema Diamante",
    "status": "ok",
-   "dates_covered": "2026-12-29..2027-02-04",
+   "dates_covered": "2026-12-30..2027-02-04",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://cinemafiume.it/cinema/cinema-fiume/": {
    "cinema": "Cinema Fiume",
    "status": "ok",
-   "dates_covered": "2026-12-29..2027-01-28",
+   "dates_covered": "2026-12-30..2027-01-28",
    "missing_dates": [],
    "vo_footnote_present": false
   },
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-29..2027-01-22",
+   "dates_covered": "2026-12-30..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": true
   },
   "https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/": {
    "cinema": "UCI Cinemas Verona",
    "status": "ok",
-   "dates_covered": "2026-12-29..2027-01-27",
+   "dates_covered": "2026-12-30..2027-01-27",
    "missing_dates": [
     "2027-01-21",
     "2027-01-22",
@@ -114,12 +114,12 @@
     "2027-01-24"
    ],
    "api": "https://backend.ucicinemas.it/api/theatres/uci-cinemas-verona/programming/{YYYY-MM-DD}",
-   "probed_through": "2027-05-17"
+   "probed_through": "2027-05-18"
   },
   "https://www.multisalarivoli.it/": {
    "cinema": "Multisala Rivoli",
    "status": "ok",
-   "dates_covered": "2026-12-29..2027-01-06",
+   "dates_covered": "2026-12-30..2027-01-06",
    "missing_dates": []
   },
   "https://www.thespacecinema.it/cinema/verona/al-cinema": {
@@ -184,17 +184,6 @@
    "trailer_url": "https://www.youtube.com/results?search_query=ELSINORE+trailer+2026",
    "poster": "posters/elsinore.jpg"
   },
-  "dune-parte-tre": {
-   "film_it": "DUNE - Parte tre",
-   "film_original": "",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandinapg2.jpg",
-   "genres": [],
-   "director": "Denis Villeneuve",
-   "production": "USA 2026",
-   "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=DUNE+-+Parte+tre+trailer+2026",
-   "poster": "posters/dune-parte-tre.jpg"
-  },
   "the-debut": {
    "film_it": "THE DEBUT",
    "film_original": "",
@@ -239,6 +228,17 @@
    "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
    "poster": "posters/fjord.jpg"
   },
+  "dune-parte-tre": {
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandinapg2.jpg",
+   "genres": [],
+   "director": "Denis Villeneuve",
+   "production": "USA 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=DUNE+-+Parte+tre+trailer+2026",
+   "poster": "posters/dune-parte-tre.jpg"
+  },
   "werwulf": {
    "film_it": "WERWULF",
    "film_original": "",
@@ -253,50 +253,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-29",
-   "time": "20:30",
-   "film_key": "dune-parte-tre",
-   "film_it": "DUNE - Parte tre",
-   "film_original": "",
-   "cinema": "Cinema Diamante",
-   "audio": "EN",
-   "subs": "IT",
-   "category": "english_audio",
-   "format": "",
-   "room": null,
-   "price_from": null,
-   "marker": "20:30*",
-   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
-   "end_time": "23:00",
-   "runtime_min": 150,
-   "ticket_url": null,
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Diamante&dates=20261229T203000%2F20261229T230000&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-22",
-   "is_new": false
-  },
-  {
-   "date": "2026-12-30",
-   "time": "12:45",
-   "film_key": "king",
-   "film_it": "King",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "HI",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "10",
-   "marker": "HI / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "16:02",
-   "runtime_min": 197,
-   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580052",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261230T124500%2F20261230T160200&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+12%3A45%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-25",
-   "is_new": false
-  },
   {
    "date": "2026-12-31",
    "time": "10:50",
@@ -317,7 +273,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580343",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261231T105000%2F20261231T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2026-12-31",
@@ -361,7 +317,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580351",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270102T105000%2F20270102T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2027-01-03",
@@ -383,7 +339,7 @@
    "ticket_url": "https://www.multisalarivoli.it/film/183312",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ROCKY+SONO+IO+%E2%80%94+Multisala+Rivoli&dates=20270103T104500%2F20270103T125200&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F183312+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2027-01-03",
@@ -405,7 +361,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580355",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270103T105000%2F20270103T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2027-01-03",
@@ -471,7 +427,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580359",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270104T105000%2F20270104T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2027-01-04",
@@ -515,7 +471,7 @@
    "ticket_url": "https://www.multisalarivoli.it/film/183344",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=WERWULF+%E2%80%94+Multisala+Rivoli&dates=20270104T213000%2F20270104T233000&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F183344+Source%3A+multisalarivoli.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2027-01-05",
@@ -537,7 +493,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580363",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270105T105000%2F20270105T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2027-01-06",
@@ -559,7 +515,7 @@
    "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580367",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270106T105000%2F20270106T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "date": "2027-01-06",
@@ -804,6 +760,13 @@
    "is_new": false
   }
  ],
- "removed_since_last_run": [],
- "previous_run": "2026-12-29T13:34:00"
+ "removed_since_last_run": [
+  {
+   "film": "King",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-30",
+   "time": "12:45"
+  }
+ ],
+ "previous_run": "2026-12-29T18:08:50"
 }
