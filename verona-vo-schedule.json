@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-31T07:42:46",
+ "built_at": "2026-12-31T13:08:49",
  "timezone": "Europe/Rome",
- "content_hash": "ece4a04d9ce1bff0",
+ "content_hash": "0dccd21bd2ac7de0",
  "theaters": {
   "UCI Cinemas Verona": {
    "address": "Via Monte Amiata, 37057 San Giovanni Lupatoto VR",
@@ -78,7 +78,7 @@
   "https://cinemafiume.it/cinema/cinema-kappadue/": {
    "cinema": "Cinema Kappadue",
    "status": "ok",
-   "dates_covered": "2026-12-23..2027-01-25",
+   "dates_covered": "2026-12-31..2027-01-25",
    "missing_dates": [],
    "vo_footnote_present": true
   },
@@ -99,7 +99,7 @@
   "https://cinemafiume.it/cinema/cinema-pindemonte/": {
    "cinema": "Cinema Pindemonte",
    "status": "ok",
-   "dates_covered": "2026-12-23..2027-01-22",
+   "dates_covered": "2026-12-31..2027-01-22",
    "missing_dates": [],
    "vo_footnote_present": true
   },
@@ -173,6 +173,17 @@
    "trailer_url": "https://www.youtube.com/results?search_query=LA+BOLA+NEGRA+trailer+2026",
    "poster": "posters/la-bola-negra.jpg"
   },
+  "elsinore": {
+   "film_it": "ELSINORE",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/12/locandina-3.jpg",
+   "genres": [],
+   "director": "Simon Stone",
+   "production": "G.B. 2026",
+   "rating": null,
+   "trailer_url": "https://www.youtube.com/results?search_query=ELSINORE+trailer+2026",
+   "poster": "posters/elsinore.jpg"
+  },
   "the-debut": {
    "film_it": "THE DEBUT",
    "film_original": "",
@@ -217,16 +228,16 @@
    "trailer_url": "https://www.youtube.com/results?search_query=FJORD+trailer+2026",
    "poster": "posters/fjord.jpg"
   },
-  "un-talento-per-il-crimine": {
-   "film_it": "UN TALENTO PER IL CRIMINE",
-   "film_original": "A talent for murder",
-   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/UTPIC_WEBdata.jpg",
+  "dune-parte-tre": {
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "poster_url": "https://cinemafiume.it/wp-content/uploads/2026/11/locandinapg2.jpg",
    "genres": [],
-   "director": "Anton Corbijn",
-   "production": "Australia 2026",
+   "director": "Denis Villeneuve",
+   "production": "USA 2026",
    "rating": null,
-   "trailer_url": "https://www.youtube.com/results?search_query=A+talent+for+murder+trailer+2026",
-   "poster": "posters/un-talento-per-il-crimine.jpg"
+   "trailer_url": "https://www.youtube.com/results?search_query=DUNE+-+Parte+tre+trailer+2026",
+   "poster": "posters/dune-parte-tre.jpg"
   },
   "werwulf": {
    "film_it": "WERWULF",
@@ -242,28 +253,6 @@
   }
  },
  "screenings": [
-  {
-   "date": "2026-12-31",
-   "time": "10:50",
-   "film_key": "king",
-   "film_it": "King",
-   "film_original": "",
-   "cinema": "UCI Cinemas Verona",
-   "audio": "HI",
-   "subs": "IT",
-   "category": "other",
-   "format": "",
-   "room": "SALA 04",
-   "price_from": "10",
-   "marker": "HI / sottotitoli ITA",
-   "lang_source": "badge",
-   "end_time": "14:07",
-   "runtime_min": 197,
-   "ticket_url": "https://www.ucicinemas.it/movies/king/acquista/5116/10182/580343",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20261231T105000%2F20261231T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
-   "first_seen": "2026-12-29",
-   "is_new": false
-  },
   {
    "date": "2026-12-31",
    "time": "20:00",
@@ -375,6 +364,28 @@
    "is_new": false
   },
   {
+   "date": "2027-01-03",
+   "time": "20:30",
+   "film_key": "dune-parte-tre",
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "cinema": "Cinema Pindemonte",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:30*",
+   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
+   "end_time": "23:00",
+   "runtime_min": 150,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Pindemonte&dates=20270103T203000%2F20270103T230000&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
    "date": "2027-01-04",
    "time": "10:50",
    "film_key": "king",
@@ -395,6 +406,28 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270104T105000%2F20270104T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-29",
    "is_new": false
+  },
+  {
+   "date": "2027-01-04",
+   "time": "20:30",
+   "film_key": "elsinore",
+   "film_it": "ELSINORE",
+   "film_original": "",
+   "cinema": "Cinema Kappadue",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:30*",
+   "lang_source": "inferred: production G.B. 2026, director Simon Stone",
+   "end_time": "22:20",
+   "runtime_min": 110,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ELSINORE+%E2%80%94+Cinema+Kappadue&dates=20270104T203000%2F20270104T222000&location=Via+Antonio+Rosmini+1%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+G.B.+2026%2C+director+Simon+Stone%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-31",
+   "is_new": true
   },
   {
    "date": "2027-01-04",
@@ -483,6 +516,28 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ROCKY+SONO+IO+%E2%80%94+Cinema+Diamante&dates=20270106T203000%2F20270106T223700&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Peter+Farrelly%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
    "first_seen": "2026-12-28",
    "is_new": false
+  },
+  {
+   "date": "2027-01-06",
+   "time": "20:30",
+   "film_key": "dune-parte-tre",
+   "film_it": "DUNE - Parte tre",
+   "film_original": "",
+   "cinema": "Cinema Pindemonte",
+   "audio": "EN",
+   "subs": "IT",
+   "category": "english_audio",
+   "format": "",
+   "room": null,
+   "price_from": null,
+   "marker": "20:30*",
+   "lang_source": "inferred: production USA 2026, director Denis Villeneuve",
+   "end_time": "23:00",
+   "runtime_min": 150,
+   "ticket_url": null,
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DUNE+-+Parte+tre+%E2%80%94+Cinema+Pindemonte&dates=20270106T203000%2F20270106T230000&location=Via+Sabotino+2%2Fb%2C+37123+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Denis+Villeneuve%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome",
+   "first_seen": "2026-12-31",
+   "is_new": true
   },
   {
    "date": "2027-01-14",
@@ -685,23 +740,11 @@
  ],
  "removed_since_last_run": [
   {
-   "film": "DUNE - Parte tre",
-   "cinema": "Cinema Pindemonte",
-   "date": "2027-01-03",
-   "time": "20:30"
-  },
-  {
-   "film": "ELSINORE",
-   "cinema": "Cinema Kappadue",
-   "date": "2027-01-04",
-   "time": "20:30"
-  },
-  {
-   "film": "DUNE - Parte tre",
-   "cinema": "Cinema Pindemonte",
-   "date": "2027-01-06",
-   "time": "20:30"
+   "film": "King",
+   "cinema": "UCI Cinemas Verona",
+   "date": "2026-12-31",
+   "time": "10:50"
   }
  ],
- "previous_run": "2026-12-30T12:52:27"
+ "previous_run": "2026-12-31T07:42:46"
 }
