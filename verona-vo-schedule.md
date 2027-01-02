@@ -1,12 +1,11 @@
-# Verona original-language screenings — updated 2027-01-01 13:41 (Europe/Rome)
+# Verona original-language screenings — updated 2027-01-02 12:16 (Europe/Rome)
 
-21 qualifying showtimes across 5 of the 7 cinemas tracked.
+20 qualifying showtimes across 5 of the 7 cinemas tracked.
 
 ## Next 7 days
 
 | Date | Time | Film | Cinema | Audio / Subs | Links  NEW |
 |---|---|---|---|---|---|---|
-| Sat 2 Jan | 10:50 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580351) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270102T105000%2F20270102T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 3 Jan | 10:45 | ROCKY SONO IO (I Play Rocky) | Multisala Rivoli | EN audio / IT subs | [tickets](https://www.multisalarivoli.it/film/183312) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=ROCKY+SONO+IO+%E2%80%94+Multisala+Rivoli&dates=20270103T104500%2F20270103T125200&location=Piazza+Br%C3%A0+10%2C+37121+Verona&details=Original+version+with+Italian+subtitles+%28listed+as+ORIG.+VERSION%2C+Lingua+INGLESE%29.+Sala+3.+Tickets%3A+https%3A%2F%2Fwww.multisalarivoli.it%2Ffilm%2F183312+Source%3A+multisalarivoli.it&ctz=Europe%2FRome) |  |
 | Sun 3 Jan | 10:50 | King | UCI Cinemas Verona | HI audio / IT subs | [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580355) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270103T105000%2F20270103T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome) |  |
 | Sun 3 Jan | 20:30 | THE DEBUT | Cinema Diamante | EN audio / IT subs | [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=THE+DEBUT+%E2%80%94+Cinema+Diamante&dates=20270103T203000%2F20270103T221500&location=Via+Pietro+Zecchinato+5%2C+37136+Verona&details=Original+version+with+Italian+subtitles+%28marked+20%3A30%2A+on+the+programme%29.+Audio+language+EN+%28inferred%3A+production+USA+2026%2C+director+Jesse+Eisenberg%29.+No+online+ticketing+%E2%80%94+box+office+only.+Source%3A+cinemafiume.it&ctz=Europe%2FRome) |  |
@@ -47,7 +46,6 @@ _none_
 
 ## Other original-version
 
-- Sat 2 Jan 10:50 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580351) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270102T105000%2F20270102T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Sun 3 Jan 10:50 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580355) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270103T105000%2F20270103T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Mon 4 Jan 10:50 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580359) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270104T105000%2F20270104T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
 - Tue 5 Jan 10:50 — King, UCI Cinemas Verona (HI audio / IT subs) [tickets](https://www.ucicinemas.it/movies/king/acquista/5116/10182/580363) [+calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=King+%E2%80%94+UCI+Cinemas+Verona&dates=20270105T105000%2F20270105T140700&location=Via+Monte+Amiata%2C+37057+San+Giovanni+Lupatoto+VR&details=HI+audio%2C+subtitles+IT+%E2%80%94+2D%2C+SALA+04.+Admission+time+10%3A50%3B+the+film+itself+starts+about+25+minutes+later.+Source%3A+ucicinemas.it&ctz=Europe%2FRome)
@@ -64,8 +62,7 @@ _none_
 
 ## Removed since last run
 
-_none_
-
+- {'film': 'King', 'cinema': 'UCI Cinemas Verona', 'date': '2027-01-02', 'time': '10:50'}
 
 ## Cinemas
 
@@ -79,17 +76,17 @@ _none_
 
 ## Sources & coverage
 
-- Cinema Kappadue — ok, covered 2027-01-01..2027-01-25  
+- Cinema Kappadue — ok, covered 2027-01-02..2027-01-25  
   <https://cinemafiume.it/cinema/cinema-kappadue/>
-- Cinema Diamante — ok, covered 2027-01-01..2027-02-04  
+- Cinema Diamante — ok, covered 2027-01-02..2027-02-04  
   <https://cinemafiume.it/cinema/cinema-diamante/>
-- Cinema Fiume — ok, covered 2027-01-01..2027-01-28  
+- Cinema Fiume — ok, covered 2027-01-02..2027-01-28  
   <https://cinemafiume.it/cinema/cinema-fiume/>
-- Cinema Pindemonte — ok, covered 2027-01-01..2027-01-22  
+- Cinema Pindemonte — ok, covered 2027-01-02..2027-01-22  
   <https://cinemafiume.it/cinema/cinema-pindemonte/>
-- UCI Cinemas Verona — ok, covered 2027-01-01..2027-01-27, missing dates: 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24  
+- UCI Cinemas Verona — ok, covered 2027-01-02..2027-01-27, missing dates: 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24  
   <https://www.ucicinemas.it/cinema/veneto/verona/uci-cinemas-verona/>
-- Multisala Rivoli — ok, covered 2027-01-01..2027-01-06  
+- Multisala Rivoli — ok, covered 2027-01-02..2027-01-06  
   <https://www.multisalarivoli.it/>
 - The Space Cinema Verona — unreadable this run, last known showtimes kept, covered   
   <https://www.thespacecinema.it/cinema/verona/al-cinema>
